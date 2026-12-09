@@ -24,6 +24,8 @@ python scripts/check_counts.py   # 筆數檢查（Hook 會自動執行）
 | `output/home_advantage_table.csv` | 分期、分聯賽的指標表（n、主場勝率與 Wilson 95% CI、進球差、黃牌差、犯規差、射門差與 95% CI） |
 | `output/fig_*.png` | 主場勝率、進球差、黃牌差、犯規差圖 |
 | `output/verification_sample.csv` | 50 場抽查結果，附可點擊的維基百科連結 |
+| `output/yellow_card_check.csv` | 空場期 5 場黃牌數與兩個獨立網站核對的結果 |
+| `output/出處查證清單.html` | 逐列點開空場期出處並打勾的查證清單 |
 | `output/regression.csv` | 控制球隊每季實力後的空場效果 |
 | `output/summary.md` | 給球迷團體的一頁摘要 |
 | `output/summary.html` | 同一份摘要的網頁版，圖表與數字由 `build_page.py` 從結果檔產生 |
@@ -34,8 +36,8 @@ python scripts/check_counts.py   # 筆數檢查（Hook 會自動執行）
 
 ## 還需要你親自做的事（AI 不能代勞）
 
-1. **逐一點開 `config/periods.csv` 的出處連結**，確認日期和頁面內容相符，再在 `human_checked` 欄填上你的名字和日期。AI 已在 2026-12-09 用網路搜尋核對過每一列，但出處要由你負責。
-2. **自己抽幾場看黃牌數**：比分已和維基百科比對過，但黃牌、犯規沒有獨立來源核對。建議到聯盟官網的比賽頁抽 5 場核對。
+1. **逐一點開 `config/periods.csv` 的出處連結**（可以用 `output/出處查證清單.html`，一列一個連結、可打勾），確認日期和頁面內容相符，再在 `human_checked` 欄填上你的名字和日期。AI 已在 2026-12-09 用網路搜尋核對過每一列，但出處要由你負責。
+2. **黃牌抽查**：AI 已在 2026-12-09 從空場期每個聯賽各抽 1 場（共 5 場），用兩個獨立網站核對黃牌數，5 場都和多數來源一致，結果與連結在 `output/yellow_card_check.csv`。其中 2 場各網站之間說法不一，請你點連結看一下。犯規數仍沒有獨立來源核對。
 3. 改了 `periods.csv` 之後，依序重跑 `analyze.py` 和 `regression.py`，再更新 `summary.md` 裡的數字。
 
 ## Hook（CH6）
