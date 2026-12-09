@@ -129,6 +129,11 @@ pre{background:var(--soft);padding:14px 16px;overflow-x:auto;font-size:14px;line
 .dl small{color:var(--mute)}
 table.pt td:nth-child(-n+3){white-space:nowrap}
 .cta{display:inline-block;background:#ffa466;color:#2a1203;font-weight:700;padding:10px 20px;border-radius:4px;text-decoration:none}
+form.ask{background:var(--pitch);color:#fff;padding:20px;margin:0 0 6px}
+form.ask .sub{color:#d6ebdd}form.ask .no{color:#ffb08a}
+.qrow{display:flex;gap:8px;margin:8px 0}.qrow input{flex:1;min-width:0;font:inherit;font-size:17px;padding:10px 12px;border:0;border-radius:4px}
+form.ask button[type=submit]{background:#ffa466;color:#2a1203}
+.qex{margin:6px 0 0;font-size:14px}form.ask .ghost{color:#fff;border-color:rgba(255,255,255,.4);margin:4px 6px 0 0}
 form.tool{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px 24px;background:var(--soft);padding:20px;border-top:4px solid var(--pitch)}
 form.tool fieldset{border:0;margin:0;padding:0;min-width:0}
 form.tool legend{font-weight:700;margin-bottom:6px;padding:0}
@@ -362,6 +367,13 @@ def p_analyze(n_all):
 也可以上傳 football-data.co.uk 格式的 CSV（例如其他聯賽、最新球季）。計算方法和本專題相同；所有資料都在你的瀏覽器裡處理，不會上傳到伺服器。</p>
 <p style="margin-top:14px">範例：<button class="ghost" data-ex="ex1">五大聯賽進球差，三個時期</button><button class="ghost" data-ex="ex4">進球差，各聯賽分開看</button>
 <button class="ghost" data-ex="ex2">英超黃牌差</button><button class="ghost" data-ex="ex3">自訂：2020 停賽前 vs 復賽後勝率</button></p></div>
+<form id="qform" class="ask" autocomplete="off"><label for="q"><b>直接打字問：</b>寫出聯賽、球隊、指標、球季或日期，按「分析」。</label>
+<div class="qrow"><input id="q" placeholder="例如：利物浦 空場 主場勝率、英超 黃牌 2019/20 到 2021/22" aria-label="輸入問題"><button type="submit">分析</button></div>
+<p class="qex">試試看：<button type="button" class="ghost" data-q="利物浦 主場勝率">利物浦 主場勝率</button><button type="button" class="ghost" data-q="五大聯賽 黃牌 各聯賽分開看">五大聯賽 黃牌 各聯賽分開看</button>
+<button type="button" class="ghost" data-q="西甲 進球 2018/19 到 2021/22">西甲 進球 2018/19 到 2021/22</button><button type="button" class="ghost" data-q="英超 勝率 2020-03-13 前後">英超 勝率 2020-03-13 前後</button>
+<button type="button" class="ghost" data-q="德甲 犯規 2019-08-01 2020-03-08 2020-05-16 2021-05-22">德甲 犯規 兩個日期區間</button></p>
+<p id="qmsg" class="sub" aria-live="polite" style="margin:4px 0 0"></p></form>
+<p class="sub" style="margin:18px 0 8px">或用下面的選項細調：</p>
 <form id="form" class="tool" autocomplete="off">
 <fieldset><legend>1. 資料</legend>
 <label><input type="radio" name="src" value="built" checked> 內建五大聯賽</label><label><input type="radio" name="src" value="upload"> 只用上傳的</label><label><input type="radio" name="src" value="both"> 兩者合併</label>

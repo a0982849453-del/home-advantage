@@ -64,6 +64,11 @@ pre{background:var(--soft);padding:14px 16px;overflow-x:auto;font-size:14px;line
 .dl small{color:var(--mute)}
 table.pt td:nth-child(-n+3){white-space:nowrap}
 .cta{display:inline-block;background:#ffa466;color:#2a1203;font-weight:700;padding:10px 20px;border-radius:4px;text-decoration:none}
+form.ask{background:var(--pitch);color:#fff;padding:20px;margin:0 0 6px}
+form.ask .sub{color:#d6ebdd}form.ask .no{color:#ffb08a}
+.qrow{display:flex;gap:8px;margin:8px 0}.qrow input{flex:1;min-width:0;font:inherit;font-size:17px;padding:10px 12px;border:0;border-radius:4px}
+form.ask button[type=submit]{background:#ffa466;color:#2a1203}
+.qex{margin:6px 0 0;font-size:14px}form.ask .ghost{color:#fff;border-color:rgba(255,255,255,.4);margin:4px 6px 0 0}
 form.tool{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px 24px;background:var(--soft);padding:20px;border-top:4px solid var(--pitch)}
 form.tool fieldset{border:0;margin:0;padding:0;min-width:0}
 form.tool legend{font-weight:700;margin-bottom:6px;padding:0}

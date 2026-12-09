@@ -223,6 +223,79 @@ function sentence(res, opt) {
   return `<p>${parts.join("")}</p><p class="sub" style="margin:8px 0 0">${warn.join(" ")}</p>`;
 }
 
+
+// ---------- type a question ----------
+const LKEY = [["Premier League", ["英超", "英格蘭", "premier league", "epl"]], ["La Liga", ["西甲", "西班牙", "la liga", "laliga"]],
+  ["Bundesliga", ["德甲", "德國", "bundesliga"]], ["Serie A", ["義甲", "意甲", "義大利", "意大利", "serie a"]], ["Ligue 1", ["法甲", "法國", "ligue 1", "ligue1"]]];
+const MKEY = [["yellow_diff", ["黃牌", "黄牌", "紅黃牌", "yellow", "card"]], ["foul_diff", ["犯規", "foul"]], ["shot_diff", ["射門", "shot"]],
+  ["goal_diff", ["進球", "淨勝", "得失球", "goal"]], ["home_win", ["勝率", "贏球", "獲勝", "win"]]];
+const TEAM_ZH = { 利物浦: "Liverpool", 曼聯: "Man United", 曼城: "Man City", 阿森納: "Arsenal", 兵工廠: "Arsenal", 切爾西: "Chelsea", 車路士: "Chelsea",
+  熱刺: "Tottenham", 紐卡索: "Newcastle", 紐卡斯爾: "Newcastle", 阿斯頓維拉: "Aston Villa", 西漢姆: "West Ham", 艾佛頓: "Everton", 埃弗頓: "Everton",
+  萊斯特: "Leicester", 皇家馬德里: "Real Madrid", 皇馬: "Real Madrid", 巴塞隆納: "Barcelona", 巴塞羅那: "Barcelona", 巴薩: "Barcelona",
+  馬德里競技: "Ath Madrid", 馬競: "Ath Madrid", 塞維亞: "Sevilla", 比利亞雷亞爾: "Villarreal", 拜仁慕尼黑: "Bayern Munich", 拜仁: "Bayern Munich",
+  多特蒙德: "Dortmund", 多特: "Dortmund", 勒沃庫森: "Leverkusen", 藥廠: "Leverkusen", 萊比錫: "RB Leipzig", 尤文圖斯: "Juventus", 尤文: "Juventus",
+  國際米蘭: "Inter", 國米: "Inter", AC米蘭: "Milan", 米蘭: "Milan", 拿坡里: "Napoli", 那不勒斯: "Napoli", 羅馬: "Roma", 拉齊奧: "Lazio",
+  亞特蘭大: "Atalanta", 巴黎聖日耳曼: "Paris SG", 巴黎: "Paris SG", 馬賽: "Marseille", 里昂: "Lyon", 摩納哥: "Monaco" };
+
+function parseQuery(q, teams) {
+  let t = " " + q.toLowerCase().replace(/[，,。、？?！!：:；;]/g, " ") + " ";
+  const take = k => { const i = t.indexOf(k.toLowerCase()); if (i < 0) return false; t = t.slice(0, i) + " " + t.slice(i + k.length); return true; };
+  const out = { leagues: [], notes: [] };
+  // dates first so their digits are not read as seasons
+  const dates = [];
+  t = t.replace(/(20\d\d)\s*[-\/.年]\s*(\d{1,2})\s*[-\/.月]\s*(\d{1,2})\s*日?/g, (_, y, m, d) => { dates.push(`${y}-${m.padStart(2, "0")}-${d.padStart(2, "0")}`); return " "; });
+  const seasons = [];
+  t = t.replace(/(20\d\d)\s*[\/\-–]\s*(\d{2}|20\d\d)/g, (_, a, b) => { seasons.push(`${a}/${b.slice(-2)}`); return " "; });
+  t = t.replace(/(20\d\d)\s*(年|球季|賽季|季)/g, (_, a) => { seasons.push(`${a}/${String(+a + 1).slice(-2)}`); return " "; });
+  for (const [zh, en] of Object.entries(TEAM_ZH).sort((a, b) => b[0].length - a[0].length)) if (!out.team && take(zh)) out.team = en;
+  if (!out.team) for (const tm of [...teams].sort((a, b) => b.length - a.length)) {
+    const k = tm.toLowerCase(), i = t.indexOf(k);
+    if (i >= 0 && !/[a-z]/.test(t[i - 1] || " ") && !/[a-z]/.test(t[i + k.length] || " ")) { out.team = tm; take(k); break; }
+  }
+  for (const [l, ks] of LKEY) if (ks.some(take)) out.leagues.push(l);
+  if (/五大|全部|所有/.test(t)) out.leagues = [];
+  for (const [m, ks] of MKEY) if (!out.metric && ks.some(take)) out.metric = m;
+  if (/各聯賽|各個聯賽|每個聯賽|分開|分聯賽|by league/.test(t)) out.byLeague = true;
+  if (seasons.length) { seasons.sort(); out.s0 = seasons[0]; out.s1 = seasons[seasons.length - 1]; }
+  dates.sort();
+  if (dates.length === 1) {
+    const d = new Date(dates[0] + "T00:00:00Z"); d.setUTCDate(d.getUTCDate() - 1);
+    out.ranges = [[`${dates[0]} 之前`, "2000-01-01", d.toISOString().slice(0, 10)], [`${dates[0]} 起`, dates[0], "2099-12-31"]];
+  } else if (dates.length >= 4) {
+    out.ranges = [];
+    for (let i = 0; i + 1 < dates.length && out.ranges.length < 3; i += 2) out.ranges.push([`${dates[i]} 至 ${dates[i + 1]}`, dates[i], dates[i + 1]]);
+  } else if (dates.length) out.notes.push("日期請給一個分界日（比較前後），或四個日期（兩個區間）。");
+  return out;
+}
+
+function ask() {
+  const q = $("q").value.trim();
+  if (!q) return;
+  const rows = pool(document.querySelector("input[name=src]:checked").value);
+  const p = parseQuery(q, new Set(rows.map(r => r.home)));
+  if (p.team && !p.leagues.length) p.leagues = [...new Set(rows.filter(r => r.home === p.team).map(r => r.league))];
+  const ss = [...$("s0").options].map(o => o.value);
+  const avail = [...document.querySelectorAll("#leagues input")].map(i => i.value);
+  document.querySelectorAll("#leagues input").forEach(i => { i.checked = !p.leagues.length || p.leagues.includes(i.value); });
+  $("metric").value = p.metric || "goal_diff";
+  $("team").value = p.team || "";
+  $("bylg").checked = !!p.byLeague;
+  const fix = v => (ss.includes(v) ? v : null);
+  $("s0").value = (p.s0 && fix(p.s0)) || ss[0]; $("s1").value = (p.s1 && fix(p.s1)) || ss[ss.length - 1];
+  if (p.s0 && !fix(p.s0)) p.notes.push(`資料裡沒有 ${p.s0} 球季，改用全部球季。`);
+  if (p.ranges) { setRanges(p.ranges.concat([["", "", ""]])); document.querySelector("input[name=mode][value=custom]").checked = true; }
+  else document.querySelector("input[name=mode][value=period]").checked = true;
+  toggleMode();
+  const miss = p.leagues.filter(l => !avail.includes(l));
+  if (miss.length) p.notes.push(`目前資料沒有${miss.map(lname).join("、")}。`);
+  const lg = p.leagues.length ? p.leagues.map(lname).join("、") : "五大聯賽全部";
+  const parts = [`聯賽＝${lg}`, p.team ? `球隊＝${p.team}（只看主場比賽）` : null, `指標＝${MET[$("metric").value].name}${p.metric ? "" : "（沒指定，先用進球差）"}`,
+    `分組＝${p.ranges ? "自訂日期：" + p.ranges.map(r => r[0]).join(" vs ") : "疫情三個時期"}`, `球季＝${$("s0").value}–${$("s1").value}`, p.byLeague ? "各聯賽分開看" : null].filter(Boolean);
+  $("qmsg").innerHTML = `<b>我理解為：</b>${esc(parts.join("；"))}。條件可以在下面直接修改。` + (p.notes.length ? `<br><span class="no">${esc(p.notes.join(" "))}</span>` : "");
+  run();
+  $("out").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
 let LAST = null;
 function run() {
   const opt = readForm(), out = $("out");
@@ -293,7 +366,9 @@ async function main() {
     e.target.value = "";
   });
   $("clearup").addEventListener("click", () => { UP = []; $("upmsg").textContent = "已清除上傳的資料。"; document.querySelector("input[name=src][value=built]").checked = true; refreshChoices(); run(); });
+  $("qform").addEventListener("submit", e => { e.preventDefault(); ask(); });
+  document.querySelectorAll("[data-q]").forEach(b => b.addEventListener("click", () => { $("q").value = b.dataset.q; ask(); }));
   toggleMode(); run();
 }
-window.HA = { analyze, stat, get BUILT() { return BUILT; } };
+window.HA = { analyze, stat, parseQuery, get BUILT() { return BUILT; } };
 main();
