@@ -77,6 +77,7 @@
 | R10 | 黃牌獨立核對 | 至少每個聯賽抽 1 場，與兩個外部網站比對 | `output/yellow_card_check.csv` | 完成（5/5 一致；犯規未核對） |
 | R11 | 流程可重複（Skill） | 一個 Skill 涵蓋重跑、重建 PDF、一致性檢查、推上 GitHub；一致性檢查能抓到改錯的數字與禁用說法 | `.claude/skills/update-report/SKILL.md`、`scripts/check_consistency.py`、`scripts/make_slides_pdf.py` | 完成 |
 | R12 | 專題網站 | 公開網址；首頁、分期結果（含 n 與 95% CI 的圖表）、控制球隊強弱、資料與定義（可點出處）、查證紀錄、下載與重跑；數字全由程式產生；手機可讀 | `scripts/build_site.py`、`site/`、GitHub Pages | 完成 |
+| R13 | 互動分析 | 使用者自選聯賽、球季、球隊、指標、疫情時期或自訂日期區間，或上傳 football-data.co.uk CSV，網頁當場算出 n、數值、95% CI、與第一組的差及判讀，可下載結果；內建資料算出的數字須與 `analyze.py` 一致；資料不離開瀏覽器 | `site/analyze.html`、`scripts/analyze_tool.js`、`site/data/matches.json` | 完成（360 個數字與 Python 一致） |
 
 ## 7. 品質要求（本課三條紀律）
 
@@ -99,6 +100,7 @@
 | 2026-12-09 | 補寫本 PRD | 課程要求「先有 PRD 再有 MD」；本專題先做後補，故註明 |
 | 2026-12-09 | 新增 Skill 與一致性檢查（R11）；簡報原始檔納入專案 | 讓「改一處、全部對齊」可以一句話重複執行 |
 | 2026-12-09 | 新增 6 頁專題網站（R12），GitHub Pages 首頁改指向網站 | 原本只有一頁摘要，需要一個實際可瀏覽的網站呈現所有產出 |
+| 2026-12-09 | 新增互動分析頁（R13） | 網站要能實際使用：使用者輸入條件或上傳資料就能分析 |
 
 ## 9. 已知限制與風險
 

@@ -38,3 +38,4 @@ Windows 主控台印中文會出錯時，先設定 `$env:PYTHONIOENCODING = "utf
 7. **四個版本說法一致：** 總結網頁（`scripts/page_template.html`）、`output/summary.md`、簡報（`slides/project/`）、`output/口頭報告逐字稿.md`。改一處，其他三處一起改，再跑 `check_consistency.py`。
 8. **限制必須列出**，至少四項：相關不等於因果、單一聯賽樣本小、空場定義影響結果、查證範圍有限。
 9. 新增的查證或抽查，結果存成 CSV 並附可點擊的來源連結。
+10. **改了 `analyze.py` 的算法**，`scripts/analyze_tool.js` 要跟著改，並在瀏覽器確認互動分析頁用內建資料算出的數字和 `output/home_advantage_table.csv` 一致。

@@ -63,5 +63,16 @@ pre{background:var(--soft);padding:14px 16px;overflow-x:auto;font-size:14px;line
 .dl li{margin:0 0 10px}
 .dl small{color:var(--mute)}
 table.pt td:nth-child(-n+3){white-space:nowrap}
+.cta{display:inline-block;background:#ffa466;color:#2a1203;font-weight:700;padding:10px 20px;border-radius:4px;text-decoration:none}
+form.tool{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px 24px;background:var(--soft);padding:20px;border-top:4px solid var(--pitch)}
+form.tool fieldset{border:0;margin:0;padding:0;min-width:0}
+form.tool legend{font-weight:700;margin-bottom:6px;padding:0}
+form.tool label{display:inline-flex;gap:6px;align-items:center;margin:0 14px 6px 0;white-space:nowrap}
+form.tool select,form.tool input[type=text],form.tool input[type=date],form.tool input:not([type]){font:inherit;padding:6px 8px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:4px;max-width:100%}
+.rg{display:flex;gap:6px;align-items:center;margin:0 0 6px;flex-wrap:wrap}.rg .rn{width:9em}
+.wide{grid-column:1/-1}
+button{font:inherit;font-weight:700;padding:8px 18px;border:0;border-radius:4px;background:var(--pitch);color:#fff;cursor:pointer}
+button.ghost{background:transparent;color:var(--link);border:1px solid var(--rule);font-weight:400;padding:6px 12px;margin:0 8px 8px 0}
+#out{margin-top:24px;min-height:200px}
 footer{background:var(--soft);color:var(--mute);font-size:14px;padding:24px 0;margin-top:24px}
 footer p{margin:0 0 4px}

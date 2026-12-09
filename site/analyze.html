@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>互動分析｜沒有觀眾，主場優勢還在嗎？</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="top"><div class="w"><a class="brand" href="index.html">沒有觀眾，主場優勢還在嗎？</a><nav><a href="index.html">首頁</a><a href="analyze.html" aria-current=page>互動分析</a><a href="results.html">分期結果</a><a href="model.html">控制球隊強弱</a><a href="method.html">資料與定義</a><a href="verify.html">查證紀錄</a><a href="downloads.html">下載與重跑</a></nav></div></header>
+<main class="w"><div class="ph"><h1>互動分析</h1><p>自己設定條件，網頁當場計算主場優勢、95% 信賴區間，以及和第一組的差異。可以用內建的五大聯賽 12,607 場資料，
+也可以上傳 football-data.co.uk 格式的 CSV（例如其他聯賽、最新球季）。計算方法和本專題相同；所有資料都在你的瀏覽器裡處理，不會上傳到伺服器。</p>
+<p style="margin-top:14px">範例：<button class="ghost" data-ex="ex1">五大聯賽進球差，三個時期</button><button class="ghost" data-ex="ex4">進球差，各聯賽分開看</button>
+<button class="ghost" data-ex="ex2">英超黃牌差</button><button class="ghost" data-ex="ex3">自訂：2020 停賽前 vs 復賽後勝率</button></p></div>
+<form id="form" class="tool" autocomplete="off">
+<fieldset><legend>1. 資料</legend>
+<label><input type="radio" name="src" value="built" checked> 內建五大聯賽</label><label><input type="radio" name="src" value="upload"> 只用上傳的</label><label><input type="radio" name="src" value="both"> 兩者合併</label>
+<p class="sub" style="margin:6px 0 8px">目前資料：<b id="nmatch">—</b> 場</p>
+<label>上傳 CSV <input type="file" id="file" accept=".csv,text/csv" multiple></label>
+<button type="button" class="ghost" id="clearup">清除上傳</button>
+<p class="sub" id="upmsg" style="margin:4px 0 0;font-size:14px">可以到 <a href="https://www.football-data.co.uk/data.php">football-data.co.uk</a> 下載任一聯賽、任一球季的 CSV 後上傳。</p></fieldset>
+<fieldset><legend>2. 範圍</legend><div id="leagues"></div>
+<p style="margin:8px 0 0">球季 <select id="s0" aria-label="起始球季"></select> 至 <select id="s1" aria-label="結束球季"></select></p>
+<p style="margin:10px 0 4px">只看這隊的主場比賽（選填）</p><input id="team" list="teams" aria-label="隊名" placeholder="輸入隊名，例如 Liverpool" style="width:100%"><datalist id="teams"></datalist></fieldset>
+<fieldset><legend>3. 指標與分組</legend>
+<p style="margin:0 0 8px"><select id="metric" aria-label="指標"><option value="home_win">主場勝率</option><option value="goal_diff">主客進球差</option><option value="yellow_diff">黃牌主客差</option><option value="foul_diff">犯規主客差</option><option value="shot_diff">射門主客差</option></select></p>
+<label><input type="radio" name="mode" value="period" checked> 疫情三個時期</label><label><input type="radio" name="mode" value="custom"> 自訂日期區間</label>
+<div id="custom" hidden><p class="sub" style="margin:6px 0">第一組是比較基準，其他組都和它比；空白的列會略過。</p><div id="ranges"></div></div>
+<p style="margin:8px 0 0"><label><input type="checkbox" id="bylg"> 各聯賽分開看</label></p></fieldset>
+<p class="wide" style="margin:0"><button type="submit">分析</button> <span class="sub">改任何條件都會自動重算。</span></p></form>
+<section id="out" aria-live="polite"><p class="sub">載入資料中…</p></section>
+<section class="s"><h2>怎麼讀結果</h2><ul class="lim">
+<li><b>信賴區間</b>範圍越窄越可靠；場數 n 越少，範圍越寬。</li>
+<li><b>差的信賴區間</b>不含 0 才說「差異明顯」；含 0 就不能確定有差別。</li>
+<li><b>比較基準</b>主場勝率要跟同聯賽的另一期比，不要跟 50% 比，因為約四分之一是和局。</li>
+<li><b>不代表因果</b>差異可能來自觀眾以外的改變，例如換人規則、賽程、VAR。</li></ul></section>
+<script src="analyze.js" defer></script></main>
+<footer><div class="w"><p>資料來源：<a href="https://www.football-data.co.uk/">football-data.co.uk</a> 歷年賽果（2017/18–2023/24 歐洲五大聯賽）。
+空場期日期出處見<a href="method.html">資料與定義</a>。</p>
+<p>本站所有數字由 <code>scripts/build_site.py</code> 從結果檔自動產生，最後產生日期 2026-12-09。
+原始碼與資料：<a href="https://github.com/a0982849453-del/home-advantage">GitHub</a>。</p></div></footer></body></html>

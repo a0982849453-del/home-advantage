@@ -4,13 +4,16 @@ Every number, chart and table is generated from the results files, so rerunning 
 pipeline and then this script keeps the site in step with the data:
   output/home_advantage_table.csv, output/regression.csv, output/verification_sample.csv,
   output/yellow_card_check.csv, config/periods.csv
-Pages: index (home), results, model, method, verify, downloads.
+Pages: index (home), analyze (interactive tool, scripts/analyze_tool.js + site/data/matches.json),
+results, model, method, verify, downloads.
 GitHub Pages serves the repo root; the root index.html forwards to site/.
 Usage:  python scripts/build_site.py
 """
 from pathlib import Path
 from datetime import date
 from html import escape
+import json
+import shutil
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -28,7 +31,7 @@ METRICS = {
     "yellow_diff": ("黃牌主客差", "每場主隊黃牌減客隊黃牌。負數代表主隊少拿牌。", "num"),
     "foul_diff": ("犯規主客差", "每場主隊犯規減客隊犯規。負數代表主隊被判犯規較少。", "num"),
 }
-NAV = [("index.html", "首頁"), ("results.html", "分期結果"), ("model.html", "控制球隊強弱"),
+NAV = [("index.html", "首頁"), ("analyze.html", "互動分析"), ("results.html", "分期結果"), ("model.html", "控制球隊強弱"),
        ("method.html", "資料與定義"), ("verify.html", "查證紀錄"), ("downloads.html", "下載與重跑")]
 
 
@@ -119,6 +122,17 @@ pre{background:var(--soft);padding:14px 16px;overflow-x:auto;font-size:14px;line
 .dl li{margin:0 0 10px}
 .dl small{color:var(--mute)}
 table.pt td:nth-child(-n+3){white-space:nowrap}
+.cta{display:inline-block;background:#ffa466;color:#2a1203;font-weight:700;padding:10px 20px;border-radius:4px;text-decoration:none}
+form.tool{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px 24px;background:var(--soft);padding:20px;border-top:4px solid var(--pitch)}
+form.tool fieldset{border:0;margin:0;padding:0;min-width:0}
+form.tool legend{font-weight:700;margin-bottom:6px;padding:0}
+form.tool label{display:inline-flex;gap:6px;align-items:center;margin:0 14px 6px 0;white-space:nowrap}
+form.tool select,form.tool input[type=text],form.tool input[type=date],form.tool input:not([type]){font:inherit;padding:6px 8px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:4px;max-width:100%}
+.rg{display:flex;gap:6px;align-items:center;margin:0 0 6px;flex-wrap:wrap}.rg .rn{width:9em}
+.wide{grid-column:1/-1}
+button{font:inherit;font-weight:700;padding:8px 18px;border:0;border-radius:4px;background:var(--pitch);color:#fff;cursor:pointer}
+button.ghost{background:transparent;color:var(--link);border:1px solid var(--rule);font-weight:400;padding:6px 12px;margin:0 8px 8px 0}
+#out{margin-top:24px;min-height:200px}
 footer{background:var(--soft);color:var(--mute);font-size:14px;padding:24px 0;margin-top:24px}
 footer p{margin:0 0 4px}
 """
@@ -206,6 +220,55 @@ def forest(r, outcome, label):
 
 
 # ---------- pages ----------
+def p_analyze(n_all):
+    opts = "".join(f'<option value="{k}">{v[0]}</option>' for k, v in list(METRICS.items()) + [("shot_diff", ("射門主客差",))])
+    body = f"""<div class="ph"><h1>互動分析</h1><p>自己設定條件，網頁當場計算主場優勢、95% 信賴區間，以及和第一組的差異。可以用內建的五大聯賽 {n_all:,} 場資料，
+也可以上傳 football-data.co.uk 格式的 CSV（例如其他聯賽、最新球季）。計算方法和本專題相同；所有資料都在你的瀏覽器裡處理，不會上傳到伺服器。</p>
+<p style="margin-top:14px">範例：<button class="ghost" data-ex="ex1">五大聯賽進球差，三個時期</button><button class="ghost" data-ex="ex4">進球差，各聯賽分開看</button>
+<button class="ghost" data-ex="ex2">英超黃牌差</button><button class="ghost" data-ex="ex3">自訂：2020 停賽前 vs 復賽後勝率</button></p></div>
+<form id="form" class="tool" autocomplete="off">
+<fieldset><legend>1. 資料</legend>
+<label><input type="radio" name="src" value="built" checked> 內建五大聯賽</label><label><input type="radio" name="src" value="upload"> 只用上傳的</label><label><input type="radio" name="src" value="both"> 兩者合併</label>
+<p class="sub" style="margin:6px 0 8px">目前資料：<b id="nmatch">—</b> 場</p>
+<label>上傳 CSV <input type="file" id="file" accept=".csv,text/csv" multiple></label>
+<button type="button" class="ghost" id="clearup">清除上傳</button>
+<p class="sub" id="upmsg" style="margin:4px 0 0;font-size:14px">可以到 <a href="https://www.football-data.co.uk/data.php">football-data.co.uk</a> 下載任一聯賽、任一球季的 CSV 後上傳。</p></fieldset>
+<fieldset><legend>2. 範圍</legend><div id="leagues"></div>
+<p style="margin:8px 0 0">球季 <select id="s0" aria-label="起始球季"></select> 至 <select id="s1" aria-label="結束球季"></select></p>
+<p style="margin:10px 0 4px">只看這隊的主場比賽（選填）</p><input id="team" list="teams" aria-label="隊名" placeholder="輸入隊名，例如 Liverpool" style="width:100%"><datalist id="teams"></datalist></fieldset>
+<fieldset><legend>3. 指標與分組</legend>
+<p style="margin:0 0 8px"><select id="metric" aria-label="指標">{opts}</select></p>
+<label><input type="radio" name="mode" value="period" checked> 疫情三個時期</label><label><input type="radio" name="mode" value="custom"> 自訂日期區間</label>
+<div id="custom" hidden><p class="sub" style="margin:6px 0">第一組是比較基準，其他組都和它比；空白的列會略過。</p><div id="ranges"></div></div>
+<p style="margin:8px 0 0"><label><input type="checkbox" id="bylg"> 各聯賽分開看</label></p></fieldset>
+<p class="wide" style="margin:0"><button type="submit">分析</button> <span class="sub">改任何條件都會自動重算。</span></p></form>
+<section id="out" aria-live="polite"><p class="sub">載入資料中…</p></section>
+<section class="s"><h2>怎麼讀結果</h2><ul class="lim">
+<li><b>信賴區間</b>範圍越窄越可靠；場數 n 越少，範圍越寬。</li>
+<li><b>差的信賴區間</b>不含 0 才說「差異明顯」；含 0 就不能確定有差別。</li>
+<li><b>比較基準</b>主場勝率要跟同聯賽的另一期比，不要跟 50% 比，因為約四分之一是和局。</li>
+<li><b>不代表因果</b>差異可能來自觀眾以外的改變，例如換人規則、賽程、VAR。</li></ul></section>
+<script src="analyze.js" defer></script>"""
+    return page("analyze.html", "互動分析", body)
+
+
+def export_data():
+    d = pd.read_csv(ROOT / "data" / "matches_with_period.csv")
+    per = pd.read_csv(ROOT / "config" / "periods.csv")
+    leagues, teams = sorted(d.league.unique()), sorted(set(d.HomeTeam) | set(d.AwayTeam))
+    seasons, pcodes = sorted(d.season.unique()), ["pre", "empty", "return", "partial", "excluded"]
+    li, ti, si, pi = ({v: i for i, v in enumerate(x)} for x in (leagues, teams, seasons, pcodes))
+    rows = [[li[r.league], int(r.Date.replace("-", "")), ti[r.HomeTeam], ti[r.AwayTeam], int(r.FTHG), int(r.FTAG),
+             int(r.HS), int(r.AS), int(r.HF), int(r.AF), int(r.HY), int(r.AY), si[r.season], pi[r.period]]
+            for r in d.itertuples()]
+    data = {"source": "football-data.co.uk", "leagues": leagues, "teams": teams, "seasons": seasons, "pcodes": pcodes,
+            "periods": per[["league", "period", "start", "end"]].to_dict(orient="records"), "rows": rows}
+    (OUT / "data").mkdir(exist_ok=True)
+    (OUT / "data" / "matches.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    shutil.copyfile(ROOT / "scripts" / "analyze_tool.js", OUT / "analyze.js")
+    return len(rows)
+
+
 def p_index(t, r, v, y, cnt):
     tot = t[t.league == TOTAL].set_index("period")
     g = tot.goal_diff
@@ -221,7 +284,8 @@ def p_index(t, r, v, y, cnt):
 <p>2020 年新冠疫情，歐洲足球聯賽有將近一季空場比賽，形成一個天然實驗。我們用 {sum(cnt.values()):,} 場比賽（扣除過渡期後分析 {int(tot.n.sum()):,} 場），比較疫情前、空場期、觀眾回歸三個時期的主場優勢。</p>
 <div class="big"><div><span class="num">{sg(g['pre'])}</span><small>疫情前・每場主客進球差</small></div>
 <div class="e"><span class="num">{sg(g['empty'])}</span><small>空場期</small></div>
-<div class="r"><span class="num">{sg(g['return'])}</span><small>觀眾回歸</small></div></div></div></div>"""
+<div class="r"><span class="num">{sg(g['return'])}</span><small>觀眾回歸</small></div></div>
+<p style="margin-top:26px"><a class="cta" href="analyze.html">自己動手分析：選聯賽、球隊、日期，或上傳 CSV →</a></p></div></div>"""
     body = f"""
 <section class="s"><h2>一句話結論</h2>
 <p class="sub" style="font-size:18px;color:var(--ink)">沒有觀眾，主場優勢還在，但少了 {drop * 100:.0f}%（將近六成）；觀眾回來後幾乎恢復。少掉的那一塊，可能有一部分和裁判判罰有關，但這是推論，資料無法證明原因。</p></section>
@@ -400,7 +464,8 @@ def main():
     cnt = pd.read_csv(ROOT / "data" / "matches_with_period.csv", usecols=["period"]).period.value_counts().to_dict()
     OUT.mkdir(exist_ok=True)
     (OUT / "style.css").write_text(CSS.strip() + "\n", encoding="utf-8")
-    pages = {"index.html": p_index(t, r, v, y, cnt), "results.html": p_results(t), "model.html": p_model(r),
+    n_all = export_data()
+    pages = {"index.html": p_index(t, r, v, y, cnt), "analyze.html": p_analyze(n_all), "results.html": p_results(t), "model.html": p_model(r),
              "method.html": p_method(t, per, cnt), "verify.html": p_verify(v, y), "downloads.html": p_downloads()}
     for name, html in pages.items():
         (OUT / name).write_text(html, encoding="utf-8")
