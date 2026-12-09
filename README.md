@@ -4,7 +4,9 @@
 
 **專題網站：https://a0982849453-del.github.io/home-advantage/**（首頁、**互動分析**、分期結果、控制球隊強弱、資料與定義、查證紀錄、下載與重跑，共 7 頁，由 `scripts/build_site.py` 從結果檔自動產生）。互動分析頁可以自選聯賽、球季、球隊、指標、日期區間，或上傳 football-data.co.uk 的 CSV，在瀏覽器裡當場算出主場優勢、95% 信賴區間與差異
 
-## 先讀這兩份
+## 先讀這幾份
+
+網站上的「專案文件」平台把下面三份整理在一起：https://a0982849453-del.github.io/home-advantage/site/docs.html
 
 1. [PRD.md](PRD.md)：需求規格書（研究問題、定義、需求與驗收標準、規格變更紀錄）
 2. [CLAUDE.md](CLAUDE.md)：給 AI 代理的工作規則
@@ -41,6 +43,7 @@ python scripts/check_counts.py   # 筆數檢查（Hook 會自動執行）
 | `output/summary.pdf` | A4 一頁版（白底黑字、精簡說明），適合列印或繳交 |
 | `output/summary_A4_color.pdf` | A4 彩色版（和網頁一樣的配色與完整內容，3 頁） |
 | `site/` | 專題網站（7 頁，數字與圖表全部由程式從結果檔產生；`site/data/matches.json` 是互動分析用的比賽資料） |
+| `site/docs.html`、`site/doc-*.html` | 專案文件平台：PRD、CLAUDE.md、Skill 的網頁版（由 `scripts/mdlite.py` 從原始 Markdown 轉換） |
 | `scripts/analyze_tool.js` | 互動分析頁的計算程式（方法與 `analyze.py` 相同，已驗證 360 個數字一致） |
 | `slides/project/` | 6 頁簡報的原始檔（每頁一個 HTML，含講者備註） |
 | `output/簡報_橫式.pdf` | 上台報告用的 6 頁橫式簡報（16:9） |

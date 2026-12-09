@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skill：update-report｜沒有觀眾，主場優勢還在嗎？</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="top"><div class="w"><a class="brand" href="index.html">沒有觀眾，主場優勢還在嗎？</a><nav><a href="index.html">首頁</a><a href="analyze.html">互動分析</a><a href="results.html">分期結果</a><a href="model.html">控制球隊強弱</a><a href="method.html">資料與定義</a><a href="verify.html">查證紀錄</a><a href="downloads.html">下載與重跑</a><a href="docs.html" aria-current=page>專案文件</a></nav></div></header>
+<main class="w"><div class="doc"><aside class="side"><p class="sub" style="margin:0 0 6px"><a href="docs.html">專案文件</a></p>
+<nav class="dsw"><a href="doc-prd.html">PRD 需求規格書</a><a href="doc-claude.html">CLAUDE.md 工作規則</a><a href="doc-skill.html" aria-current=page>Skill：update-report</a></nav><p class="sub" style="margin:18px 0 6px">本頁目錄</p><ul class="toc"><li class="l2"><a href="#步驟">步驟</a></li><li class="l3"><a href="#1-判斷要從哪一步開始">1. 判斷要從哪一步開始</a></li><li class="l3"><a href="#2-下載">2. 下載</a></li><li class="l3"><a href="#3-分析-抽查-迴歸">3. 分析、抽查、迴歸</a></li><li class="l3"><a href="#4-數字變了的話-更新手寫的文字">4. 數字變了的話，更新手寫的文字</a></li><li class="l3"><a href="#5-重建網頁與-pdf">5. 重建網頁與 PDF</a></li><li class="l3"><a href="#6-一致性檢查">6. 一致性檢查</a></li><li class="l3"><a href="#7-線上簡報">7. 線上簡報</a></li><li class="l3"><a href="#8-推上-github">8. 推上 GitHub</a></li><li class="l2"><a href="#不能做的事">不能做的事</a></li><li class="l2"><a href="#回報格式">回報格式</a></li></ul></aside>
+<article class="md"><p class="kick" style="color:var(--ret)">第 3 步・怎麼重複做</p><h1>Skill：update-report</h1>
+<p class="meta">原始檔 <a href="https://github.com/a0982849453-del/home-advantage/blob/main/.claude/skills/update-report/SKILL.md"><code>.claude/skills/update-report/SKILL.md</code></a>・99 行・最後更新 2026-12-09・讀者：AI 代理（說「重跑並更新報告」時啟用）</p>
+<dl class="fm"><dt>name</dt><dd>update-report</dd><dt>description</dt><dd>重跑「沒有觀眾，主場優勢還在嗎？」專題並更新所有報告：重新下載或分析資料、重建專題網站、總結網頁與 PDF、橫式簡報 PDF，再檢查數字、用字與限制在網頁、一頁摘要、簡報、逐字稿四個版本是否一致，最後推上 GitHub。使用者說「重跑」「更新數字」「更新報告」「改了 periods.csv」「改了簡報或逐字稿」「檢查報告一不一致」「推上 GitHub」時使用，即使沒有明講 skill。</dd></dl><h1 id="更新主場優勢報告">更新主場優勢報告</h1>
+<p>這個 Skill 把「改了資料或文字之後，讓所有產出重新對齊」的流程固定下來。需求以 <code>PRD.md</code> 為準，工作規則見 <code>CLAUDE.md</code>。全程用繁體中文回報。</p>
+<h2 id="步驟">步驟</h2>
+<p>先設定 <code>$env:PYTHONIOENCODING = &quot;utf-8&quot;</code>（或 Bash 的 <code>export PYTHONIOENCODING=utf-8</code>），所有指令在專案根目錄執行。</p>
+<h3 id="1-判斷要從哪一步開始">1. 判斷要從哪一步開始</h3>
+<div class="tw"><table><tr><th>改了什麼</th><th>從哪一步開始</th></tr><tr><td>要更新到最新球季、刪了 <code>data/raw</code> 的快取</td><td>2</td></tr><tr><td><code>config/periods.csv</code>（日期或時期）</td><td>3</td></tr><tr><td><code>scripts/page_template.html</code>、<code>summary.md</code> 的文字</td><td>5</td></tr><tr><td><code>slides/project/</code> 的簡報、逐字稿</td><td>6</td></tr></table></div>
+<p>不確定就從 2 開始；有快取時重跑很快。</p>
+<h3 id="2-下載">2. 下載</h3>
+<pre><code>python scripts/download.py</code></pre>
+<h3 id="3-分析-抽查-迴歸">3. 分析、抽查、迴歸</h3>
+<pre><code>python scripts/analyze.py
+python scripts/verify_sample.py
+python scripts/regression.py</code></pre>
+<ul><li>Hook（<code>scripts/check_counts.py</code>）會在每個指令後自動檢查筆數。<b>Hook 失敗就停下來</b>，找出哪個聯賽季場數不對，不要繞過。</li><li><code>verify_sample.py</code> 比分不一致的場次要逐一列給使用者看。</li></ul>
+<h3 id="4-數字變了的話-更新手寫的文字">4. 數字變了的話，更新手寫的文字</h3>
+<p>用 <code>git diff output/home_advantage_table.csv output/regression.csv</code> 看哪些數字變了。網頁的數字會自動更新，但下面這些是手寫的，要人工改：</p>
+<ul><li><code>output/summary.md</code></li><li><code>slides/project/slides/*.html</code>（drop、leagues、cards 三頁的數字與講者備註）</li><li><code>output/口頭報告逐字稿.md</code>（數字是國字唸法，例如「零點三四」）</li></ul>
+<h3 id="5-重建網頁與-pdf">5. 重建網頁與 PDF</h3>
+<pre><code>python scripts/build_page.py
+python scripts/make_pdf.py
+python scripts/make_slides_pdf.py
+python scripts/build_site.py</code></pre>
+<p><code>build_site.py</code> 會重建 <code>site/</code> 的 7 頁網站（GitHub Pages 首頁），並更新互動分析頁用的 <code>site/data/matches.json</code>。完成後確認頁數：<code>summary.pdf</code> 必須是 <b>1 頁</b>，<code>summary_A4_color.pdf</code> 3 頁，<code>簡報_橫式.pdf</code> 6 頁。一頁版超過 1 頁時，縮短文字，不要縮小字體。</p>
+<h3 id="6-一致性檢查">6. 一致性檢查</h3>
+<pre><code>python scripts/check_consistency.py
+python scripts/check_counts.py</code></pre>
+<p><code>check_consistency.py</code> 檢查三件事，不通過就修到通過：</p>
+<ol><li>簡報與一頁摘要的關鍵數字，和結果 CSV 一致。</li><li>網站與四個報告版本都沒有禁用說法，例如「很可能」「會讓裁判」「黃牌尚未核對」。用字原則：裁判受觀眾影響只能說「可能」，並註明是推論。</li><li>四個版本都列出四項限制：因果、樣本、定義、查證。</li></ol>
+<h3 id="7-線上簡報">7. 線上簡報</h3>
+<p>如果 <code>slides/project/</code> 有改，線上簡報也要更新。用 claude-artifacts 的 <code>list_files</code> 確認線上檔案，再用 <code>publish_files</code>（mode <code>patch</code>）發佈改過的檔案。簡報 slug 為 <code>3905a925-4821-4276-aa5e-ef70a51d03ab</code>。</p>
+<h3 id="8-推上-github">8. 推上 GitHub</h3>
+<p>提交前先給使用者看 <code>git status</code> 和改了什麼；使用者同意後才提交並推送：</p>
+<pre><code>git add -A
+git commit -m &quot;更新報告：&lt;改了什麼&gt;&quot;
+git -c credential.helper= -c &quot;credential.helper=!gh auth git-credential&quot; push</code></pre>
+<p>GitHub Pages 會在一兩分鐘內自動更新總結網頁。</p>
+<h2 id="不能做的事">不能做的事</h2>
+<ul><li>不能代填 <code>config/periods.csv</code> 的 <code>human_checked</code> 欄。這欄證明使用者本人查過，只能由使用者提供名字後照填。</li><li>不能手改 <code>output/*.csv</code> 或網頁裡的數字；要改就改資料或程式再重跑。</li><li>不能為了讓檢查通過而刪掉限制、放寬禁用說法清單，或關掉 Hook。</li></ul>
+<h2 id="回報格式">回報格式</h2>
+<p>最後用一張表告訴使用者：改了哪些檔案、哪些數字變了（舊值 → 新值）、三個 PDF 的頁數、兩個檢查是否通過，以及還需要使用者親自做的事。</p><p class="pn"><a href="doc-claude.html">← CLAUDE.md 工作規則</a><a href="index.html">網站與報告 →</a></p></article></div></main>
+<footer><div class="w"><p>資料來源：<a href="https://www.football-data.co.uk/">football-data.co.uk</a> 歷年賽果（2017/18–2023/24 歐洲五大聯賽）。
+空場期日期出處見<a href="method.html">資料與定義</a>。</p>
+<p>本站所有數字由 <code>scripts/build_site.py</code> 從結果檔自動產生，最後產生日期 2026-12-09。
+原始碼與資料：<a href="https://github.com/a0982849453-del/home-advantage">GitHub</a>。</p></div></footer></body></html>

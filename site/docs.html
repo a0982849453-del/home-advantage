@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>專案文件｜沒有觀眾，主場優勢還在嗎？</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="top"><div class="w"><a class="brand" href="index.html">沒有觀眾，主場優勢還在嗎？</a><nav><a href="index.html">首頁</a><a href="analyze.html">互動分析</a><a href="results.html">分期結果</a><a href="model.html">控制球隊強弱</a><a href="method.html">資料與定義</a><a href="verify.html">查證紀錄</a><a href="downloads.html">下載與重跑</a><a href="docs.html" aria-current=page>專案文件</a></nav></div></header>
+<main class="w"><div class="ph"><h1>專案文件平台</h1>
+<p>這個專題的做法不是自己寫程式，而是<b>下規格、定規則、固定流程</b>，再指揮 AI 代理完成。三份文件各管一件事，最後產出這個網站和所有報告。</p></div>
+<section class="s"><h2>三份文件怎麼分工</h2><div class="flow"><a class="fl" href="doc-prd.html" style="border-top-color:var(--emp)"><small>第 1 步・要做什麼</small><b>PRD</b><span>老師、組員、AI 代理</span></a><span class="arr" aria-hidden="true">→</span><a class="fl" href="doc-claude.html" style="border-top-color:var(--pre)"><small>第 2 步・AI 怎麼做</small><b>CLAUDE.md</b><span>AI 代理（Claude Code 開啟專案時自動讀取）</span></a><span class="arr" aria-hidden="true">→</span><a class="fl" href="doc-skill.html" style="border-top-color:var(--ret)"><small>第 3 步・怎麼重複做</small><b>Skill</b><span>AI 代理（說「重跑並更新報告」時啟用）</span></a><span class="arr" aria-hidden="true">→</span><a class="fl" href="index.html" style="border-top-color:#ffa466"><small>第 4 步・產出</small><b>網站與報告</b><span>球迷、老師、任何想查證的人</span></a></div></section>
+<section class="s"><h2>三份文件</h2><div class="dcs"><article class="dc" style="border-top-color:var(--emp)">
+<p class="kick" style="color:var(--emp)">要做什麼</p><h3>PRD 需求規格書</h3><p>研究問題、範圍與非目標、時期與指標的定義、每一項需求的驗收標準，以及規格為什麼改過。</p>
+<div class="st"><div><span class="num">14</span><small>項需求</small></div><div><span class="num">13</span><small>項已完成</small></div><div><span class="num">10</span><small>筆規格變更</small></div></div>
+<p class="sub" style="margin:10px 0 4px">內容</p><ul class="toc"><li><a href="doc-prd.html#1-背景">1. 背景</a></li><li><a href="doc-prd.html#2-研究問題">2. 研究問題</a></li><li><a href="doc-prd.html#3-讀者與使用情境">3. 讀者與使用情境</a></li><li><a href="doc-prd.html#4-範圍">4. 範圍</a></li><li><a href="doc-prd.html#5-定義">5. 定義</a></li><li><a href="doc-prd.html#6-功能需求與驗收標準">6. 功能需求與驗收標準</a></li><li><a href="doc-prd.html#7-品質要求-本課三條紀律">7. 品質要求（本課三條紀律）</a></li><li><a href="doc-prd.html#8-規格變更紀錄">8. 規格變更紀錄</a></li><li><a href="doc-prd.html#9-已知限制與風險">9. 已知限制與風險</a></li></ul>
+<p class="meta">原始檔 <code>PRD.md</code>・最後更新 2026-12-09</p>
+<p class="btns"><a class="bt" href="doc-prd.html">閱讀網頁版</a><a class="bt ghost" href="https://github.com/a0982849453-del/home-advantage/blob/main/PRD.md">GitHub 原始檔</a></p></article><article class="dc" style="border-top-color:var(--pre)">
+<p class="kick" style="color:var(--pre)">AI 怎麼做</p><h3>CLAUDE.md 工作規則</h3><p>執行順序與必須遵守的規則：數字不手打、人工簽名不能代填、用字不超出資料、各版本說法一致。</p>
+<div class="st"><div><span class="num">10</span><small>條規則</small></div><div><span class="num">10</span><small>個執行步驟</small></div></div>
+<p class="sub" style="margin:10px 0 4px">內容</p><ul class="toc"><li><a href="doc-claude.html#skill">Skill</a></li><li><a href="doc-claude.html#語言">語言</a></li><li><a href="doc-claude.html#執行順序">執行順序</a></li><li><a href="doc-claude.html#規則">規則</a></li></ul>
+<p class="meta">原始檔 <code>CLAUDE.md</code>・最後更新 2026-12-09</p>
+<p class="btns"><a class="bt" href="doc-claude.html">閱讀網頁版</a><a class="bt ghost" href="https://github.com/a0982849453-del/home-advantage/blob/main/CLAUDE.md">GitHub 原始檔</a></p></article><article class="dc" style="border-top-color:var(--ret)">
+<p class="kick" style="color:var(--ret)">怎麼重複做</p><h3>Skill：update-report</h3><p>把「改了資料或文字後，讓網站、PDF、簡報、逐字稿重新對齊」固定成 8 個步驟，附檢查與不能做的事。</p>
+<div class="st"><div><span class="num">8</span><small>個步驟</small></div><div><span class="num">3</span><small>條禁止事項</small></div></div>
+<p class="sub" style="margin:10px 0 4px">內容</p><ul class="toc"><li><a href="doc-skill.html#步驟">步驟</a></li><li><a href="doc-skill.html#不能做的事">不能做的事</a></li><li><a href="doc-skill.html#回報格式">回報格式</a></li></ul>
+<p class="meta">原始檔 <code>.claude/skills/update-report/SKILL.md</code>・最後更新 2026-12-09</p>
+<p class="btns"><a class="bt" href="doc-skill.html">閱讀網頁版</a><a class="bt ghost" href="https://github.com/a0982849453-del/home-advantage/blob/main/.claude/skills/update-report/SKILL.md">GitHub 原始檔</a></p></article></div></section>
+<section class="s"><h2>需求改了，三份文件怎麼一起動</h2>
+<ol class="steps">
+<li><b>先改 PRD。</b>在「規格變更紀錄」寫下改了什麼、為什麼改；需要新功能就加一列需求和驗收標準。</li>
+<li><b>CLAUDE.md 定規則。</b>AI 開啟專案時自動讀取，第一條就是「需求以 PRD 為準」；有新的做事規則就加在這裡。</li>
+<li><b>Skill 跑流程。</b>對 Claude Code 說「重跑並更新報告」，AI 照 Skill 的 8 個步驟重跑分析、重建網站與 PDF。</li>
+<li><b>自動檢查把關。</b>Hook 檢查筆數，<code>check_consistency.py</code> 檢查網站、摘要、簡報、逐字稿的數字和用字一致。</li>
+<li><b>人確認後推上 GitHub。</b>網站一兩分鐘內自動更新；人工核對與簽名由人負責，AI 不能代填。</li></ol></section>
+<section class="s"><h2>還沒完成的需求</h2><p class="sub">從 PRD 的需求表自動讀出狀態不是「完成」的項目。</p><ul class="lim"><li><b>R2 空場期定義附出處</b>連結完成，<b>待人工簽名</b></li></ul></section></main>
+<footer><div class="w"><p>資料來源：<a href="https://www.football-data.co.uk/">football-data.co.uk</a> 歷年賽果（2017/18–2023/24 歐洲五大聯賽）。
+空場期日期出處見<a href="method.html">資料與定義</a>。</p>
+<p>本站所有數字由 <code>scripts/build_site.py</code> 從結果檔自動產生，最後產生日期 2026-12-09。
+原始碼與資料：<a href="https://github.com/a0982849453-del/home-advantage">GitHub</a>。</p></div></footer></body></html>

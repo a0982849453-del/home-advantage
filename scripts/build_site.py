@@ -13,8 +13,14 @@ from pathlib import Path
 from datetime import date
 from html import escape
 import json
+import re
 import shutil
+import subprocess
+import sys
 import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import mdlite
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "site"
@@ -32,7 +38,7 @@ METRICS = {
     "foul_diff": ("犯規主客差", "每場主隊犯規減客隊犯規。負數代表主隊被判犯規較少。", "num"),
 }
 NAV = [("index.html", "首頁"), ("analyze.html", "互動分析"), ("results.html", "分期結果"), ("model.html", "控制球隊強弱"),
-       ("method.html", "資料與定義"), ("verify.html", "查證紀錄"), ("downloads.html", "下載與重跑")]
+       ("method.html", "資料與定義"), ("verify.html", "查證紀錄"), ("downloads.html", "下載與重跑"), ("docs.html", "專案文件")]
 
 
 # ---------- formatting ----------
@@ -68,8 +74,8 @@ a{color:var(--link);text-underline-offset:2px}
 header.top{background:var(--pitch);color:#fff}
 header.top .w{display:flex;gap:24px;align-items:center;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
 .brand{font-weight:700;color:#fff;text-decoration:none;margin-right:auto}
-nav a{color:#d6ebdd;text-decoration:none;font-size:15px;margin-left:18px;white-space:nowrap}
-nav a[aria-current]{color:#fff;font-weight:700;border-bottom:2px solid #ffa466}
+header nav a{color:#d6ebdd;text-decoration:none;font-size:15px;margin-left:18px;white-space:nowrap}
+header nav a[aria-current]{color:#fff;font-weight:700;border-bottom:2px solid #ffa466}
 .hero{background:repeating-linear-gradient(90deg,var(--pitch) 0 90px,var(--pitch2) 90px 180px);color:#fff;padding:56px 0 48px}
 .hero h1{font-size:clamp(32px,5vw,56px);line-height:1.1;margin:0 0 14px}
 .hero p{max-width:40em;color:#e3f1e8;margin:0 0 10px;font-size:17px}
@@ -93,7 +99,7 @@ h3{font-size:18px;margin:0 0 6px}
 .card .more{font-size:14px}
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 18px}
 @media (max-width:900px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:560px){.grid3{grid-template-columns:1fr}.big{grid-template-columns:1fr}nav a{margin:0 14px 0 0}}
+@media (max-width:560px){.grid3{grid-template-columns:1fr}.big{grid-template-columns:1fr}header nav a{margin:0 14px 0 0}}
 figure{margin:0}
 .pan{border-top:2px solid var(--ink);padding-top:6px}
 .pan.all{border-top-color:var(--emp)}
@@ -133,13 +139,41 @@ form.tool select,form.tool input[type=text],form.tool input[type=date],form.tool
 button{font:inherit;font-weight:700;padding:8px 18px;border:0;border-radius:4px;background:var(--pitch);color:#fff;cursor:pointer}
 button.ghost{background:transparent;color:var(--link);border:1px solid var(--rule);font-weight:400;padding:6px 12px;margin:0 8px 8px 0}
 #out{margin-top:24px;min-height:200px}
+.flow{display:flex;align-items:stretch;gap:10px;flex-wrap:wrap}
+.flow .fl{flex:1 1 180px;display:flex;flex-direction:column;gap:2px;border:1px solid var(--rule);border-top:5px solid;padding:14px 16px;text-decoration:none;color:var(--ink);background:var(--bg)}
+.flow .fl:hover{background:var(--soft)}.flow .fl b{font-size:20px}.flow small,.flow span{color:var(--mute);font-size:13px}
+.flow .arr{align-self:center;font-size:24px;color:var(--mute)}
+@media (max-width:760px){.flow .arr{display:none}}
+.dcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.dc{border:1px solid var(--rule);border-top:5px solid;padding:18px 20px;display:flex;flex-direction:column}
+.dc h3{font-size:21px;margin:0 0 6px}.dc p{margin:0 0 8px}
+.st{display:flex;gap:18px;margin:6px 0 4px}.st .num{display:block;font-size:34px;line-height:1}.st small{color:var(--mute);font-size:13px}
+ul.toc{list-style:none;margin:0;padding:0;font-size:14px}ul.toc li{margin:0 0 4px}ul.toc li.l3{padding-left:14px;font-size:13px}
+.meta{color:var(--mute);font-size:13px}
+.btns{margin-top:auto;padding-top:10px}.bt{display:inline-block;background:var(--pitch);color:#fff;text-decoration:none;font-weight:700;padding:7px 14px;border-radius:4px;margin:0 8px 6px 0;font-size:14px}
+.bt.ghost{background:transparent;color:var(--link);border:1px solid var(--rule);font-weight:400}
+ol.steps{margin:0;padding-left:22px;max-width:58em}ol.steps li{margin:0 0 10px}
+.doc{display:grid;grid-template-columns:230px minmax(0,1fr);gap:44px;padding-top:32px}
+.side{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto;font-size:14px}
+.dsw a{display:block;padding:6px 10px;border-left:3px solid var(--rule);text-decoration:none;color:var(--ink)}
+.dsw a[aria-current]{border-left-color:var(--emp);font-weight:700;background:var(--soft)}
+@media (max-width:820px){.doc{grid-template-columns:1fr;gap:12px}.side{position:static;max-height:none}.side ul.toc{display:none}}
+.md{min-width:0;max-width:820px}.md h1{font-size:clamp(26px,3.4vw,36px);line-height:1.2;margin:0 0 6px}
+.md h2{font-size:24px;margin:36px 0 10px;padding-top:18px;border-top:1px solid var(--rule)}
+.md h3{font-size:19px;margin:24px 0 8px}.md p,.md li{max-width:50em}
+.md blockquote{margin:16px 0;padding:10px 16px;background:var(--soft);border-left:4px solid var(--emp)}.md blockquote p{margin:0}
+.md table{font-size:14px}.md td:first-child{white-space:nowrap}.md td,.md th{white-space:normal}.md hr{border:0;border-top:1px solid var(--rule);margin:24px 0}
+.md pre code{background:none;padding:0}
+dl.fm{display:grid;grid-template-columns:max-content 1fr;gap:6px 14px;background:var(--soft);padding:12px 16px;font-size:14px;margin:12px 0}
+dl.fm dt{font-weight:700}dl.fm dd{margin:0}
+.pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--rule);margin-top:36px;padding-top:14px}
 footer{background:var(--soft);color:var(--mute);font-size:14px;padding:24px 0;margin-top:24px}
 footer p{margin:0 0 4px}
 """
 
 
-def page(fname, title, body, hero=None):
-    nav = "".join(f'<a href="{h}"{" aria-current=page" if h == fname else ""}>{t}</a>' for h, t in NAV)
+def page(fname, title, body, hero=None, cur=None):
+    nav = "".join(f'<a href="{h}"{" aria-current=page" if h == (cur or fname) else ""}>{t}</a>' for h, t in NAV)
     head = hero or ""
     return f"""<!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -217,6 +251,108 @@ def forest(r, outcome, label):
                  f'<text x="{W - R + 12}" y="{yy + 4}">{sg(row.empty_coef)}<tspan class="ax"> ({sg(row.empty_lo)} 至 {sg(row.empty_hi)})</tspan></text>')
     o.append("</svg>")
     return "".join(o)
+
+
+
+# ---------- project documents platform ----------
+DOCS = [
+    {"key": "prd", "file": "PRD.md", "page": "doc-prd.html", "name": "PRD", "full": "PRD 需求規格書", "role": "要做什麼",
+     "who": "老師、組員、AI 代理", "color": "var(--emp)",
+     "what": "研究問題、範圍與非目標、時期與指標的定義、每一項需求的驗收標準，以及規格為什麼改過。"},
+    {"key": "claude", "file": "CLAUDE.md", "page": "doc-claude.html", "name": "CLAUDE.md", "full": "CLAUDE.md 工作規則", "role": "AI 怎麼做",
+     "who": "AI 代理（Claude Code 開啟專案時自動讀取）", "color": "var(--pre)",
+     "what": "執行順序與必須遵守的規則：數字不手打、人工簽名不能代填、用字不超出資料、各版本說法一致。"},
+    {"key": "skill", "file": ".claude/skills/update-report/SKILL.md", "page": "doc-skill.html", "name": "Skill", "full": "Skill：update-report",
+     "role": "怎麼重複做", "who": "AI 代理（說「重跑並更新報告」時啟用）", "color": "var(--ret)",
+     "what": "把「改了資料或文字後，讓網站、PDF、簡報、逐字稿重新對齊」固定成 8 個步驟，附檢查與不能做的事。"},
+]
+
+
+def doc_link(u):
+    if u.startswith(("http://", "https://", "#")):
+        return u
+    for d in DOCS:
+        if u == d["file"] or u.endswith("/" + d["file"]) or u == Path(d["file"]).name and d["key"] != "skill":
+            return d["page"]
+    return f"{REPO}/blob/main/{u.lstrip('./')}"
+
+
+def doc_info(d):
+    text = (ROOT / d["file"]).read_text(encoding="utf-8")
+    meta, body = mdlite.front_matter(text)
+    m = re.match(r"^#\s+(.*)\n", body)
+    title = m.group(1).strip() if m else d["full"]
+    if m:
+        body = body[m.end():]
+    html, toc = mdlite.convert(body, doc_link)
+    try:
+        upd = subprocess.run(["git", "log", "-1", "--format=%cs", "--", d["file"]], cwd=ROOT, capture_output=True,
+                             text=True).stdout.strip() or "尚未提交"
+    except OSError:
+        upd = "—"
+    if d["key"] == "prd":
+        reqs = re.findall(r"^\| R\d+ \|.*$", text, re.M)
+        done = sum(1 for r in reqs if r.rstrip(" |").split("|")[-1].strip().startswith("完成"))
+        changes = len(re.findall(r"^\| 20\d\d-\d\d-\d\d \|", text, re.M))
+        stats = [(len(reqs), "項需求"), (done, "項已完成"), (changes, "筆規格變更")]
+    elif d["key"] == "claude":
+        rules = re.findall(r"^\d+\.\s", text.split("## 規則", 1)[-1], re.M)
+        stats = [(len(rules), "條規則"), (text.count("python scripts/"), "個執行步驟")]
+    else:
+        stats = [(len(re.findall(r"^### ", text, re.M)), "個步驟"), (len(re.findall(r"^- ", text.split("## 不能做的事", 1)[-1].split("##")[0], re.M)), "條禁止事項")]
+    return {"title": title, "meta": meta, "html": html, "toc": toc, "updated": upd, "stats": stats,
+            "lines": text.count("\n") + 1}
+
+
+def p_docs(info):
+    flow = "".join(
+        f'<a class="fl" href="{d["page"]}" style="border-top-color:{d["color"]}"><small>第 {i + 1} 步・{d["role"]}</small><b>{d["name"]}</b><span>{d["who"]}</span></a>'
+        + '<span class="arr" aria-hidden="true">→</span>' for i, d in enumerate(DOCS))
+    flow += '<a class="fl" href="index.html" style="border-top-color:#ffa466"><small>第 4 步・產出</small><b>網站與報告</b><span>球迷、老師、任何想查證的人</span></a>'
+    cards = []
+    for d in DOCS:
+        f = info[d["key"]]
+        st = "".join(f'<div><span class="num">{n}</span><small>{t}</small></div>' for n, t in f["stats"])
+        toc = "".join(f'<li><a href="{d["page"]}#{sid}">{escape(t)}</a></li>' for lv, sid, t in f["toc"] if lv == 2)
+        cards.append(f"""<article class="dc" style="border-top-color:{d['color']}">
+<p class="kick" style="color:{d['color']}">{d['role']}</p><h3>{d['full']}</h3><p>{d['what']}</p>
+<div class="st">{st}</div>
+<p class="sub" style="margin:10px 0 4px">內容</p><ul class="toc">{toc}</ul>
+<p class="meta">原始檔 <code>{d['file']}</code>・最後更新 {f['updated']}</p>
+<p class="btns"><a class="bt" href="{d['page']}">閱讀網頁版</a><a class="bt ghost" href="{REPO}/blob/main/{d['file']}">GitHub 原始檔</a></p></article>""")
+    prd = (ROOT / "PRD.md").read_text(encoding="utf-8")
+    pending = [r for r in re.findall(r"^\| (R\d+) \| ([^|]+)\|.*\| ([^|]+) \|$", prd, re.M) if not r[2].strip().startswith("完成")]
+    pend = "".join(f"<li><b>{a} {mdlite.inline(b.strip(), doc_link)}</b>{mdlite.inline(c.strip(), doc_link)}</li>" for a, b, c in pending) or "<li>全部完成</li>"
+    body = f"""<div class="ph"><h1>專案文件平台</h1>
+<p>這個專題的做法不是自己寫程式，而是<b>下規格、定規則、固定流程</b>，再指揮 AI 代理完成。三份文件各管一件事，最後產出這個網站和所有報告。</p></div>
+<section class="s"><h2>三份文件怎麼分工</h2><div class="flow">{flow}</div></section>
+<section class="s"><h2>三份文件</h2><div class="dcs">{''.join(cards)}</div></section>
+<section class="s"><h2>需求改了，三份文件怎麼一起動</h2>
+<ol class="steps">
+<li><b>先改 PRD。</b>在「規格變更紀錄」寫下改了什麼、為什麼改；需要新功能就加一列需求和驗收標準。</li>
+<li><b>CLAUDE.md 定規則。</b>AI 開啟專案時自動讀取，第一條就是「需求以 PRD 為準」；有新的做事規則就加在這裡。</li>
+<li><b>Skill 跑流程。</b>對 Claude Code 說「重跑並更新報告」，AI 照 Skill 的 8 個步驟重跑分析、重建網站與 PDF。</li>
+<li><b>自動檢查把關。</b>Hook 檢查筆數，<code>check_consistency.py</code> 檢查網站、摘要、簡報、逐字稿的數字和用字一致。</li>
+<li><b>人確認後推上 GitHub。</b>網站一兩分鐘內自動更新；人工核對與簽名由人負責，AI 不能代填。</li></ol></section>
+<section class="s"><h2>還沒完成的需求</h2><p class="sub">從 PRD 的需求表自動讀出狀態不是「完成」的項目。</p><ul class="lim">{pend}</ul></section>"""
+    return page("docs.html", "專案文件", body)
+
+
+def p_doc(d, f):
+    side = "".join(f'<a href="{x["page"]}"{" aria-current=page" if x is d else ""}>{x["full"]}</a>' for x in DOCS)
+    toc = "".join(f'<li class="l{lv}"><a href="#{sid}">{escape(t)}</a></li>' for lv, sid, t in f["toc"])
+    fm = ""
+    if f["meta"]:
+        fm = '<dl class="fm">' + "".join(f"<dt>{escape(k)}</dt><dd>{escape(v)}</dd>" for k, v in f["meta"].items()) + "</dl>"
+    i = DOCS.index(d)
+    prev = f'<a href="{DOCS[i - 1]["page"]}">← {DOCS[i - 1]["full"]}</a>' if i else '<a href="docs.html">← 專案文件總覽</a>'
+    nxt = f'<a href="{DOCS[i + 1]["page"]}">{DOCS[i + 1]["full"]} →</a>' if i + 1 < len(DOCS) else '<a href="index.html">網站與報告 →</a>'
+    body = f"""<div class="doc"><aside class="side"><p class="sub" style="margin:0 0 6px"><a href="docs.html">專案文件</a></p>
+<nav class="dsw">{side}</nav><p class="sub" style="margin:18px 0 6px">本頁目錄</p><ul class="toc">{toc}</ul></aside>
+<article class="md"><p class="kick" style="color:{d['color']}">第 {i + 1} 步・{d['role']}</p><h1>{escape(f['title'])}</h1>
+<p class="meta">原始檔 <a href="{REPO}/blob/main/{d['file']}"><code>{d['file']}</code></a>・{f['lines']} 行・最後更新 {f['updated']}・讀者：{d['who']}</p>
+{fm}{f['html']}<p class="pn">{prev}{nxt}</p></article></div>"""
+    return page(d["page"], d["full"], body, cur="docs.html")
 
 
 # ---------- pages ----------
@@ -467,6 +603,9 @@ def main():
     n_all = export_data()
     pages = {"index.html": p_index(t, r, v, y, cnt), "analyze.html": p_analyze(n_all), "results.html": p_results(t), "model.html": p_model(r),
              "method.html": p_method(t, per, cnt), "verify.html": p_verify(v, y), "downloads.html": p_downloads()}
+    info = {d["key"]: doc_info(d) for d in DOCS}
+    pages["docs.html"] = p_docs(info)
+    pages.update({d["page"]: p_doc(d, info[d["key"]]) for d in DOCS})
     for name, html in pages.items():
         (OUT / name).write_text(html, encoding="utf-8")
     print(f"wrote {len(pages)} pages to {OUT.relative_to(ROOT)}/")

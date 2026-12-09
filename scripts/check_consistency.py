@@ -28,7 +28,8 @@ LIMITS = {"相關不等於因果": ["因果"], "單一聯賽樣本小": ["樣本
 
 
 def read(p: Path) -> str:
-    files = sorted(p.glob("*.html")) if p.is_dir() else [p]
+    # site/doc-*.html render PRD.md, CLAUDE.md and SKILL.md, which quote the banned wording on purpose
+    files = sorted(f for f in p.glob("*.html") if not f.name.startswith("doc-")) if p.is_dir() else [p]
     return "\n".join(f.read_text(encoding="utf-8") for f in files).replace("−", "-")
 
 
