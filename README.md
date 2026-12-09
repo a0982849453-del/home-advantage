@@ -4,6 +4,11 @@
 
 線上總結網頁：https://a0982849453-del.github.io/home-advantage/
 
+## 先讀這兩份
+
+1. [PRD.md](PRD.md)：需求規格書（研究問題、定義、需求與驗收標準、規格變更紀錄）
+2. [CLAUDE.md](CLAUDE.md)：給 AI 代理的工作規則
+
 ## 執行順序
 
 ```powershell
