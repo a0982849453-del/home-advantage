@@ -2,7 +2,7 @@
 
 資料來源：[football-data.co.uk](https://www.football-data.co.uk/)（五大聯賽，2017/18–2023/24）
 
-線上總結網頁：https://a0982849453-del.github.io/home-advantage/
+**專題網站：https://a0982849453-del.github.io/home-advantage/**（首頁、分期結果、控制球隊強弱、資料與定義、查證紀錄、下載與重跑，共 6 頁，由 `scripts/build_site.py` 從結果檔自動產生）
 
 ## 先讀這兩份
 
@@ -20,6 +20,7 @@ python scripts/regression.py     # 延伸挑戰：控制球隊強弱的迴歸
 python scripts/build_page.py     # 把結果做成一頁網頁 output/summary.html
 python scripts/make_pdf.py       # 用 Edge 產生兩份 PDF：A4 一頁版、A4 彩色版
 python scripts/make_slides_pdf.py  # 把 slides/project 的 6 頁簡報印成橫式 PDF
+python scripts/build_site.py      # 產生專題網站 site/（6 頁，GitHub Pages 首頁）
 python scripts/check_consistency.py  # 檢查網頁、摘要、簡報、逐字稿的數字、用字、限制是否一致
 python scripts/check_counts.py   # 筆數檢查（Hook 會自動執行）
 ```
@@ -39,6 +40,7 @@ python scripts/check_counts.py   # 筆數檢查（Hook 會自動執行）
 | `output/summary.html` | 同一份摘要的網頁版，圖表與數字由 `build_page.py` 從結果檔產生 |
 | `output/summary.pdf` | A4 一頁版（白底黑字、精簡說明），適合列印或繳交 |
 | `output/summary_A4_color.pdf` | A4 彩色版（和網頁一樣的配色與完整內容，3 頁） |
+| `site/` | 專題網站（6 頁靜態網頁，數字與圖表全部由程式從結果檔產生） |
 | `slides/project/` | 6 頁簡報的原始檔（每頁一個 HTML，含講者備註） |
 | `output/簡報_橫式.pdf` | 上台報告用的 6 頁橫式簡報（16:9） |
 | `output/口頭報告逐字稿.md` | 配合 6 頁簡報的逐字稿：完整版、三分鐘重點版、問答準備 |

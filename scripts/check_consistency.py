@@ -3,8 +3,8 @@
 1. Key numbers in output/summary.md and the slides (slides/project/slides/*.html) match
    output/home_advantage_table.csv and output/regression.csv (the web page builds its numbers
    from the CSVs, so it is consistent by construction).
-2. No overclaiming or outdated wording in the four versions: web page template, summary.md,
-   slides, script.
+2. No overclaiming or outdated wording in the five versions: web page template, summary.md,
+   slides, script, website (site/).
 3. Every version still lists the four limitations.
 Exit 1 with a list of problems if anything fails.  Usage:  python scripts/check_consistency.py
 """
@@ -19,6 +19,7 @@ DOCS = {
     "一頁摘要": ROOT / "output" / "summary.md",
     "簡報": ROOT / "slides" / "project" / "slides",
     "逐字稿": ROOT / "output" / "口頭報告逐字稿.md",
+    "網站": ROOT / "site",
 }
 # wording the project decided against (see PRD.md, section 8)
 BANNED = ["很可能", "會讓裁判", "證明觀眾", "觀眾造成", "黃牌尚未", "黃牌還沒有", "黃牌、犯規沒有", "黃牌、犯規數字沒有"]
@@ -77,7 +78,7 @@ def main():
         for p in problems:
             print("  -", p)
         sys.exit(1)
-    print(f"一致性檢查通過：{len(want)} 個關鍵數字、{len(BANNED)} 個禁用說法、{len(LIMITS)} 項限制，四個版本都一致。")
+    print(f"一致性檢查通過：{len(want)} 個關鍵數字、{len(BANNED)} 個禁用說法、{len(LIMITS)} 項限制，五個版本都一致。")
 
 
 if __name__ == "__main__":

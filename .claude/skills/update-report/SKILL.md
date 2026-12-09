@@ -1,6 +1,6 @@
 ---
 name: update-report
-description: 重跑「沒有觀眾，主場優勢還在嗎？」專題並更新所有報告：重新下載或分析資料、重建總結網頁與 PDF、橫式簡報 PDF，再檢查數字、用字與限制在網頁、一頁摘要、簡報、逐字稿四個版本是否一致，最後推上 GitHub。使用者說「重跑」「更新數字」「更新報告」「改了 periods.csv」「改了簡報或逐字稿」「檢查報告一不一致」「推上 GitHub」時使用，即使沒有明講 skill。
+description: 重跑「沒有觀眾，主場優勢還在嗎？」專題並更新所有報告：重新下載或分析資料、重建專題網站、總結網頁與 PDF、橫式簡報 PDF，再檢查數字、用字與限制在網頁、一頁摘要、簡報、逐字稿四個版本是否一致，最後推上 GitHub。使用者說「重跑」「更新數字」「更新報告」「改了 periods.csv」「改了簡報或逐字稿」「檢查報告一不一致」「推上 GitHub」時使用，即使沒有明講 skill。
 ---
 
 # 更新主場優勢報告
@@ -53,9 +53,10 @@ python scripts/regression.py
 python scripts/build_page.py
 python scripts/make_pdf.py
 python scripts/make_slides_pdf.py
+python scripts/build_site.py
 ```
 
-完成後確認頁數：`summary.pdf` 必須是 **1 頁**，`summary_A4_color.pdf` 3 頁，`簡報_橫式.pdf` 6 頁。一頁版超過 1 頁時，縮短文字，不要縮小字體。
+`build_site.py` 會重建 `site/` 的 6 頁網站（GitHub Pages 首頁）。完成後確認頁數：`summary.pdf` 必須是 **1 頁**，`summary_A4_color.pdf` 3 頁，`簡報_橫式.pdf` 6 頁。一頁版超過 1 頁時，縮短文字，不要縮小字體。
 
 ### 6. 一致性檢查
 
@@ -67,7 +68,7 @@ python scripts/check_counts.py
 `check_consistency.py` 檢查三件事，不通過就修到通過：
 
 1. 簡報與一頁摘要的關鍵數字，和結果 CSV 一致。
-2. 四個版本都沒有禁用說法，例如「很可能」「會讓裁判」「黃牌尚未核對」。用字原則：裁判受觀眾影響只能說「可能」，並註明是推論。
+2. 網站與四個報告版本都沒有禁用說法，例如「很可能」「會讓裁判」「黃牌尚未核對」。用字原則：裁判受觀眾影響只能說「可能」，並註明是推論。
 3. 四個版本都列出四項限制：因果、樣本、定義、查證。
 
 ### 7. 線上簡報

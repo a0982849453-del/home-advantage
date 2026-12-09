@@ -1,0 +1,411 @@
+"""Build the project website (static HTML, no JavaScript) into site/.
+
+Every number, chart and table is generated from the results files, so rerunning the
+pipeline and then this script keeps the site in step with the data:
+  output/home_advantage_table.csv, output/regression.csv, output/verification_sample.csv,
+  output/yellow_card_check.csv, config/periods.csv
+Pages: index (home), results, model, method, verify, downloads.
+GitHub Pages serves the repo root; the root index.html forwards to site/.
+Usage:  python scripts/build_site.py
+"""
+from pathlib import Path
+from datetime import date
+from html import escape
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "site"
+REPO = "https://github.com/a0982849453-del/home-advantage"
+TOTAL = "五大聯賽合計"
+ZH = {"Premier League": "英超", "La Liga": "西甲", "Bundesliga": "德甲", "Serie A": "義甲", "Ligue 1": "法甲",
+      TOTAL: "五大合計"}
+ORDER = [TOTAL, "Premier League", "La Liga", "Bundesliga", "Serie A", "Ligue 1"]
+PER = ["pre", "empty", "return"]
+PZH = {"pre": "疫情前", "empty": "空場期", "return": "觀眾回歸", "partial": "部分觀眾（排除）"}
+METRICS = {
+    "home_win": ("主場勝率", "主隊獲勝的比例。基準線是同聯賽疫情前的勝率，不是 50%，因為約四分之一是和局。", "pct"),
+    "goal_diff": ("主客進球差", "每場主隊進球減客隊進球。0 代表沒有主場優勢。", "num"),
+    "yellow_diff": ("黃牌主客差", "每場主隊黃牌減客隊黃牌。負數代表主隊少拿牌。", "num"),
+    "foul_diff": ("犯規主客差", "每場主隊犯規減客隊犯規。負數代表主隊被判犯規較少。", "num"),
+}
+NAV = [("index.html", "首頁"), ("results.html", "分期結果"), ("model.html", "控制球隊強弱"),
+       ("method.html", "資料與定義"), ("verify.html", "查證紀錄"), ("downloads.html", "下載與重跑")]
+
+
+# ---------- formatting ----------
+def sg(x, d=2):
+    s = f"{x:+.{d}f}"
+    return s.replace("-", "−")
+
+
+def pc(x, d=1):
+    return f"{x * 100:.{d}f}%"
+
+
+def fmt(kind, x):
+    return pc(x) if kind == "pct" else sg(x)
+
+
+def ci(kind, lo, hi):
+    if kind == "pct":
+        return f"{lo * 100:.1f}–{hi * 100:.1f}%"
+    return f"{sg(lo)} 至 {sg(hi)}"
+
+
+# ---------- page shell ----------
+CSS = """
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1410);--ink:light-dark(#13201a,#e6eee8);--mute:light-dark(#56645c,#9fb0a6);
+--rule:light-dark(#dfe6e1,#26342c);--soft:light-dark(#f3f6f4,#131f18);--pitch:light-dark(#0f5a33,#0b3d24);--pitch2:light-dark(#11633a,#0d4429);
+--pre:light-dark(#66737a,#a3afb5);--emp:light-dark(#c2410c,#ff8a4c);--ret:light-dark(#1f7a45,#4cc27a);--link:light-dark(#0f5a33,#7fd6a2)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif}
+a{color:var(--link);text-underline-offset:2px}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+.num{font-family:"Barlow Condensed","Noto Sans TC",sans-serif;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+header.top{background:var(--pitch);color:#fff}
+header.top .w{display:flex;gap:24px;align-items:center;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+.brand{font-weight:700;color:#fff;text-decoration:none;margin-right:auto}
+nav a{color:#d6ebdd;text-decoration:none;font-size:15px;margin-left:18px;white-space:nowrap}
+nav a[aria-current]{color:#fff;font-weight:700;border-bottom:2px solid #ffa466}
+.hero{background:repeating-linear-gradient(90deg,var(--pitch) 0 90px,var(--pitch2) 90px 180px);color:#fff;padding:56px 0 48px}
+.hero h1{font-size:clamp(32px,5vw,56px);line-height:1.1;margin:0 0 14px}
+.hero p{max-width:40em;color:#e3f1e8;margin:0 0 10px;font-size:17px}
+.kick{font-size:14px;font-weight:700;color:#ffa466;margin:0 0 8px;letter-spacing:.02em}
+.ph{padding:40px 0 8px}
+.ph h1{font-size:clamp(28px,3.6vw,40px);margin:0 0 8px;line-height:1.2}
+.ph p{color:var(--mute);margin:0;max-width:52em}
+section.s{padding:32px 0;border-bottom:1px solid var(--rule)}
+section.s:last-of-type{border-bottom:0}
+h2{font-size:clamp(22px,2.4vw,28px);line-height:1.25;margin:0 0 8px}
+h3{font-size:18px;margin:0 0 6px}
+.sub{color:var(--mute);margin:0 0 18px;max-width:58em}
+.big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:28px 0 0;max-width:720px}
+.big div{background:rgba(255,255,255,.08);border-top:4px solid #a3afb5;padding:14px 16px}
+.big div.e{border-top-color:#ffa466}.big div.r{border-top-color:#6fd39a}
+.big .num{display:block;font-size:44px;line-height:1}
+.big small{color:#d6ebdd;font-size:13px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{border:1px solid var(--rule);border-top:4px solid var(--emp);padding:18px 20px;background:var(--bg)}
+.card p{margin:0 0 8px}
+.card .more{font-size:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 18px}
+@media (max-width:900px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.grid3{grid-template-columns:1fr}.big{grid-template-columns:1fr}nav a{margin:0 14px 0 0}}
+figure{margin:0}
+.pan{border-top:2px solid var(--ink);padding-top:6px}
+.pan.all{border-top-color:var(--emp)}
+.pan figcaption{display:flex;justify-content:space-between;gap:8px;font-size:14px}
+.pan figcaption span{color:var(--mute)}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font:600 13px "Barlow Condensed","Noto Sans TC",sans-serif;fill:var(--ink)}
+svg text.ax{font-weight:400;fill:var(--mute)}
+.lg{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin:0 0 14px}
+.lg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:0}
+.tw{overflow-x:auto;margin:18px 0 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{color:var(--mute);font-weight:400;border-bottom:2px solid var(--ink);white-space:nowrap}
+td.r,th.r{text-align:right}
+td small{color:var(--mute);display:block;font-size:12px;white-space:nowrap}
+tr.e td:first-child,tr.e td:nth-child(2){color:var(--emp);font-weight:700}
+.ok{color:var(--ret);font-weight:700}.no{color:var(--emp);font-weight:700}
+.box{background:var(--soft);border-left:4px solid var(--emp);padding:14px 18px;margin:18px 0 0}
+.box p{margin:0 0 6px}.box p:last-child{margin:0}
+ul.lim{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+ul.lim li{border-top:1px solid var(--rule);padding-top:10px}
+ul.lim b{display:block}
+code{font-size:14px;background:var(--soft);padding:1px 5px;border-radius:3px}
+pre{background:var(--soft);padding:14px 16px;overflow-x:auto;font-size:14px;line-height:1.5}
+.dl li{margin:0 0 10px}
+.dl small{color:var(--mute)}
+table.pt td:nth-child(-n+3){white-space:nowrap}
+footer{background:var(--soft);color:var(--mute);font-size:14px;padding:24px 0;margin-top:24px}
+footer p{margin:0 0 4px}
+"""
+
+
+def page(fname, title, body, hero=None):
+    nav = "".join(f'<a href="{h}"{" aria-current=page" if h == fname else ""}>{t}</a>' for h, t in NAV)
+    head = hero or ""
+    return f"""<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{escape(title)}｜沒有觀眾，主場優勢還在嗎？</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="top"><div class="w"><a class="brand" href="index.html">沒有觀眾，主場優勢還在嗎？</a><nav>{nav}</nav></div></header>
+{head}<main class="w">{body}</main>
+<footer><div class="w"><p>資料來源：<a href="https://www.football-data.co.uk/">football-data.co.uk</a> 歷年賽果（2017/18–2023/24 歐洲五大聯賽）。
+空場期日期出處見<a href="method.html">資料與定義</a>。</p>
+<p>本站所有數字由 <code>scripts/build_site.py</code> 從結果檔自動產生，最後產生日期 {date.today():%Y-%m-%d}。
+原始碼與資料：<a href="{REPO}">GitHub</a>。</p></div></footer></body></html>"""
+
+
+# ---------- charts ----------
+COL = {"pre": "var(--pre)", "empty": "var(--emp)", "return": "var(--ret)"}
+
+
+def panel(t, league, m, kind, lo_all, hi_all):
+    """One small-multiple panel: 3 periods, point + 95% CI, values under the axis."""
+    W, H, L, R, T, B = 300, 170, 34, 10, 10, 46
+    d = t[t.league == league].set_index("period")
+    span = hi_all - lo_all
+    y = lambda v: T + (hi_all - v) / span * (H - T - B)
+    xs = {p: L + (i + .5) * (W - L - R) / 3 for i, p in enumerate(PER)}
+    out = [f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{escape(ZH[league])} {METRICS[m][0]}">']
+    # axis ticks
+    step = .05 if kind == "pct" else (.1 if span <= .9 else .2)
+    v = (int(lo_all / step) - 1) * step
+    while v <= hi_all + 1e-9:
+        if v >= lo_all - 1e-9:
+            lab = f"{v * 100:.0f}%" if kind == "pct" else (f"{v:+.1f}".replace("-", "−") if abs(v) > 1e-9 else "0")
+            out.append(f'<line x1="{L}" x2="{W - R}" y1="{y(v):.1f}" y2="{y(v):.1f}" stroke="var(--rule)"/>'
+                       f'<text class="ax" x="{L - 4}" y="{y(v) + 4:.1f}" text-anchor="end">{lab}</text>')
+        v += step
+    ref = d.loc["pre", m] if kind == "pct" else 0.0
+    out.append(f'<line x1="{L}" x2="{W - R}" y1="{y(ref):.1f}" y2="{y(ref):.1f}" stroke="var(--mute)" stroke-dasharray="4 3"/>')
+    for p in PER:
+        r = d.loc[p]
+        x = xs[p]
+        out.append(f'<line x1="{x:.1f}" x2="{x:.1f}" y1="{y(r[m + "_lo"]):.1f}" y2="{y(r[m + "_hi"]):.1f}" '
+                   f'stroke="{COL[p]}" stroke-width="3" stroke-linecap="round" opacity=".55"/>')
+        fill = "var(--bg)" if p == "empty" else COL[p]
+        out.append(f'<circle cx="{x:.1f}" cy="{y(r[m]):.1f}" r="6" fill="{fill}" stroke="{COL[p]}" stroke-width="3"/>')
+        out.append(f'<text x="{x:.1f}" y="{H - 26}" text-anchor="middle" class="ax">{PZH[p]}</text>'
+                   f'<text x="{x:.1f}" y="{H - 8}" text-anchor="middle" style="fill:{COL[p]}">{fmt(kind, r[m])}</text>')
+    out.append("</svg>")
+    n = " / ".join(f"{int(d.loc[p, 'n']):,}" for p in PER)
+    cls = "pan all" if league == TOTAL else "pan"
+    return f'<figure class="{cls}"><figcaption><b>{ZH[league]}</b><span>n = {n}</span></figcaption>{"".join(out)}</figure>'
+
+
+def legend():
+    return ('<p class="lg"><span><i style="background:var(--pre)"></i>疫情前</span>'
+            '<span><i style="border:3px solid var(--emp);width:12px;height:12px"></i>空場期</span>'
+            '<span><i style="background:var(--ret)"></i>觀眾回歸</span><span>直線＝95% 信賴區間；虛線＝比較基準</span></p>')
+
+
+def forest(r, outcome, label):
+    d = r[r.outcome == outcome].set_index("league").loc[ORDER]
+    lo, hi = min(d.empty_lo.min(), 0) - .05, max(d.empty_hi.max(), 0) + .05
+    W, L, R, rowh = 700, 80, 190, 36
+    H = rowh * len(d) + 30
+    x = lambda v: L + (v - lo) / (hi - lo) * (W - L - R)
+    o = [f'<svg viewBox="0 0 {W} {H}" role="img" aria-label="{escape(label)}">',
+         f'<line x1="{x(0):.1f}" x2="{x(0):.1f}" y1="0" y2="{H - 24}" stroke="var(--mute)" stroke-dasharray="4 3"/>',
+         f'<text class="ax" x="{x(0):.1f}" y="{H - 6}" text-anchor="middle">0（沒有變化）</text>']
+    for i, (lg, row) in enumerate(d.iterrows()):
+        yy = 18 + i * rowh
+        sig = row.empty_lo > 0 or row.empty_hi < 0
+        o.append(f'<text x="0" y="{yy + 4}" style="font-weight:{700 if lg == TOTAL else 600}">{ZH[lg]}</text>'
+                 f'<line x1="{x(row.empty_lo):.1f}" x2="{x(row.empty_hi):.1f}" y1="{yy}" y2="{yy}" stroke="var(--emp)" stroke-width="4" stroke-linecap="round" opacity=".5"/>'
+                 f'<circle cx="{x(row.empty_coef):.1f}" cy="{yy}" r="6" fill="{"var(--emp)" if sig else "var(--bg)"}" stroke="var(--emp)" stroke-width="3"/>'
+                 f'<text x="{W - R + 12}" y="{yy + 4}">{sg(row.empty_coef)}<tspan class="ax"> ({sg(row.empty_lo)} 至 {sg(row.empty_hi)})</tspan></text>')
+    o.append("</svg>")
+    return "".join(o)
+
+
+# ---------- pages ----------
+def p_index(t, r, v, y, cnt):
+    tot = t[t.league == TOTAL].set_index("period")
+    g = tot.goal_diff
+    drop = 1 - g["empty"] / g["pre"]
+    lg = t[t.league != TOTAL].pivot(index="league", columns="period", values="goal_diff")
+    ch = (lg["empty"] - lg["pre"]).sort_values()
+    most, least = [ZH[x] for x in ch.index[:2]], ZH[ch.index[-1]]
+    yl = t[t.league != TOTAL].pivot(index="league", columns="period", values="yellow_diff")
+    shrink = int((yl["empty"].abs() < yl["pre"].abs()).sum())
+    rg = r[(r.league == TOTAL)].set_index("outcome")
+    hero = f"""<div class="hero"><div class="w"><p class="kick">運動情報專題｜歐洲五大聯賽 2017/18–2023/24</p>
+<h1>沒有觀眾，<br>主場優勢還在嗎？</h1>
+<p>2020 年新冠疫情，歐洲足球聯賽有將近一季空場比賽，形成一個天然實驗。我們用 {sum(cnt.values()):,} 場比賽（扣除過渡期後分析 {int(tot.n.sum()):,} 場），比較疫情前、空場期、觀眾回歸三個時期的主場優勢。</p>
+<div class="big"><div><span class="num">{sg(g['pre'])}</span><small>疫情前・每場主客進球差</small></div>
+<div class="e"><span class="num">{sg(g['empty'])}</span><small>空場期</small></div>
+<div class="r"><span class="num">{sg(g['return'])}</span><small>觀眾回歸</small></div></div></div></div>"""
+    body = f"""
+<section class="s"><h2>一句話結論</h2>
+<p class="sub" style="font-size:18px;color:var(--ink)">沒有觀眾，主場優勢還在，但少了 {drop * 100:.0f}%（將近六成）；觀眾回來後幾乎恢復。少掉的那一塊，可能有一部分和裁判判罰有關，但這是推論，資料無法證明原因。</p></section>
+<section class="s"><h2>三個發現</h2><div class="cards">
+<div class="card"><h3>主場優勢少了將近六成</h3><p>每場主客進球差從 <b class="num">{sg(g['pre'])}</b> 降到 <b class="num">{sg(g['empty'])}</b>；主場勝率從 {pc(tot.home_win['pre'])} 降到 {pc(tot.home_win['empty'])}，回歸後 {pc(tot.home_win['return'])}。</p><p class="more"><a href="results.html">看分期、分聯盟的圖表 →</a></p></div>
+<div class="card"><h3>各聯盟不一樣</h3><p>掉最多的是{most[0]}和{most[1]}，變化最小的是{least}。單一聯盟空場期只有 {int(t[(t.league != TOTAL) & (t.period == 'empty')].n.min())}–{int(t[(t.league != TOTAL) & (t.period == 'empty')].n.max())} 場，信賴區間很寬。</p><p class="more"><a href="results.html#goal_diff">看各聯盟比較 →</a></p></div>
+<div class="card"><h3>裁判判罰的主客差消失</h3><p>主隊每場少拿的黃牌從 <b class="num">{sg(tot.yellow_diff['pre'])}</b> 變成 <b class="num">{sg(tot.yellow_diff['empty'])}</b>，{shrink} 個聯盟都更接近 0；犯規差也一樣。</p><p class="more"><a href="results.html#yellow_diff">看黃牌與犯規 →</a></p></div>
+</div></section>
+<section class="s"><h2>會不會只是強隊剛好在客場？</h2>
+<p class="sub">把每支球隊每一季的實力固定住後，空場期每場進球差仍減少 <b class="num">{abs(rg.loc['goal_diff', 'empty_coef']):.2f}</b> 球（95% 信賴區間 {sg(rg.loc['goal_diff', 'empty_lo'])} 至 {sg(rg.loc['goal_diff', 'empty_hi'])}），主隊每場多拿 <b class="num">{rg.loc['yellow_diff', 'empty_coef']:.2f}</b> 張黃牌。結果和不控制時幾乎一樣。 <a href="model.html">看迴歸模型 →</a></p></section>
+<section class="s"><h2>這些數字可以相信嗎？</h2><div class="cards">
+<div class="card" style="border-top-color:var(--ret)"><h3>比分抽查 {int(v.agree.sum())}/{len(v)} 一致</h3><p>每個聯盟隨機抽 10 場，和維基百科比對比數，每場都附連結。</p><p class="more"><a href="verify.html">看查證紀錄 →</a></p></div>
+<div class="card" style="border-top-color:var(--ret)"><h3>黃牌抽查 {int((y.match == 'yes').sum())}/{len(y)} 一致</h3><p>空場期每個聯盟抽 1 場，和兩個外部網站比對。</p><p class="more"><a href="verify.html#cards">看黃牌核對 →</a></p></div>
+<div class="card" style="border-top-color:var(--ret)"><h3>空場日期都有出處</h3><p>每個聯盟、每個時期的起訖日都附官方或主流媒體的連結。</p><p class="more"><a href="method.html#periods">看時期定義 →</a></p></div>
+</div></section>
+<section class="s"><h2>讀數字前請注意</h2>{limits()}</section>"""
+    return page("index.html", "首頁", body, hero)
+
+
+def limits():
+    return """<ul class="lim">
+<li><b>相關不等於因果</b>空場期間還有五人換人制、賽程擠壓，VAR 也陸續引進；觀眾是最大的變化，但不是唯一的變化。</li>
+<li><b>單一聯盟樣本小</b>空場期每個聯盟只有 290–470 場，信賴區間很寬；下結論請看五大聯賽合計。</li>
+<li><b>空場的定義會影響結果</b>只開放少量觀眾的 380 場已排除；2021 年底巴伐利亞、薩克森兩州的德甲已空場，仍算「觀眾回歸」。</li>
+<li><b>查證有範圍</b>比分抽查 50 場、黃牌抽查 5 場，都與外部來源一致，但空場期只占少數；犯規數沒有獨立核對。</li></ul>"""
+
+
+def p_results(t):
+    secs = []
+    for m, (name, desc, kind) in METRICS.items():
+        sub = t
+        lo_all = min(sub[m + "_lo"].min(), 0 if kind != "pct" else sub[m + "_lo"].min())
+        hi_all = max(sub[m + "_hi"].max(), 0 if kind != "pct" else sub[m + "_hi"].max())
+        pad = (hi_all - lo_all) * .06
+        panels = "".join(panel(t, lg, m, kind, lo_all - pad, hi_all + pad) for lg in ORDER)
+        rows = []
+        for lg in ORDER:
+            for p in PER:
+                rr = t[(t.league == lg) & (t.period == p)].iloc[0]
+                rows.append(f'<tr class="{"e" if p == "empty" else ""}"><td>{ZH[lg]}</td><td>{PZH[p]}</td>'
+                            f'<td class="r num">{int(rr.n):,}</td><td class="r num">{fmt(kind, rr[m])}</td>'
+                            f'<td class="r">{ci(kind, rr[m + "_lo"], rr[m + "_hi"])}</td></tr>')
+        table = ('<details><summary>展開數字表（樣本數與 95% 信賴區間）</summary><div class="tw"><table><tr><th>聯盟</th><th>時期</th>'
+                 f'<th class="r">場數 n</th><th class="r">{name}</th><th class="r">95% 信賴區間</th></tr>{"".join(rows)}</table></div></details>')
+        secs.append(f'<section class="s" id="{m}"><h2>{name}</h2><p class="sub">{desc}</p>{legend()}'
+                    f'<div class="grid3">{panels}</div>{table}</section>')
+    trap = """<div class="box"><p><b>統計陷阱：樣本數與比較基準</b></p>
+<p>1. 每張小圖標題旁的 n 是場數。空場期單一聯盟只有幾百場，信賴區間（直線）比疫情前長很多；直線跨過虛線，就不能說有差別。</p>
+<p>2. 主場勝率的基準是<b>同聯盟疫情前</b>（虛線），不是 50%。約四分之一的比賽是和局，所以就算沒有主場優勢，主場勝率也不會是 50%。</p></div>"""
+    body = (f'<div class="ph"><h1>分期、分聯盟結果</h1><p>四個指標，每個都分疫情前、空場期、觀眾回歸三期，五大聯賽合計與五個聯盟各一張圖。'
+            f'信賴區間：勝率用 Wilson 法，平均差用常態近似，皆為 95%。</p>{trap}</div>' + "".join(secs))
+    return page("results.html", "分期結果", body)
+
+
+def p_model(r):
+    rows = []
+    for oc, lab in [("goal_diff", "進球差（球）"), ("yellow_diff", "黃牌差（張）")]:
+        for lg in ORDER:
+            x = r[(r.outcome == oc) & (r.league == lg)].iloc[0]
+            rows.append(f'<tr><td>{lab}</td><td>{ZH[lg]}</td><td class="r num">{int(x.n):,}</td>'
+                        f'<td class="r num">{sg(x.raw_empty_minus_pre)}</td><td class="r num">{sg(x.empty_coef)}</td>'
+                        f'<td class="r">{sg(x.empty_lo)} 至 {sg(x.empty_hi)}</td>'
+                        f'<td class="r num">{sg(x.return_coef)}</td><td class="r">{sg(x.return_lo)} 至 {sg(x.return_hi)}</td></tr>')
+    body = f"""<div class="ph"><h1>控制球隊強弱後，空場效果還在嗎？</h1>
+<p>延伸挑戰。擔心的是：空場期剛好強隊比較常在客場，讓主場優勢看起來變小。所以我們把每支球隊每一季的實力固定住，再看空場的效果。</p></div>
+<section class="s"><h2>空場期的變化（和疫情前相比）</h2>
+<p class="sub">實心點＝95% 信賴區間不含 0；空心點＝含 0，不能確定有變化。</p>
+<div style="display:grid;gap:32px;max-width:820px">
+<figure class="pan all"><figcaption><b>每場主客進球差的變化</b><span>負數＝主場優勢變小</span></figcaption>{forest(r, 'goal_diff', '進球差')}</figure>
+<figure class="pan all"><figcaption><b>每場黃牌主客差的變化</b><span>正數＝主隊少拿牌的優勢變小</span></figcaption>{forest(r, 'yellow_diff', '黃牌差')}</figure></div></section>
+<section class="s"><h2>模型</h2>
+<p class="sub">每場比賽一列，用最小平方法（OLS），標準誤用穩健的 HC1。</p>
+<pre>y = 聯盟基準 + b1 × 空場期 + b2 × 觀眾回歸 + 主隊當季實力 − 客隊當季實力 + 誤差</pre>
+<p class="sub">y 是每場進球差或黃牌差；b1 就是「同一季、同樣兩隊交手時，空場期比疫情前多或少多少」。每隊每季各估一個實力值，所以升降級或戰力變化不會干擾比較。</p>
+<p class="sub">為什麼結果和不控制時幾乎一樣？聯賽是雙循環賽制，每隊和每個對手主客場各踢一次，實力差異本來就大致抵銷。</p>
+<div class="tw"><table><tr><th>指標</th><th>聯盟</th><th class="r">n</th><th class="r">原始差</th><th class="r">空場效果 b1</th><th class="r">95% 信賴區間</th><th class="r">回歸效果 b2</th><th class="r">95% 信賴區間</th></tr>{''.join(rows)}</table></div></section>"""
+    return page("model.html", "控制球隊強弱", body)
+
+
+def p_method(t, per, cnt):
+    prow = []
+    for _, x in per.iterrows():
+        chk = escape(str(x.human_checked)) if pd.notna(x.human_checked) and str(x.human_checked).strip() else '<span class="no">待人工核對</span>'
+        prow.append(f'<tr class="{"e" if x.period == "empty" else ""}"><td>{ZH[x.league]}</td><td>{PZH[x.period]}</td>'
+                    f'<td class="num">{x.start} → {x.end}</td><td><a href="{escape(x.source)}">出處</a></td>'
+                    f'<td><small style="white-space:normal">{escape(str(x.note))}</small></td><td>{chk}</td></tr>')
+    n = t[t.league == TOTAL].set_index("period").n
+    body = f"""<div class="ph"><h1>資料與定義</h1><p>資料從哪裡來、時期怎麼切、指標怎麼算、哪些比賽被排除。</p></div>
+<section class="s"><h2>資料來源</h2>
+<p class="sub"><a href="https://www.football-data.co.uk/">football-data.co.uk</a> 歷年賽果 CSV：英超、西甲、德甲、義甲、法甲，2017/18–2023/24 共 7 季，含比分、射門、黃紅牌、犯規。下載程式有快取，重跑不會重複下載。</p>
+<p class="sub">分析樣本：疫情前 {int(n['pre']):,} 場、空場期 {int(n['empty']):,} 場、觀眾回歸 {int(n['return']):,} 場，合計 {int(n.sum()):,} 場。資料共 {sum(cnt.values()):,} 場，另外排除兩種過渡比賽：只開放少量觀眾的 {cnt.get('partial', 0)} 場，以及停賽前已經空場、但還不在空場期內的 {cnt.get('excluded', 0)} 場（例如 2020 年 3 月 11 日門興對科隆）。</p></section>
+<section class="s" id="periods"><h2>時期定義與出處</h2>
+<p class="sub">每個聯盟停賽、復賽、開放觀眾的日期都不同，所以分別定義。由 AI 建議定義並附出處，再由人逐列點開核對；最後一欄是人工核對狀態。</p>
+<div class="tw"><table class="pt"><tr><th>聯盟</th><th>時期</th><th>起訖日</th><th>出處</th><th>說明</th><th>人工核對</th></tr>{''.join(prow)}</table></div></section>
+<section class="s"><h2>指標</h2><div class="tw"><table><tr><th>指標</th><th>算法</th><th>信賴區間</th></tr>
+<tr><td>主場勝率</td><td>主隊獲勝場數 ÷ 場數</td><td>Wilson 95%</td></tr>
+<tr><td>主客進球差</td><td>每場主隊進球 − 客隊進球，取平均</td><td>常態近似 95%</td></tr>
+<tr><td>黃牌主客差</td><td>每場主隊黃牌 − 客隊黃牌，取平均</td><td>常態近似 95%</td></tr>
+<tr><td>犯規主客差</td><td>每場主隊犯規 − 客隊犯規，取平均</td><td>常態近似 95%</td></tr></table></div></section>
+<section class="s"><h2>自動筆數檢查（Hook）</h2>
+<p class="sub">Claude Code 每執行完一個指令，就自動跑 <code>scripts/check_counts.py</code>：每個聯盟每季場數是否等於隊數 ×（隊數 − 1）（2019/20 法甲提前結束為例外）、有沒有重複比賽、分期後各期場數加總是否等於資料筆數。不符時回傳錯誤，AI 必須停下來處理。</p></section>
+<section class="s"><h2>限制</h2>{limits()}</section>"""
+    return page("method.html", "資料與定義", body)
+
+
+def p_verify(v, y):
+    vs = v.groupby("league").agg(n=("agree", "size"), ok=("agree", "sum"), emp=("period", lambda s: (s == "empty").sum()))
+    srow = "".join(f'<tr><td>{ZH[lg]}</td><td class="r num">{int(x.n)}</td><td class="r num">{int(x.ok)}</td><td class="r num">{int(x.emp)}</td></tr>'
+                   for lg, x in vs.loc[[l for l in ORDER[1:]]].iterrows())
+    vrow = "".join(
+        f'<tr class="{"e" if x.period == "empty" else ""}"><td>{ZH[x.league]}</td><td>{PZH[x.period]}</td><td class="num">{x.date}</td>'
+        f'<td>{escape(x.home)} – {escape(x.away)}</td><td class="r num">{x.fd_score}</td><td class="r num">{x.wiki_score}</td>'
+        f'<td>{"<span class=ok>一致</span>" if x.agree else "<span class=no>不一致</span>"}</td><td><a href="{escape(x.wiki_url)}">維基百科</a></td></tr>'
+        for _, x in v.sort_values(["league", "date"]).iterrows())
+    yrow = "".join(
+        f'<tr><td>{ZH[x.league]}</td><td class="num">{x.date}</td><td>{escape(x.home)} – {escape(x.away)}</td>'
+        f'<td class="r num">{x.our_home_yellow}–{x.our_away_yellow}</td><td class="r num">{x.source_home_yellow}–{x.source_away_yellow}</td>'
+        f'<td>{"<span class=ok>一致</span>" if x.match == "yes" else "<span class=no>不一致</span>"}</td>'
+        f'<td><a href="{escape(x.source_1)}">來源 1</a>・<a href="{escape(x.source_2)}">來源 2</a></td><td><small style="white-space:normal">{escape(str(x.note))}</small></td></tr>'
+        for _, x in y.iterrows())
+    body = f"""<div class="ph"><h1>查證紀錄</h1><p>資料是否正確，用獨立來源抽查。每一列都附連結，任何人都可以點開再核對一次。</p></div>
+<section class="s"><h2>比分抽查：{int(v.agree.sum())}/{len(v)} 一致</h2>
+<p class="sub">每個聯盟隨機抽 10 場，和英文維基百科的賽季賽果表比對比數。注意：其中只有 {int((v.period == 'empty').sum())} 場在空場期；維基百科也可能抄自相同的資料源，不算完全獨立。</p>
+<div class="tw" style="max-width:520px"><table><tr><th>聯盟</th><th class="r">抽查</th><th class="r">一致</th><th class="r">其中空場期</th></tr>{srow}</table></div>
+<details><summary>展開全部 {len(v)} 場</summary><div class="tw"><table><tr><th>聯盟</th><th>時期</th><th>日期</th><th>比賽</th><th class="r">我們的資料</th><th class="r">維基百科</th><th>結果</th><th>連結</th></tr>{vrow}</table></div></details></section>
+<section class="s" id="cards"><h2>黃牌抽查：{int((y.match == 'yes').sum())}/{len(y)} 一致</h2>
+<p class="sub">空場期每個聯盟抽 1 場，和兩個外部網站比對主客隊黃牌數（主–客）。有 2 場各網站之間說法不同，以多數為準，說明欄有寫。教練吃的牌不算。</p>
+<div class="tw"><table><tr><th>聯盟</th><th>日期</th><th>比賽</th><th class="r">我們的資料</th><th class="r">外部網站</th><th>結果</th><th>來源</th><th>說明</th></tr>{yrow}</table></div></section>
+<section class="s"><h2>還沒核對的部分</h2>
+<p class="sub">犯規數沒有獨立來源核對；空場期日期的出處雖然都附了連結，人工核對狀態見<a href="method.html#periods">時期定義</a>表的最後一欄。</p></section>"""
+    return page("verify.html", "查證紀錄", body)
+
+
+def p_downloads():
+    files = [
+        ("../output/summary.html", "一頁情報摘要（網頁版）", "寫給球迷團體看的一頁總結"),
+        ("../output/summary.pdf", "一頁情報摘要（A4 PDF）", "白底黑字，適合列印"),
+        ("../output/summary_A4_color.pdf", "一頁情報摘要（A4 彩色 PDF，3 頁）", "和網頁同樣配色"),
+        ("../output/簡報_橫式.pdf", "6 頁報告簡報（16:9 PDF）", "上台報告用"),
+        ("../output/口頭報告逐字稿.md", "口頭報告逐字稿", "完整版、三分鐘版、問答準備"),
+        ("../output/home_advantage_table.csv", "指標表 CSV", "分期、分聯盟，含 n 與 95% 信賴區間"),
+        ("../output/regression.csv", "迴歸結果 CSV", "控制球隊強弱後的空場效果"),
+        ("../output/verification_sample.csv", "比分抽查 CSV", "50 場與維基百科比對"),
+        ("../output/yellow_card_check.csv", "黃牌抽查 CSV", "5 場與外部網站比對"),
+        ("../config/periods.csv", "時期定義 CSV", "各聯盟起訖日與出處"),
+        ("../PRD.md", "PRD 需求規格書", "研究問題、定義、需求與驗收標準"),
+    ]
+    lis = []
+    for href, name, note in files:
+        p = (OUT / href).resolve()
+        size = f"{p.stat().st_size / 1024:,.0f} KB" if p.exists() else "檔案不存在"
+        lis.append(f'<li><a href="{escape(href)}">{name}</a> <small>{note}・{size}</small></li>')
+    body = f"""<div class="ph"><h1>下載與重跑</h1><p>所有報告、資料和程式都公開，任何人都可以重跑一次得到同樣的數字。</p></div>
+<section class="s"><h2>報告與資料</h2><ul class="dl">{''.join(lis)}</ul></section>
+<section class="s"><h2>自己重跑一次</h2>
+<p class="sub">需要 Python 3（pandas、statsmodels、matplotlib、requests）。從 <a href="{REPO}">GitHub</a> 下載專案後，在資料夾裡依序執行：</p>
+<pre>python scripts/download.py        # 下載並合併 CSV（有快取）
+python scripts/analyze.py         # 分期，輸出指標表與圖
+python scripts/verify_sample.py   # 每聯盟抽 10 場與維基百科比對
+python scripts/regression.py      # 控制球隊強弱的迴歸
+python scripts/build_page.py      # 一頁摘要網頁
+python scripts/make_pdf.py        # 摘要 PDF（需要 Microsoft Edge）
+python scripts/build_site.py      # 本網站
+python scripts/check_counts.py    # 筆數檢查
+python scripts/check_consistency.py  # 各版本數字與用字一致性檢查</pre>
+<p class="sub">改了 <code>config/periods.csv</code> 的日期，重跑後整個網站的數字和圖會一起更新。</p></section>"""
+    return page("downloads.html", "下載與重跑", body)
+
+
+def main():
+    t = pd.read_csv(ROOT / "output" / "home_advantage_table.csv")
+    r = pd.read_csv(ROOT / "output" / "regression.csv")
+    v = pd.read_csv(ROOT / "output" / "verification_sample.csv", encoding="utf-8-sig")
+    y = pd.read_csv(ROOT / "output" / "yellow_card_check.csv")
+    per = pd.read_csv(ROOT / "config" / "periods.csv")
+    cnt = pd.read_csv(ROOT / "data" / "matches_with_period.csv", usecols=["period"]).period.value_counts().to_dict()
+    OUT.mkdir(exist_ok=True)
+    (OUT / "style.css").write_text(CSS.strip() + "\n", encoding="utf-8")
+    pages = {"index.html": p_index(t, r, v, y, cnt), "results.html": p_results(t), "model.html": p_model(r),
+             "method.html": p_method(t, per, cnt), "verify.html": p_verify(v, y), "downloads.html": p_downloads()}
+    for name, html in pages.items():
+        (OUT / name).write_text(html, encoding="utf-8")
+    print(f"wrote {len(pages)} pages to {OUT.relative_to(ROOT)}/")
+
+
+if __name__ == "__main__":
+    main()

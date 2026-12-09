@@ -20,6 +20,7 @@ python scripts/regression.py
 python scripts/build_page.py
 python scripts/make_pdf.py
 python scripts/make_slides_pdf.py
+python scripts/build_site.py
 python scripts/check_consistency.py
 python scripts/check_counts.py
 ```
@@ -28,7 +29,7 @@ Windows 主控台印中文會出錯時，先設定 `$env:PYTHONIOENCODING = "utf
 
 ## 規則
 
-1. **數字不手打。** 網頁與 PDF 的數字都由 `build_page.py` 從 `output/*.csv` 產生；要改數字就改資料或程式，再重跑。
+1. **數字不手打。** 網站（`build_site.py`）、一頁網頁與 PDF（`build_page.py`）的數字都從 `output/*.csv` 產生；要改數字就改資料或程式，再重跑。
 2. **結果檔保留 6 位小數**（`float_format="%.6f"`），只在顯示時四捨五入。
 3. **改了 `config/periods.csv`**，要依序重跑 `analyze.py`、`regression.py`、`build_page.py`、`make_pdf.py`，並更新 `summary.md`、簡報與逐字稿裡的數字。
 4. **`human_checked` 欄只能由使用者本人填寫。** AI 可以整理連結、協助核對，但不能代簽。
