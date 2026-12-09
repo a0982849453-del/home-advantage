@@ -1,0 +1,1330 @@
+{{Short description|89th season of La Liga}}
+{{Use dmy dates|date=June 2020}}
+{{Infobox football league season
+| competition = [[La Liga]]
+| season = [[2019–20 in Spanish football|2019–20]]
+| dates = {{Nowrap|16 August 2019 – 19 July 2020}}
+| winners = [[Real Madrid CF|Real Madrid]]<br><small>34th title</small>
+| relegated = [[CD Leganés|Leganés]]<br>[[RCD Mallorca|Mallorca]]<br>[[RCD Espanyol|Espanyol]]
+| continentalcup1 = [[2020–21 UEFA Champions League|Champions League]]
+| continentalcup1 qualifiers = [[Real Madrid FC|Real Madrid]]<br/>[[FC Barcelona|Barcelona]]<br/>[[Atlético Madrid]]<br/>[[Sevilla FC|Sevilla]]
+| continentalcup2 = [[2020–21 UEFA Europa League|Europa League]]
+| continentalcup2 qualifiers = [[Villarreal CF|Villarreal]]<br/>[[Real Sociedad]]<br/>[[Granada CF|Granada]]
+| matches = 380
+| total goals = 942
+| league topscorer = [[Lionel Messi]]<br>(25 goals)
+| best goalkeeper = [[Thibaut Courtois]]<br>(0.59 goals/match)
+| biggest home win = {{Nowrap|[[RC Celta de Vigo|Celta Vigo]] 6–0 [[Deportivo Alavés|Alavés]]<br>(21 June 2020)}}
+| biggest away win = {{Nowrap|[[CA Osasuna|Osasuna]] 0–5 Atlético Madrid<br>(17 June 2020)}}<br> Alavés 0–5 Barcelona<br>(19 July 2020)
+| highest scoring = Villarreal 4–4 Granada<br>(17 August 2019)
+| longest wins = Real Madrid<br>(10 matches)<ref name="ESPN">{{cite web |url=http://global.espn.com/soccer/stats/_/league/ESP.1/view/performance |publisher=ESPN |title=Spanish Primera División Performance Stats – 2019–20 |access-date=8 October 2019}}</ref>
+| longest unbeaten = Atlético Madrid<br>(16 matches)<ref name="ESPN"/>
+| longest winless = [[Athletic Bilbao]]<br>Espanyol<br>(10 matches)<ref name="ESPN"/>
+| longest losses = Espanyol<br>(8 matches)<ref name="ESPN"/>
+| highest attendance = {{Nowrap|93,426<ref name="ESPN"/><br>Barcelona 0–0 Real Madrid<br>(18 December 2019)}}
+| lowest attendance = {{Nowrap|5,341<ref name="ESPN"/><br>[[SD Eibar|Eibar]] 3–0 [[Granada CF|Granada]]<br><small>(20 December 2019)</small>}}
+| attendancecalc = 4630608
+| prevseason = [[2018–19 La Liga|2018–19]]
+| nextseason = [[2020–21 La Liga|2020–21]]
+}}
+The '''2019–20 La Liga''' season, also known as '''LaLiga [[Banco Santander|Santander]]''' for sponsorship reasons, was the 89th since its establishment. The season began on 16 August 2019 and was originally scheduled to conclude on 24 May 2020.
+
+[[FC Barcelona|Barcelona]] were the two-time defending champions, after winning their 26th title in the previous season. [[CA Osasuna|Osasuna]], [[Granada CF|Granada]] and [[RCD Mallorca|Mallorca]] joined as the promoted clubs from the [[2018–19 Segunda División]]. They replaced [[Rayo Vallecano]], [[SD Huesca|Huesca]] and [[Girona FC|Girona]], who were relegated to the [[2019–20 Segunda División]].
+
+On 12 March 2020, both La Liga and the [[Segunda División]] were suspended for at least two weeks due to the [[COVID-19 pandemic in Spain|COVID-19 pandemic]]. The league became suspended indefinitely on 23 March.<ref>{{cite web|url=https://www.rfef.es/noticias/acuerdo-comision-seguimiento-del-convenio-coordinacion-rfef-laliga|title=Acuerdo de la Comisión de Seguimiento del Convenio de Coordinación RFEF-LaLiga|publisher=rfef.es|date=23 March 2020|access-date=23 March 2020|archive-date=28 May 2020|archive-url=https://web.archive.org/web/20200528064505/https://www.rfef.es/noticias/acuerdo-comision-seguimiento-del-convenio-coordinacion-rfef-laliga|url-status=dead}}</ref> The season recommenced on 11 June, with matches being played every single day until 13 July; all games in the penultimate round were held on 16 July, with all final round matches being played on 19 July.<ref>{{cite web|url=https://www.laliga.com/noticias/laliga-establece-el-horario-oficial-de-partidos-para-el-regreso-del-futbol-en-espana|publisher=LaLiga|language=es|title=LaLiga establece el horario oficial de partidos para el regreso del fútbol en España|date=31 May 2020}}</ref><ref>{{cite news |last=Fernández |first=Sergio |title=Sin apretones de manos, el árbitro siempre a dos metros, mascarillas en el banquillo, gel hidroalcohólico, suplentes a la grada... |url=https://www.marca.com/futbol/primera-division/2020/06/10/5ee131e5268e3efc528b4597.html |access-date=10 April 2023 |work=Marca |date=10 June 2020 |location=Madrid |language=es}}</ref> 
+
+On 16 July, [[Real Madrid CF|Real Madrid]] secured a record-extending 34th league title in their penultimate match of the season, following their 2–1 victory against [[Villarreal CF|Villarreal]].<ref>{{cite news|url=https://www.laliga.com/en-GB/news/real-madrid-win-2019-20-laliga-santander|title=Real Madrid win 2019/20 LaLiga Santander|date=16 July 2020|publisher=LaLiga|access-date=17 July 2020|archive-date=17 July 2020|archive-url=https://web.archive.org/web/20200717010848/https://www.laliga.com/en-GB/news/real-madrid-win-2019-20-laliga-santander|url-status=dead}}</ref>
+
+==Teams==
+===Promotion and relegation (pre-season)===
+A total of 20 teams contested the league, including 17 sides from the [[2018–19 La Liga|2018–19 season]] and three promoted from the [[2018–19 Segunda División]]. This included the two top teams from the Segunda División, and the winners of the [[2019 Segunda División play-offs|play-offs]].
+
+;Teams relegated to Segunda Division
+
+The first team to be relegated from [[La Liga]] were [[Rayo Vallecano]]. Their relegation was ensured on 5 May 2019, after [[Real Valladolid|Valladolid]] beat [[Athletic Bilbao]] 1–0, suffering an immediate return to the Segunda División.<ref>{{cite web|title=Rayo Vallecano relegated after Real Valladolid secure big win|url=https://www.sport-english.com/en/news/laliga/rayo-vallecano-relegated-after-real-valladolid-secure-big-win-7439656|publisher=Sport|access-date=5 May 2019|archive-date=1 July 2019|archive-url=https://web.archive.org/web/20190701233347/https://www.sport-english.com/en/news/laliga/rayo-vallecano-relegated-after-real-valladolid-secure-big-win-7439656|url-status=usurped}}</ref> The second team to be relegated were [[SD Huesca|Huesca]], who were also relegated on 5 May 2019 after a 2–6 home defeat to [[Valencia C.F.|Valencia]], also suffering an immediate return to the second tier.<ref>{{cite web |title=Huesca relegated by 6–2 Valencia thrashing|url=https://www.bbc.com/sport/football/48172392|publisher=BBC Sport|date=5 May 2019}}</ref> The third and final relegated club were [[Girona FC|Girona]], who concluded their two-year stay in La Liga in a 1–2 away loss at [[Deportivo Alavés|Alavés]] on 18 May 2019.<ref>{{cite web |title=Girona: descenso tras una temporada en caída libre|url=https://as.com/futbol/2019/05/13/primera/1557768112_531325.html|publisher=AS|date=14 May 2019}}</ref>
+
+;Teams promoted from Segunda División
+
+[[CA Osasuna|Osasuna]] (on 20 May 2019) and [[Granada CF|Granada]] (on 4 June 2019) were the two teams directly promoted from [[Segunda División]], both after a two-year absence.<ref>{{cite web|title=Osasuna are back in LaLiga Santander|url=https://www.laliga.es/en/news/osasuna-are-back-in-laliga-santander|publisher=La Liga|date=20 May 2019|access-date=1 July 2019|archive-url=https://web.archive.org/web/20190601124458/https://www.laliga.es/en/news/osasuna-are-back-in-laliga-santander|archive-date=1 June 2019|url-status=dead}}</ref><ref>{{cite web|url=https://www.laliga.es/en/news/granada-head-back-up-to-laliga-santander|title=Granada head back up to LaLiga Santander|publisher=La Liga|date=4 June 2019|access-date=1 July 2019|archive-url=https://web.archive.org/web/20190604211000/https://www.laliga.es/en/news/granada-head-back-up-to-laliga-santander|archive-date=4 June 2019|url-status=dead}}</ref> The third and final team to earn promotion to La Liga was [[2019 Segunda División play-offs|play-offs winner]] Mallorca, after coming back from a 2-goal deficit against [[Deportivo de La Coruña|Deportivo La Coruña]] on 23 June 2019. Mallorca returned after a six-year absence from Spain's top flight, spending one of those years in the [[Segunda División B]] and achieving two consecutive promotions.<ref>{{cite web|url=https://www.laliga.es/en/news/rcd-mallorca-return-to-laliga-santander|title=RCD Mallorca return to LaLiga Santander|publisher=La Liga|date=23 June 2019|access-date=1 July 2019|archive-url=https://web.archive.org/web/20190701222004/https://www.laliga.es/en/news/rcd-mallorca-return-to-laliga-santander|archive-date=1 July 2019|url-status=dead}}</ref>
+
+===Stadiums and locations===
+{{Location map+ |Spain |width=500 |float=right |caption=Location of teams in '''2019–20 La Liga''' |places=
+{{location map~ |Spain |lat=40.4168|long= -3.7038|label= <small>[[Community of Madrid]]</small>|mark=Blue pog.svg|position=bottom}}
+{{Location map~ |Spain |lat=42.837072 |long=-2.688243 |label=<small>[[Deportivo Alavés|Alavés]]</small> |position=left}}
+{{Location map~ |Spain |lat=43.2641327 |long=-2.949438 |label=<small>{{nowrap|[[Athletic&nbsp;Bilbao]]}}</small> |position=left}}
+{{Location map~ |Spain |lat=41.380889 |long=2.1228167 |label=<small>[[FC Barcelona|Barcelona]]</small> |position=right}}
+{{Location map~ |Spain |lat=42.211854 |long=-8.73972 |label=<small>[[RC Celta de Vigo|Celta Vigo]]</small> |position=right}}
+{{Location map~ |Spain |lat=43.181733 |long=-2.476253 |label=<small>[[SD Eibar|Eibar]]</small> |position=top}}
+{{Location map~ |Spain |lat=41.347973 |long=2.074765 |label=<small>[[RCD Espanyol|Espanyol]]</small> |position=left}}
+{{Location map~ |Spain |lat=37.152925 |long=-3.595744 |label=<small>[[Granada CF|Granada]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=39.494703 |long=-0.363842 |label=<small>[[Levante UD|Levante]]</small> |position=left}}
+{{Location map~ |Spain |lat=39.589936 |long=2.6300778 |label=<small>[[RCD Mallorca|Mallorca]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=42.796675 |long=-1.637128 |label=<small>[[CA Osasuna|Osasuna]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=37.356419 |long=-5.981750 |label=<small>[[Real Betis]]</small> |position=left}}
+{{Location map~ |Spain |lat=43.301393 |long=-1.973682 |label=<small>{{nowrap|[[Real&nbsp;Sociedad]]}}</small> |position=right}}
+{{Location map~ |Spain |lat=37.384039 |long=-5.970583 |label=<small>[[Sevilla FC|Sevilla]]</small> |position=right}}
+{{Location map~ |Spain |lat=39.474604 |long=-0.358225 |label=<small>[[Valencia CF|Valencia]]</small> |position=right}}
+{{Location map~ |Spain |lat=41.644583 |long=-4.761256 |label=<small>[[Real Valladolid|Valladolid]]</small> |position=bottom}}
+{{Location map~ |Spain |lat=39.944128 |long=-0.103472 |label=<small>[[Villarreal CF|Villarreal]]</small> |position=right}}
+<!--DISPLAY OF COMMUNITY OF MADRID TEAMS IN BOTTOM RIGHT CORNER-->
+{{Location map~ |Spain |mark=TransparentPlaceholder.png |marksize=1 |lat=36.6 |long=2.2 |label=<div style="font-size:80%;">'''[[Football in Madrid|Community of Madrid]]&nbsp;teams:'''<br>
+[[Atlético Madrid]]<br>
+[[Getafe CF|Getafe]]<br>
+[[CD Leganés|Leganés]]<br>
+[[Real Madrid CF|Real Madrid]]
+</div>|position=right}}
+}}
+{{Location map+ |Spain Community of Madrid|width=250|float=right| caption=Location of Community of Madrid teams in '''2019–20 La Liga''' |places=
+{{Location map~ |Spain Community of Madrid |lat=40.436227 |long=-3.6000022 |label=<small>{{nowrap|[[Atlético Madrid]]}}</small> |position=right}}
+{{Location map~ |Spain Community of Madrid |lat=40.325728 |long=-3.714950 |label=<small>[[Getafe CF|Getafe]]</small> |position=right}}
+{{Location map~ |Spain Community of Madrid |lat=40.330000 |long=-3.764444 |label=<small>[[CD Leganés|Leganés]]</small> |position=left}}
+{{Location map~ |Spain Community of Madrid |lat=40.453054 |long=-3.688344 |label=<small>[[Real Madrid CF|Real Madrid]]</small> |position=top}}
+}}
+
+{| class="wikitable sortable" style="text-align: left;"
+|+
+! Team !! Location !! Stadium !! Capacity
+|-
+|[[Deportivo Alavés|Alavés]]||[[Vitoria-Gasteiz]]||[[Mendizorrotza Stadium|Mendizorrotza]]|| align="center" |{{Nts|19840}}<ref>{{cite web|title=Mendizorroza |url=https://www.deportivoalaves.com/club/instalaciones/|publisher=Deportivo Alavés|access-date=22 April 2018|language=es}}</ref>
+|-
+|[[Athletic Bilbao]]||[[Bilbao]]||[[San Mamés Stadium (2013)|San Mamés]]|| align="center" |{{Nts|53289}}<ref>{{cite web|title=The Stadium|url=https://www.athletic-club.eus/en/san-mames/the-stadium|publisher=Athletic Bilbao|access-date=1 July 2019}}</ref>
+|-
+|[[Atlético Madrid]]||[[Madrid]]||[[Metropolitano Stadium|Wanda Metropolitano]]|| align="center" |{{Nts|68456}}<ref>{{cite web|title=Wanda Metropolitano|url=http://en.atleticodemadrid.com/atm/features|publisher=Atlético Madrid|access-date=1 July 2019}}</ref>
+|-
+|[[FC Barcelona|Barcelona]]||[[Barcelona]]||[[Camp Nou]]|| align="center" |{{Nts|99354}}<ref>{{cite web |title=Facilities – Camp Nou|url=https://www.fcbarcelona.com/en/club/facilities/camp-nou|publisher=FC Barcelona|access-date=1 July 2019}}</ref>
+|-
+|[[RC Celta de Vigo|Celta Vigo]]||[[Vigo]]||[[Balaídos|Abanca-Balaídos]]|| align="center" |{{Nts|29000}}<ref>{{cite web|title=Facilities|url=http://www.rccelta.es/index.php/en/club-en/facilities|publisher=Celta Vigo|access-date=1 July 2019}}</ref>
+|-
+|[[SD Eibar|Eibar]]||[[Eibar]]||[[Ipurua Municipal Stadium|Ipurua]]|| align="center" |{{Nts|8164}}<ref>{{cite web|url=http://www.sdeibar.com/noticia/el-eibar-inicia-la-proxima-semana-la-reubicacion-de-los-abonados-para-la-proxima-temporada|publisher=SD Eibar|title=El Eibar inicia la próxima semana la reubicación de los abonados para la próxima temporada|language=es|date=21 May 2019}}</ref>
+|-
+|[[RCD Espanyol|Espanyol]]||Barcelona||[[RCDE Stadium]]|| align="center" |{{Nts|40000}}<ref>{{cite web|title=Facilities – RCDE Stadium|url=https://www.rcdespanyol.com/en/instalations|publisher=RCD Espanyol|access-date=1 July 2019|archive-date=18 December 2015|archive-url=https://web.archive.org/web/20151218073440/https://www.rcdespanyol.com/en/instalations|url-status=dead}}</ref>
+|-
+|[[Getafe CF|Getafe]]||[[Getafe]]||[[Coliseum Alfonso Pérez]]|| align="center" |{{Nts|17393}}<ref>{{cite web|url=https://www.getafecf.com/Elclub/DatosGenerales.aspx|title=Datos Generales|publisher=Getafe CF|access-date=16 May 2016|language=es}}</ref>
+|-
+|[[Granada CF|Granada]]||[[Granada]]||[[Estadio Nuevo Los Cármenes|Nuevo Los Cármenes]]||align="center" | {{Nts|19336}}<ref>{{cite web|url=https://www.granadacf.es/club/datos-del-club|title=Datos del Club|publisher=Granada CF|language=es|date=1 July 2019}}</ref>
+|-
+|[[CD Leganés|Leganés]]||[[Leganés]]||[[Estadio Municipal de Butarque|Butarque]]|| align="center" |{{Nts|12450}}<ref>{{cite web|url=https://www.cdleganes.com/en/club/facilities|title=Facilities – Butarque|publisher=CD Leganés|access-date=1 July 2019}}</ref>
+|-
+|rowspan=2|[[Levante UD|Levante]]||rowspan=2|[[Valencia]]||[[Estadi Ciutat de València|Ciutat de València]]|| align="center" |{{Nts|26354}}<ref>{{cite web |url=http://stadiumdb.com/stadiums/esp/estadi_ciutat_de_valencia |title=Estadi Ciutat de Valencia |publisher=StadiumDB |date=20 July 2018}}</ref>
+|-
+|[[Estadi Olímpic Camilo Cano|Camilo Cano]], at [[La Nucía]]{{efn|name=covid}}||align=center|{{Nts|3000}}
+|-
+|[[RCD Mallorca|Mallorca]]||[[Palma, Majorca|Palma]]||[[Estadi de Son Moix|Visit Mallorca Stadium]]||align=center| {{Nts|24262}}<ref>{{cite web|url=http://stadiumdb.com/stadiums/esp/ono_estadi|title=Son Moix Iberostar Estadi (Son Moix)|publisher=StadiumDB|access-date=13 July 2019}}</ref>
+|-
+|[[CA Osasuna|Osasuna]]||[[Pamplona]]||[[El Sadar Stadium|El Sadar]]|| align="center" |{{Nts|18570}}<ref>{{cite web|url=https://www.osasuna.es/el-club/instalaciones.html|title=Instalaciones – Estadio El Sadar|publisher=CA Osasuna|language=es|access-date=1 July 2019|archive-url=https://web.archive.org/web/20190716130202/https://www.osasuna.es/el-club/instalaciones.html|archive-date=16 July 2019|url-status=dead}}</ref>
+|-
+|[[Real Betis]]||[[Seville]]||[[Estadio Benito Villamarín|Benito Villamarín]]|| align="center" |{{Nts|60721}}<ref>{{cite web |url=https://www.realbetisbalompie.es/club/estadio-benito-villamarin/ |title=Estadio Benito Villamarín |publisher=Real Betis |language=es |access-date=4 July 2018}}</ref>
+|-
+|rowspan=2|[[Real Madrid CF|Real Madrid]]||rowspan=2|Madrid||[[Santiago Bernabéu Stadium|Santiago Bernabéu]]|| align="center" |{{Nts|81044}}<ref>{{cite web|title=Santiago Bernabéu Stadium|url=https://www.realmadrid.com/en/santiago-bernabeu-stadium|publisher=Real Madrid CF|access-date=7 March 2016}}</ref>
+|-
+|[[Alfredo di Stéfano Stadium|Alfredo Di Stéfano]]{{efn|name=covid|Stadium used for games [[behind closed doors (sport)|behind closed doors]] due to renovation works at their main stadium.}} ||align=center|{{Nts|6000}}
+|-
+|[[Real Sociedad]]||[[San Sebastián]]||[[Anoeta Stadium|Reale Arena]]|| align="center" |{{Nts|39500}}<ref>{{cite web|title=Facilities – Anoeta|url=https://www.realsociedad.eus/en/club/facilities?area=#/anoeta|publisher=Real Sociedad|access-date=1 July 2019}}</ref>
+|-
+|[[Sevilla FC|Sevilla]]||Seville||[[Ramón Sánchez Pizjuán Stadium|Ramón Sánchez Pizjuán]]|| align="center" |{{Nts|43883}}<ref>{{cite web |title=Sevilla F.C. |url=https://www.sevillafc.es/es/el-club/la-entidad/sevilla-fc |publisher=Sevilla FC |access-date=10 April 2016 |language=es}}</ref>
+|-
+|[[Valencia CF|Valencia]]||Valencia||[[Mestalla Stadium|Mestalla]]|| align="center" |{{Nts|55000}}<ref>{{cite web|title=Facilities – Mestalla|url=https://www.valenciacf.com/en/club/facilities/mestalla|access-date=1 July 2019}}</ref>
+|-
+|[[Real Valladolid|Valladolid]]||[[Valladolid]]||[[Estadio José Zorrilla|José Zorrilla]]|| align="center" |{{Nts|28012}}<ref>{{cite web|url=http://www.realvalladolid.es/elclub/estadiojosezorrilla/|title=Estadio José Zorrilla|publisher=Real Valladolid|language=es|access-date=30 May 2016|archive-url=https://web.archive.org/web/20181004064128/http://www.realvalladolid.es/elclub/estadiojosezorrilla/|archive-date=4 October 2018|url-status=dead}}</ref>
+|-
+|[[Villarreal CF|Villarreal]]||[[Villarreal]]||[[Estadio de la Cerámica]]|| align="center" |{{Nts|24890}}<ref>{{cite web|url=https://estadiodelaceramica.villarrealcf.es/es/informacion|title=Estadio de la Cerámica|publisher=Estadio de la Cerámica|access-date=1 July 2019|language=es|archive-date=12 July 2019|archive-url=https://web.archive.org/web/20190712220432/https://estadiodelaceramica.villarrealcf.es/es/informacion|url-status=dead}}</ref>
+|}
+{{notelist}}
+
+===Personnel and sponsorship===
+{{commons|2019–20 La Liga kits}}
+{| class="wikitable sortable" style="text-align: left;"
+|+
+! Team
+! Manager
+! Captain
+! Kit manufacturer
+! Shirt sponsor(s)
+|-
+|{{nobreak|Alavés}}
+||{{nobreak|{{flagicon|ESP}} [[Juan Ramón López Muñiz|Juan Muñiz]]}}
+|{{nobreak|{{flagicon|ESP}} [[Manu García (footballer, born 1986)|Manu García]]}}
+|{{nobreak|[[Kelme (company)|Kelme]]}}
+|{{nobreak|[[Betway]], Zotapay,{{ref|n1|1}} [[Álava|Araba-Álava]],{{ref|n2|2}} Euskaltel,{{ref|n3|3}} Integra Energía{{ref|n3|3}}}}
+|-
+|{{nobreak|Athletic Bilbao}}
+|{{nobreak|{{flagicon|ESP}} [[Gaizka Garitano]]}}
+|{{nobreak|{{flagicon|ESP}} [[Iker Muniain]]}}
+|{{nobreak|[[New Balance]]}}
+|{{nobreak|[[Kutxabank]]}}
+|-
+|{{nobreak|Atlético Madrid}}
+|{{nobreak|{{flagicon|ARG}} [[Diego Simeone]]}}
+|{{nobreak|{{flagicon|ESP}} [[Koke (footballer, born 1992)|Koke]]}}
+|{{nobreak|[[Nike, Inc.|Nike]]}}
+|{{nobreak|[[Plus500]], [[Ria Money Transfer]],{{ref|n1|1}} [[Hyundai Motor Company|Hyundai]]{{ref|n2|2}}}}
+|-
+|{{nobreak|Barcelona}}
+| {{nobreak|{{flagicon|ESP}} [[Quique Setién]]}}
+|{{nobreak|{{flagicon|ARG}} [[Lionel Messi]]}}
+|{{nobreak|Nike}}
+|{{nobreak|[[Rakuten]], [[UNICEF]],{{ref|n1|1}} [[Beko]]{{ref|n2|2}}}}
+|-
+|{{nobreak|Celta Vigo}}
+|{{nobreak|{{flagicon|ESP}} [[Óscar García Junyent|Óscar García]]}}
+|{{nobreak|{{flagicon|ESP}} [[Hugo Mallo]]}}
+|{{nobreak|[[Adidas]]}}
+|{{nobreak|[[Estrella Galicia|Estrella Galicia 0,0]], [[Abanca]],{{ref|n1|1}} Grupo Recalvi{{ref|n3|3}}}}
+|-
+|{{nobreak|Eibar}}
+|{{nobreak|{{flagicon|ESP}} [[José Luis Mendilibar]]}}
+|{{nobreak|{{flagicon|ESP}} [[Iván Ramis]]}}
+|{{nobreak|[[Joma]]}}
+|{{nobreak|AVIA}}, BOJ{{ref|n1|1}}
+|-
+|{{nobreak|Espanyol}}
+|{{nobreak|{{flagicon|ESP}} [[Francisco Rufete]]}} (interim)
+|{{nobreak|{{flagicon|ESP}} [[Javi López (footballer, born 1986)|Javi López]]}}
+|{{nobreak|Kelme}}
+|{{nobreak|LD Sports, InnJoo,{{ref|n1|1}}{{ref|n3|3}} [[Riviera Maya]]{{ref|n2|2}}}}
+|-
+|{{nobreak|Getafe}}
+|{{nobreak|{{flagicon|ESP}} [[José Bordalás]]}}
+|{{nobreak|{{flagicon|ESP}} [[Jorge Molina Vidal|Jorge Molina]]}}
+|{{nobreak|Joma}}
+|{{nobreak|Tecnocasa Group, Reale Seguros,{{ref|n2|2}} El Brillante,{{ref|n3|3}} Libertex{{ref|n3|3}}}}
+|-
+|{{nobreak|Granada}}
+|{{nobreak|{{flagicon|ESP}} [[Diego Martínez Penas|Diego Martínez]]}}
+|{{nobreak|{{flagicon|ESP}} [[Víctor Díaz (footballer, born 1988)|Víctor Díaz]]}}
+|{{nobreak|Nike}}
+|{{nobreak|[[Winamax]], Caja Rural{{ref|n2|2}}}}
+|-
+|{{nobreak|Leganés}}
+|{{flagicon|MEX}} [[Javier Aguirre]]
+|{{nobreak|{{flagicon|ESP}} [[Unai Bustinza]]}}
+|{{nobreak|Joma}}
+|{{nobreak|Betway, Laboratorios Ynsadiet,{{ref|n1|1}} Dione Ice Cream,{{ref|n2|2}} [[KFC]],{{ref|n3|3}} Vitaldent{{ref|n3|3}}}}
+|-
+|{{nobreak|Levante}}
+|{{nobreak|{{flagicon|ESP}} [[Paco López (footballer)|Paco López]]}}
+|{{nobreak|{{flagicon|ESP}} [[José Luis Morales Nogales|José Luis Morales]]}}
+|{{nobreak|[[Macron (sportswear)|Macron]]}}
+|{{nobreak|Betway, [[Baleària]],{{ref|n1|1}} [[La Nucia|La Nucía]]{{ref|n1|1}}}}
+|-
+|{{nobreak|Mallorca}}
+|{{nobreak|{{flagicon|ESP}} [[Vicente Moreno]]}}
+|{{nobreak|{{flagicon|ESP}} [[Xisco Campos]]}}
+|{{nobreak|[[Umbro]]}}
+|Betfred, Blau Hotels,{{ref|n1|1}} Roc Hotels,{{ref|n1|1}} OK Cars,{{ref|n2|2}} [[Air Europa]],{{ref|n3|3}} Juaneda{{ref|n3|3}}
+|-
+|{{nobreak|Osasuna}}
+|{{nobreak|{{flagicon|ESP}} [[Jagoba Arrasate]]}}
+|{{nobreak|{{flagicon|ESP}} [[Oier Sanjurjo]]}}
+|{{nobreak|[[Hummel International|Hummel]]}}
+|{{nobreak|Kirolbet, Victorino Vicente,{{ref|n1|1}} Selk,{{ref|n2|2}} Acunsa{{ref|n3|3}}}}
+|-
+|{{nobreak|Real Betis}}
+|{{nobreak|{{flagicon|ESP}} [[Alexis Trujillo]]}} (interim)
+|{{nobreak|{{flagicon|ESP}} [[Joaquín (footballer, born 1981)|Joaquín]]}}
+|{{nobreak|[[Kappa (company)|Kappa]]}}
+|{{nobreak|easyMarkets, ''#welcometoSeville'',{{ref|n1|1}} Reale Seguros,{{ref|n2|2}} BeSoccer{{ref|n3|3}}}}
+|-
+|{{nobreak|Real Madrid}}
+|{{nobreak|{{flagicon|FRA|1974}} [[Zinedine Zidane]]}}
+|{{nobreak|{{flagicon|ESP}} [[Sergio Ramos]]}}
+|{{nobreak|Adidas}}
+|{{nobreak|[[Emirates (airline)|Emirates]]}}
+|-
+|{{nobreak|Real Sociedad}}
+|{{nobreak|{{flagicon|ESP}} [[Imanol Alguacil]]}}
+|{{nobreak|{{flagicon|ESP}} [[Asier Illarramendi]]}}
+|{{nobreak|Macron}}
+|{{nobreak|GoodBall.com, [[Kutxabank]],{{ref|n1|1}} Reale Seguros{{ref|n2|2}}}}
+|-
+|{{nobreak|Sevilla}}
+|{{nobreak|{{flagicon|ESP}} [[Julen Lopetegui]]}}
+|{{nobreak|{{flagicon|ESP}} [[Jesús Navas]]}}
+|{{nobreak|Nike}}
+|{{nobreak|[[Marathonbet]], ''#welcometoSeville'',{{ref|n1|1}} [[Valvoline]],{{ref|n2|2}} EverFX{{ref|n3|3}}}}
+|-
+|{{nobreak|Valencia}}
+|{{nobreak|{{flagicon|ESP}} [[Voro (footballer)|Voro]] (interim)}}
+|{{nobreak|{{flagicon|ESP}} [[Dani Parejo]]}}
+|{{nobreak|[[Puma (brand)|Puma]]}}
+|{{nobreak|[[bwin]], Libertex,{{ref|n1|1}} Sailun Tyres,{{ref|n2|2}}}} [[Škoda Auto|Škoda]]{{ref|n3|3}}
+|-
+|{{nobreak|Valladolid}}
+|{{nobreak|{{flagicon|ESP}} [[Sergio (footballer, born 1976)|Sergio González]]}}
+|{{nobreak|{{flagicon|ESP}} [[Javi Moyano]]}}
+|{{nobreak|Adidas}}
+|{{nobreak|[[Estrella Galicia|Estrella Galicia 0,0]], Cuatro Rayas,{{ref|n1|1}} Integra Energía,{{ref|n2|2}} [[Air Europa]]{{ref|n3|3}}}}
+|-
+|{{nobreak|Villarreal}}
+|{{nobreak|{{flagicon|ESP}} [[Javier Calleja]]}}
+|{{nobreak|{{flagicon|ESP}} [[Bruno Soriano|Bruno]]}}
+|{{nobreak|Joma}}
+|{{nobreak|Pamesa Cerámica}}
+|}
+:1. {{note|n1}}<small>On the back of shirt.</small>
+:2. {{note|n2}}<small>On the sleeves.</small>
+:3. {{note|n3}}<small>On the shorts.</small>
+
+===Managerial changes===
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing manager
+!Manner of<br />departure
+!Date of vacancy
+!Position in table
+!Incoming manager
+!Date of<br />appointment
+|-
+|Real Betis
+|{{flagicon|Spain}} [[Quique Setién]]<ref>{{cite web|url=https://en.realbetisbalompie.es/news/latest_news/real-betis-and-quique-setien-part-ways-22387|title=Real Betis and Quique Setién part ways|publisher=Real Betis|date=19 May 2019}}</ref>
+|align=center|Mutual consent
+|19 May 2019
+|rowspan=4 align=center|''Pre-season''
+|{{flagicon|Spain}} [[Rubi (footballer)|Rubi]]<ref name="Rubi, new Real Betis head coach">{{cite web|url=https://en.realbetisbalompie.es/news/latest_news/rubi-new-real-betis-head-coach-22452|title=Rubi, new Real Betis head coach|publisher=Real Betis|date=6 June 2019|access-date=6 June 2019}}</ref>
+|6 June 2019
+|-
+|Alavés
+|{{flagicon|Spain}} [[Abelardo Fernández|Abelardo]]<ref>{{cite web|url=https://www.marca.com/futbol/alaves/2019/04/23/5cbe45f3ca4741bc078b45f9.html|title=Querejeta confirms Abelardo's goodbye |publisher=Marca.com|date=23 April 2019 |access-date=15 March 2019}}</ref>
+|align=center|Resigned
+|20 May 2019
+|{{flagicon|Spain}} [[Asier Garitano]]<ref>{{cite web|url=https://www.deportivoalaves.com/noticia/asier-garitano-sera-el-nuevo-entrenador-del-deportivo-alaves|title=Asier Garitano será el nuevo entrenador del Deportivo Alavés|trans-title=Asier Garitano will be the new coach of Deportivo Alavés|publisher=Deportivo Alavés|language=es|date=21 May 2019|access-date=21 May 2019}}</ref>
+|21 May 2019
+|-
+|Sevilla
+|{{flagicon|Spain}} [[Joaquín Caparrós]]<ref>{{cite web|url=https://www.laliga.es/en/news/joaquin-caparros-replaces-pablo-machin-as-sevilla-coach|title=Joaquin Caparros replaces Pablo Machin as Sevilla coach|publisher=LaLiga.es|date=15 March 2019|access-date=15 March 2019|archive-url=https://web.archive.org/web/20190402204757/https://www.laliga.es/en/news/joaquin-caparros-replaces-pablo-machin-as-sevilla-coach|archive-date=2 April 2019|url-status=dead}}</ref>
+|align=center|End of contract
+|23 May 2019
+|{{flagicon|Spain}} [[Julen Lopetegui]]<ref>{{cite web|url=https://www.sevillafc.es/en/actual/news/Lopetegui-appointed-Sevilla-coach|title=Julen Lopetegui appointed new Sevilla coach|publisher=sevillafc.es|date=4 June 2019|access-date=4 June 2019}}</ref>
+|4 June 2019
+|-
+|Espanyol
+|{{flagicon|Spain}} [[Rubi (footballer)|Rubi]]<ref name="Rubi, new Real Betis head coach"/>
+|align=center|Signed for [[Real Betis]]
+|6 June 2019
+|{{flagicon|ESP}} [[David Gallego]]<ref>{{cite web|url=https://www.rcdespanyol.com/ca/actualitat/gallego-nou-entrenador-del-rcd-espanyol-de-barcelona/_n:9411|title=Gallego, nou entrenador del RCD Espanyol de Barcelona|trans-title=Gallego, new manager of RCD Espanyol de Barcelona|language=ca|date=6 June 2019|access-date=6 June 2019}}</ref>
+|6 June 2019
+|-
+|Valencia
+|{{flagicon|Spain}} [[Marcelino García Toral|Marcelino]]<ref>{{cite web|url=https://www.valenciacf.com/es/article/es-comunicado-oficial-2019-09-11|title=Comunicado Oficial|publisher=Valencia CF|date=11 September 2019}}</ref>
+|rowspan=2 align=center|Sacked
+|11 September 2019
+|align=center|10th
+|{{flagicon|Spain}} [[Albert Celades]]<ref>{{Cite web|url=https://www.valenciacf.com/en/article/en-official-statement-albert-celades-2019-09-11|title=Official Statement Albert Celades|publisher=Valencia CF|date=11 September 2019|access-date=11 September 2019}}</ref>
+|11 September 2019
+|-
+|Espanyol
+|{{flagicon|Spain}} [[David Gallego]]<ref>{{cite web|url=https://www.rcdespanyol.com/en/news/end-of-david-gallegos-stage/_n:10018/|title=End of David Gallego's stage|publisher=RCD Espanyol|date=7 October 2019|access-date=7 October 2019}}</ref>
+|7 October 2019
+|align=center|19th
+|{{flagicon|Spain}} [[Pablo Machín]]<ref>{{cite web|url=https://www.rcdespanyol.com/en/news/machin-new-coach-of-the-rcd-espanyol-of-barcelona/_n:10024/|title=Machín, new coach of the RCD Espanyol of Barcelona|publisher=RCD Espanyol|date=7 October 2019|access-date=7 October 2019}}</ref>
+|7 October 2019
+|-
+|Leganés
+|{{flagicon|Argentina}} [[Mauricio Pellegrino]]<ref>{{cite web|url=https://www.cdleganes.com/noticia/mauricio-pellegrino-no-continuara-al-frente-del-c-d-leganes|title=Mauricio Pellegrino no continuará al frente del C.D. Leganés|trans-title=Mauricio Pellegrino will not continue to lead C.D. Leganés|language=es|publisher=CD Leganés|date=21 October 2019|access-date=21 October 2019|archive-date=21 October 2019|archive-url=https://web.archive.org/web/20191021165819/https://www.cdleganes.com/noticia/mauricio-pellegrino-no-continuara-al-frente-del-c-d-leganes|url-status=dead}}</ref>
+|align=center|Resigned
+|21 October 2019
+|align=center|20th
+|{{flagicon|Mexico}} [[Javier Aguirre]]<ref>{{cite web|url=https://www.cdleganes.com/noticia/javier-aguirre-nuevo-entrenador|title=Javier Aguirre, nuevo entrenador del C.D. Leganés|trans-title=Javier Aguirre, new coach of CD Leganés|language=es|publisher=CD Leganés|date=4 November 2019|access-date=4 November 2019|archive-date=4 November 2019|archive-url=https://web.archive.org/web/20191104182725/https://www.cdleganes.com/noticia/javier-aguirre-nuevo-entrenador|url-status=dead}}</ref>
+|4 November 2019
+|-
+|Celta Vigo
+|{{flagicon|Spain}} [[Fran Escribá]]<ref>{{cite web|url=https://www.marca.com/en/football/spanish-football/2019/11/04/5dbf5b14268e3ef54b8b45af.html|title=Official: Celta Vigo sack Fran Escriba|publisher=Marca|date=3 November 2019|access-date=3 November 2019}}</ref>
+|align=center rowspan=7|Sacked
+|3 November 2019
+|align=center|18th
+|{{flagicon|Spain}} [[Óscar García Junyent|Óscar García]]<ref>{{cite web|url=http://www.rccelta.es/index.php/en/oscar-garcia-new-rc-celta-manager|title=Óscar García, new RC Celta manager|publisher=RC Celta|date=4 November 2019|access-date=5 November 2019}}</ref>
+|4 November 2019
+|-
+|Espanyol
+|{{flagicon|Spain}} [[Pablo Machín]]<ref>{{cite web|url=https://www.rcdespanyol.com/es/actualidad/fin-de-la-etapa-de-pablo-machin/_n:10530/|title=Official: Fin de la etapa de Pablo Machín|language=es|publisher=RCD Espanyol website|date=23 December 2019|access-date=23 December 2019}}</ref>
+|23 December 2019
+|align=center|20th
+|{{flagicon|ESP}} [[Abelardo]]<ref>{{cite web|url=https://www.rcdespanyol.com/ca/actualitat/abelardo-nou-entrenador-del-rcd-espanyol-de-barcelona/_n:10541/|publisher=RCD Espanyol website|date=27 December 2019|access-date=27 December 2019|language=ca|title=Abelardo, nou entrenador del RCD Espanyol de Barcelona}}</ref>
+|27 December 2019
+|-
+|Barcelona
+|{{flagicon|ESP}} [[Ernesto Valverde]]<ref name="Valverde">{{cite news|url=https://www.bbc.com/sport/football/51099632|publisher=BBC Sport|date=13 January 2020|access-date=13 January 2020|title=Barcelona sack Ernesto Valverde and appoint Quique Setien}}</ref>
+|13 January 2020
+|align=center|2nd
+|{{flagicon|Spain}} [[Quique Setién]]<ref name="Valverde"/>
+|13 January 2020
+|-
+|Real Betis
+|{{flagicon|Spain}} [[Rubi (footballer)|Rubi]]<ref>{{cite web|url=https://es.besoccer.com/noticia/oficial-el-betis-destituye-a-rubi-849605|title=OFICIAL: el Betis destituye a Rubi|trans-title=Official: Betis dismisses Rubi|language=es|publisher=besoccer|date=21 June 2020|access-date=21 June 2020|archive-date=21 June 2020|archive-url=https://web.archive.org/web/20200621095942/https://es.besoccer.com/noticia/oficial-el-betis-destituye-a-rubi-849605|url-status=dead}}</ref>
+| 21 June 2020
+|align=center|14th
+|{{flagicon|Spain}} [[Alexis Trujillo]] (interim)<ref>{{cite web|url=https://www.realbetisbalompie.es/noticias/actualidad/alexis-trujillo-entrenador-del-primer-equipo-24335|title=Alexis Trujillo, entrenador del primer equipo|trans-title=Alexis Trujillo, first team coach|language=es|publisher=Real Betis|date=21 June 2020|access-date=21 June 2020}}</ref>
+| 21 June 2020
+|-
+|Espanyol
+|{{flagicon|Spain}} [[Abelardo Fernández|Abelardo]]<ref>{{cite web|url=https://es.besoccer.com/noticia/oficial-el-espanyol-despide-a-abelardo-852294|title=OFICIAL: el Espanyol despide a Abelardo|trans-title=Official: Espanyol says goodbye to Abelardo|language=es|publisher=besoccer|date=27 June 2020|access-date=27 June 2020|archive-date=28 June 2020|archive-url=https://web.archive.org/web/20200628201615/https://es.besoccer.com/noticia/oficial-el-espanyol-despide-a-abelardo-852294|url-status=dead}}</ref>
+| 27 June 2020
+|align=center|20th
+|{{flagicon|Spain}} [[Francisco Rufete]] (interim)<ref>{{cite web|url=https://sportsfinding.com/abelardo-is-dismissed-and-rufete-will-train-espanyol/47697/|title=Abelardo is dismissed and Rufete will train Espanyol|publisher=sportsfinding|date=27 June 2020|access-date=27 June 2020}}</ref>
+| 27 June 2020
+|-
+|Valencia
+|{{flagicon|Spain}} [[Albert Celades]]<ref>{{Cite web|url=https://www.football-espana.net/2020/06/29/valencia-sack-boss-albert-celades|title=Valencia sack boss Albert Celades|first=Colin|last=Millar|date=29 June 2020}}</ref>
+| 29 June 2020
+|align=center|8th
+|{{flagicon|Spain}} [[Voro (footballer)|Voro]] (interim)<ref>{{Cite web|url=https://www.marca.com/en/football/spanish-football/2020/06/29/5ef90c1cca47414c3e8b456e.html|title=Valencia sack Albert Celades|date=29 June 2020|website=MARCA in English}}</ref>
+| 29 June 2020
+|-
+|Alavés
+|{{flagicon|Spain}} [[Asier Garitano]]<ref>{{cite web|url=https://www.deportivoalaves.com/noticia/el-deportivo-alaves-destituye-a-su-entrenador-asier-garitano|title=El Deportivo Alavés destituye a su entrenador, Asier Garitano|trans-title=Deportivo Alavés dismisses his coach, Asier Garitano|language=es|publisher=Deportivo Alavés|date=5 July 2020|access-date=5 July 2020}}</ref>
+| 5 July 2020
+|align=center|15th
+|{{flagicon|Spain}} [[Juan Ramón López Muñiz|Juan Muñiz]]<ref>{{cite web|url=https://www.deportivoalaves.com/noticia/juan-ramon-lopez-muniz-entrenador-hasta-final-de-temporada|title=Juan Ramón López Muñiz, entrenador hasta final de temporada|trans-title=Juan Ramón López Muñiz, coach until the end of the season|language=es|publisher=Deportivo Alavés|date=5 July 2020|access-date=5 July 2020}}</ref>
+| 5 July 2020
+|}
+
+==League table==
+===Standings===
+<onlyinclude>{{#invoke:Sports table|main|style= WDL
+|source=[https://www.laliga.com/en-GB/laliga-santander/classification La Liga], [https://www.soccerway.com/spain/laliga-2019-2020/results/ Soccerway]
+
+<!--Update team positions here-->
+|team_order=RMA, BAR, ATM, SEV, VIL, RSO, GRA, GET, VAL, OSA, ATH, LEV, VLL, EIB, BET, ALA, CEL, LEG, MLL, ESP
+
+<!--Head-to-head-->
+
+<!--Update team qualifications here (defined below)-->
+|result1=CLGS |result2=CLGS |result3=CLGS |result4=CLGS |result5=ELGS |result6=ELGS |result7=EL2Q |result18=REL |result19=REL |result20=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_ALA=10|draw_ALA=9 |loss_ALA=19|gf_ALA=34|ga_ALA=59<!-- Alavés -->
+|win_ATH=13|draw_ATH=12|loss_ATH=13|gf_ATH=41|ga_ATH=38<!-- Athletic Bilbao -->
+|win_ATM=18|draw_ATM=16|loss_ATM=4 |gf_ATM=51|ga_ATM=27<!-- Atlético Madrid -->
+|win_BAR=25|draw_BAR=7 |loss_BAR=6 |gf_BAR=86|ga_BAR=38<!-- Barcelona -->
+|win_CEL=7 |draw_CEL=16|loss_CEL=15|gf_CEL=37|ga_CEL=49<!-- Celta Vigo -->
+|win_EIB=11|draw_EIB=9 |loss_EIB=18|gf_EIB=39|ga_EIB=56<!-- Eibar -->
+|win_ESP=5 |draw_ESP=10|loss_ESP=23|gf_ESP=27|ga_ESP=58<!-- Espanyol  -->
+|win_GET=14|draw_GET=12|loss_GET=12|gf_GET=43|ga_GET=37<!-- Getafe -->
+|win_GRA=16|draw_GRA=8 |loss_GRA=14|gf_GRA=52|ga_GRA=45<!-- Granada -->
+|win_LEG=8 |draw_LEG=12|loss_LEG=18|gf_LEG=30|ga_LEG=51<!-- Leganés  -->
+|win_LEV=14|draw_LEV=7 |loss_LEV=17|gf_LEV=47|ga_LEV=53<!-- Levante -->
+|win_MLL=9|draw_MLL=6 |loss_MLL=23|gf_MLL=40|ga_MLL=65<!-- Mallorca -->
+|win_OSA=13|draw_OSA=13|loss_OSA=12|gf_OSA=46|ga_OSA=54<!-- Osasuna -->
+|win_BET=10|draw_BET=11|loss_BET=17|gf_BET=48|ga_BET=60<!-- Real Betis -->
+|win_RMA=26|draw_RMA=9 |loss_RMA=3 |gf_RMA=70|ga_RMA=25<!-- Real Madrid -->
+|win_RSO=16|draw_RSO=8 |loss_RSO=14|gf_RSO=56|ga_RSO=48<!-- Real Sociedad -->
+|win_SEV=19|draw_SEV=13|loss_SEV=6 |gf_SEV=54|ga_SEV=34<!-- Sevilla -->
+|win_VAL=14|draw_VAL=11|loss_VAL=13|gf_VAL=46|ga_VAL=53<!-- Valencia -->
+|win_VLL=9 |draw_VLL=15|loss_VLL=14|gf_VLL=32|ga_VLL=43<!-- Valladolid -->
+|win_VIL=18|draw_VIL=6 |loss_VIL=14|gf_VIL=63|ga_VIL=49<!-- Villarreal -->
+
+<!--Notes-->
+|note_res_EL2Q=The [[2020 Copa del Rey Final]] was postponed due to the [[COVID-19 pandemic in Spain]] and could not be completed by the UEFA registration deadline of 3 August 2020, so the fifth- and sixth-placed teams in the 2019–20 La Liga, Villarreal and Real Sociedad, entered the 2020–21 UEFA Europa League at the group stage, and the seventh-placed team, Granada, entered at the second qualifying round.<ref>{{cite news|url=https://www.standard.co.uk/sport/football/laliga/copa-del-rey-final-could-take-place-2021-rfef-agree-athletic-club-real-sociedad-call-fans-attend-a4431476.html|title=Copa del Rey final could take place in 2021 as RFEF agree to Athletic Club & Real Sociedad call for fans to attend|author=Hayward, Ben|publisher=[[Evening Standard]]|date=4 May 2020}}</ref>
+
+<!--Status-->
+|status_RMA=C
+|status_LEG=R
+|status_MLL=R
+|status_ESP=R
+
+<!--Team definitions (wikilinks in table)-->
+|name_ALA=[[Deportivo Alavés|Alavés]]
+|name_ATH=[[Athletic Bilbao]]
+|name_ATM=[[Atlético Madrid]]
+|name_BAR=[[FC Barcelona|Barcelona]]
+|name_CEL=[[RC Celta de Vigo|Celta Vigo]]
+|name_EIB=[[SD Eibar|Eibar]]
+|name_ESP=[[RCD Espanyol|Espanyol]]
+|name_GET=[[Getafe CF|Getafe]]
+|name_GRA=[[Granada CF|Granada]]
+|name_LEG=[[CD Leganés|Leganés]]
+|name_LEV=[[Levante UD|Levante]]
+|name_MLL=[[RCD Mallorca|Mallorca]]
+|name_OSA=[[CA Osasuna|Osasuna]]
+|name_BET=[[Real Betis]]
+|name_RMA=[[Real Madrid CF|Real Madrid]]
+|name_RSO=[[Real Sociedad]]
+|name_SEV=[[Sevilla FC|Sevilla]]
+|name_VAL=[[Valencia CF|Valencia]]
+|name_VLL=[[Real Valladolid|Valladolid]]
+|name_VIL=[[Villarreal CF|Villarreal]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) Points; 2) Head-to-head points; 3) Head-to-head goal difference; 4) Goal difference; 5) Goals scored; 6) Fair-play points (Note: Head-to-head record is used only after all the matches between the teams in question have been played)<ref>{{cite web |url=https://cdn1.sefutbol.com/sites/default/files/pdf/reglamento_general_junio_2019.pdf |title=Reglamento General – Art. 201 |publisher=[[Royal Spanish Football Federation]] |language=es |access-date=17 August 2019 |archive-date=17 August 2019 |archive-url=https://web.archive.org/web/20190817174947/https://cdn1.sefutbol.com/sites/default/files/pdf/reglamento_general_junio_2019.pdf |url-status=dead }}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CLGS=green1 |text_CLGS=Qualification for the [[2020–21 UEFA Champions League#Group stage|Champions League group stage]]
+|col_ELGS=blue1  |text_ELGS=Qualification for the [[2020–21 UEFA Europa League#Group stage|Europa League group stage]] 
+|col_EL2Q=blue2  |text_EL2Q=Qualification for the [[2020–21 UEFA Europa League#Second qualifying round|Europa League second qualifying round]]
+|col_REL=red1    |text_REL=Relegation to [[2020–21 Segunda División|Segunda División]]
+}}
+</onlyinclude>
+
+===Results===
+{{#invoke:sports results|main
+| source = [https://www.laliga.com/en-GB/laliga-santander/classification La Liga], [https://www.soccerway.com/spain/laliga-2019-2020/results/ Soccerway]
+| update = complete
+| matches_style = FBR
+| team1= ALA | team2= ATH | team3= ATM | team4= BAR | team5= CEL | team6= EIB | team7= ESP | team8= GET | team9= GRA | team10= LEG | team11= LEV | team12= MLL | team13= OSA | team14= BET | team15= RMA | team16= RSO | team17= SEV | team18= VAL | team19= VLL | team20= VIL 
+
+| name_ALA = [[Deportivo Alavés|Alavés]]
+| name_ATH = [[Athletic Bilbao]]
+| name_ATM = [[Atlético Madrid]]
+| name_BAR = [[FC Barcelona|Barcelona]]
+| name_CEL = [[RC Celta de Vigo|Celta Vigo]]
+| name_EIB = [[SD Eibar|Eibar]]
+| name_ESP = [[RCD Espanyol|Espanyol]]
+| name_GET = [[Getafe CF|Getafe]]
+| name_GRA = [[Granada CF|Granada]]
+| name_LEG = [[CD Leganés|Leganés]]
+| name_LEV = [[Levante UD|Levante]]
+| name_MLL = [[RCD Mallorca|Mallorca]]
+| name_OSA = [[CA Osasuna|Osasuna]]
+| name_BET = [[Real Betis]]
+| name_RMA = [[Real Madrid CF|Real Madrid]]
+| name_RSO = [[Real Sociedad]]
+| name_SEV = [[Sevilla FC|Sevilla]]
+| name_VAL = [[Valencia CF|Valencia]]
+| name_VLL = [[Real Valladolid|Valladolid]]
+| name_VIL = [[Villarreal CF|Villarreal]]
+
+| match_ALA_ATH = 2–1
+| match_ALA_ATM = 1–1
+| match_ALA_BAR = 0–5
+| match_ALA_CEL = 2–0
+| match_ALA_EIB = 2–1
+| match_ALA_ESP = 0–0
+| match_ALA_GET = 0–0
+| match_ALA_GRA = 0–2
+| match_ALA_LEG = 1–1
+| match_ALA_LEV = 1–0
+| match_ALA_MLL = 2–0
+| match_ALA_OSA = 0–1
+| match_ALA_BET = 1–1
+| match_ALA_RMA = 1–2
+| match_ALA_RSO = 2–0
+| match_ALA_SEV = 0–1
+| match_ALA_VAL = 1–1
+| match_ALA_VLL = 3–0
+| match_ALA_VIL = 1–2
+
+| match_ATH_ALA = 2–0
+| match_ATH_ATM = 1–1
+| match_ATH_BAR = [[Athletic–Barcelona clásico|1–0]]
+| match_ATH_CEL = 1–1
+| match_ATH_EIB = 0–0
+| match_ATH_ESP = 3–0
+| match_ATH_GET = 0–2
+| match_ATH_GRA = 2–0
+| match_ATH_LEG = 0–2
+| match_ATH_LEV = 2–1
+| match_ATH_MLL = 3–1
+| match_ATH_OSA = 0–1
+| match_ATH_BET = 1–0
+| match_ATH_RMA = [[El Viejo Clásico|0–1]]
+| match_ATH_RSO = [[Basque derby|2–0]]
+| match_ATH_SEV = 1–2
+| match_ATH_VAL = 0–1
+| match_ATH_VLL = 1–1
+| match_ATH_VIL = 1–0
+
+| match_ATM_ALA = 2–1
+| match_ATM_ATH = 2–0
+| match_ATM_BAR = 0–1
+| match_ATM_CEL = 0–0
+| match_ATM_EIB = 3–2
+| match_ATM_ESP = 3–1
+| match_ATM_GET = 1–0
+| match_ATM_GRA = 1–0
+| match_ATM_LEG = 0–0
+| match_ATM_LEV = 2–1
+| match_ATM_MLL = 3–0
+| match_ATM_OSA = 2–0
+| match_ATM_BET = 1–0
+| match_ATM_RMA = [[Madrid Derby|0–0]]
+| match_ATM_RSO = 1–1
+| match_ATM_SEV = 2–2
+| match_ATM_VAL = 1–1
+| match_ATM_VLL = 1–0
+| match_ATM_VIL = 3–1
+
+| match_BAR_ALA = 4–1
+| match_BAR_ATH = [[Athletic–Barcelona clásico|1–0]]
+| match_BAR_ATM = 2–2
+| match_BAR_CEL = 4–1
+| match_BAR_EIB = 5–0
+| match_BAR_ESP = [[Derbi barceloní|1–0]]
+| match_BAR_GET = 2–1
+| match_BAR_GRA = 1–0
+| match_BAR_LEG = 2–0
+| match_BAR_LEV = 2–1
+| match_BAR_MLL = 5–2
+| match_BAR_OSA = 1–2
+| match_BAR_BET = 5–2
+| match_BAR_RMA = [[El Clásico|0–0]]
+| match_BAR_RSO = 1–0
+| match_BAR_SEV = 4–0
+| match_BAR_VAL = 5–2
+| match_BAR_VLL = 5–1
+| match_BAR_VIL = 2–1
+
+| match_CEL_ALA = 6–0
+| match_CEL_ATH = 1–0
+| match_CEL_ATM = 1–1
+| match_CEL_BAR = 2–2
+| match_CEL_EIB = 0–0
+| match_CEL_ESP = 1–1
+| match_CEL_GET = 0–1
+| match_CEL_GRA = 0–2
+| match_CEL_LEG = 1–0
+| match_CEL_LEV = 2–3
+| match_CEL_MLL = 2–2
+| match_CEL_OSA = 1–1
+| match_CEL_BET = 1–1
+| match_CEL_RMA = 1–3
+| match_CEL_RSO = 0–1
+| match_CEL_SEV = 2–1
+| match_CEL_VAL = 1–0
+| match_CEL_VLL = 0–0
+| match_CEL_VIL = 0–1
+
+| match_EIB_ALA = 0–2
+| match_EIB_ATH = 2–2
+| match_EIB_ATM = 2–0
+| match_EIB_BAR = 0–3
+| match_EIB_CEL = 2–0
+| match_EIB_ESP = 1–2
+| match_EIB_GET = 0–1
+| match_EIB_GRA = 3–0
+| match_EIB_LEG = 0–0
+| match_EIB_LEV = 3–0
+| match_EIB_MLL = 1–2
+| match_EIB_OSA = 0–2
+| match_EIB_BET = 1–1
+| match_EIB_RMA = 0–4
+| match_EIB_RSO = 1–2
+| match_EIB_SEV = 3–2
+| match_EIB_VAL = 1–0
+| match_EIB_VLL = 3–1
+| match_EIB_VIL = 2–1
+
+| match_ESP_ALA = 2–0
+| match_ESP_ATH = 1–1
+| match_ESP_ATM = 1–1
+| match_ESP_BAR = [[Derbi barceloní|2–2]]
+| match_ESP_CEL = 0–0
+| match_ESP_EIB = 0–2
+| match_ESP_GET = 1–1
+| match_ESP_GRA = 0–3
+| match_ESP_LEG = 0–1
+| match_ESP_LEV = 1–3
+| match_ESP_MLL = 1–0
+| match_ESP_OSA = 2–4
+| match_ESP_BET = 2–2
+| match_ESP_RMA = 0–1
+| match_ESP_RSO = 1–3
+| match_ESP_SEV = 0–2
+| match_ESP_VAL = 1–2
+| match_ESP_VLL = 0–2
+| match_ESP_VIL = 0–1
+
+| match_GET_ALA = 1–1
+| match_GET_ATH = 1–1
+| match_GET_ATM = 0–2
+| match_GET_BAR = 0–2
+| match_GET_CEL = 0–0
+| match_GET_EIB = 1–1
+| match_GET_ESP = 0–0
+| match_GET_GRA = 3–1
+| match_GET_LEG = [[South Madrid derby|2–0]]
+| match_GET_LEV = 4–0
+| match_GET_MLL = 4–2
+| match_GET_OSA = 0–0
+| match_GET_BET = 1–0
+| match_GET_RMA = 0–3
+| match_GET_RSO = 2–1
+| match_GET_SEV = 0–3
+| match_GET_VAL = 3–0
+| match_GET_VLL = 2–0
+| match_GET_VIL = 1–3
+
+| match_GRA_ALA = 3–0
+| match_GRA_ATH = 4–0
+| match_GRA_ATM = 1–1
+| match_GRA_BAR = 2–0
+| match_GRA_CEL = 0–0
+| match_GRA_EIB = 1–2
+| match_GRA_ESP = 2–1
+| match_GRA_GET = 2–1
+| match_GRA_LEG = 1–0
+| match_GRA_LEV = 1–2
+| match_GRA_MLL = 1–0
+| match_GRA_OSA = 1–0
+| match_GRA_BET = 1–0
+| match_GRA_RMA = 1–2
+| match_GRA_RSO = 1–2
+| match_GRA_SEV = 0–1
+| match_GRA_VAL = 2–2
+| match_GRA_VLL = 2–1
+| match_GRA_VIL = 0–1
+
+| match_LEG_ALA = 1–1
+| match_LEG_ATH = 1–1
+| match_LEG_ATM = 0–1
+| match_LEG_BAR = 1–2
+| match_LEG_CEL = 3–2
+| match_LEG_EIB = 1–2
+| match_LEG_ESP = 2–0
+| match_LEG_GET = [[South Madrid derby|0–3]]
+| match_LEG_GRA = 0–0
+| match_LEG_LEV = 1–2
+| match_LEG_MLL = 1–0
+| match_LEG_OSA = 0–1
+| match_LEG_BET = 0–0
+| match_LEG_RMA = 2–2
+| match_LEG_RSO = 2–1
+| match_LEG_SEV = 0–3
+| match_LEG_VAL = 1–0
+| match_LEG_VLL = 1–2
+| match_LEG_VIL = 0–3
+
+| match_LEV_ALA = 0–1
+| match_LEV_ATH = 1–2
+| match_LEV_ATM = 0–1
+| match_LEV_BAR = 3–1
+| match_LEV_CEL = 3–1
+| match_LEV_EIB = 0–0
+| match_LEV_ESP = 0–1
+| match_LEV_GET = 1–0
+| match_LEV_GRA = 1–1
+| match_LEV_LEG = 2–0
+| match_LEV_MLL = 2–1
+| match_LEV_OSA = 1–1
+| match_LEV_BET = 4–2
+| match_LEV_RMA = 1–0
+| match_LEV_RSO = 1–1
+| match_LEV_SEV = 1–1
+| match_LEV_VAL = [[Valencia derby|2–4]]
+| match_LEV_VLL = 2–0
+| match_LEV_VIL = 2–1
+
+| match_MLL_ALA = 1–0
+| match_MLL_ATH = 0–0
+| match_MLL_ATM = 0–2
+| match_MLL_BAR = 0–4
+| match_MLL_CEL = 5–1
+| match_MLL_EIB = 2–1
+| match_MLL_ESP = 2–0
+| match_MLL_GET = 0–1
+| match_MLL_GRA = 1–2
+| match_MLL_LEG = 1–1
+| match_MLL_LEV = 2–0
+| match_MLL_OSA = 2–2
+| match_MLL_BET = 1–2
+| match_MLL_RMA = 1–0
+| match_MLL_RSO = 0–1
+| match_MLL_SEV = 0–2
+| match_MLL_VAL = 4–1
+| match_MLL_VLL = 0–1
+| match_MLL_VIL = 3–1
+
+| match_OSA_ALA = 4–2
+| match_OSA_ATH = 1–2
+| match_OSA_ATM = 0–5
+| match_OSA_BAR = 2–2
+| match_OSA_CEL = 2–1
+| match_OSA_EIB = 0–0
+| match_OSA_ESP = 1–0
+| match_OSA_GET = 0–0
+| match_OSA_GRA = 0–3
+| match_OSA_LEG = 2–1
+| match_OSA_LEV = 2–0
+| match_OSA_MLL = 2–2
+| match_OSA_BET = 0–0
+| match_OSA_RMA = 1–4
+| match_OSA_RSO = 3–4
+| match_OSA_SEV = 1–1
+| match_OSA_VAL = 3–1
+| match_OSA_VLL = 0–0
+| match_OSA_VIL = 2–1
+
+| match_BET_ALA = 1–2
+| match_BET_ATH = 3–2
+| match_BET_ATM = 1–2
+| match_BET_BAR = 2–3
+| match_BET_CEL = 2–1
+| match_BET_EIB = 1–1
+| match_BET_ESP = 1–0
+| match_BET_GET = 1–1
+| match_BET_GRA = 2–2
+| match_BET_LEG = 2–1
+| match_BET_LEV = 3–1
+| match_BET_MLL = 3–3
+| match_BET_OSA = 3–0
+| match_BET_RMA = 2–1
+| match_BET_RSO = 3–0
+| match_BET_SEV = [[Seville derby|1–2]]
+| match_BET_VAL = 2–1
+| match_BET_VLL = 1–2
+| match_BET_VIL = 0–2
+
+| match_RMA_ALA = 2–0
+| match_RMA_ATH = [[El Viejo Clásico|0–0]]
+| match_RMA_ATM = [[Madrid Derby|1–0]]
+| match_RMA_BAR = [[El Clásico|2–0]]
+| match_RMA_CEL = 2–2
+| match_RMA_EIB = 3–1
+| match_RMA_ESP = 2–0
+| match_RMA_GET = 1–0
+| match_RMA_GRA = 4–2
+| match_RMA_LEG = 5–0
+| match_RMA_LEV = 3–2
+| match_RMA_MLL = 2–0
+| match_RMA_OSA = 2–0
+| match_RMA_BET = 0–0
+| match_RMA_RSO = 3–1
+| match_RMA_SEV = 2–1
+| match_RMA_VAL = 3–0
+| match_RMA_VLL = 1–1
+| match_RMA_VIL = 2–1
+
+| match_RSO_ALA = 3–0
+| match_RSO_ATH = [[Basque derby|2–1]]
+| match_RSO_ATM = 2–0
+| match_RSO_BAR = 2–2
+| match_RSO_CEL = 0–1
+| match_RSO_EIB = 4–1
+| match_RSO_ESP = 2–1
+| match_RSO_GET = 1–2
+| match_RSO_GRA = 2–3
+| match_RSO_LEG = 1–1
+| match_RSO_LEV = 1–2
+| match_RSO_MLL = 3–0
+| match_RSO_OSA = 1–1
+| match_RSO_BET = 3–1
+| match_RSO_RMA = 1–2
+| match_RSO_SEV = 0–0
+| match_RSO_VAL = 3–0
+| match_RSO_VLL = 1–0
+| match_RSO_VIL = 1–2
+
+| match_SEV_ALA = 1–1
+| match_SEV_ATH = 1–1
+| match_SEV_ATM = 1–1
+| match_SEV_BAR = 0–0
+| match_SEV_CEL = 1–1
+| match_SEV_EIB = 1–0
+| match_SEV_ESP = 2–2
+| match_SEV_GET = 2–0
+| match_SEV_GRA = 2–0
+| match_SEV_LEG = 1–0
+| match_SEV_LEV = 1–0
+| match_SEV_MLL = 2–0
+| match_SEV_OSA = 3–2
+| match_SEV_BET = [[Seville derby|2–0]]
+| match_SEV_RMA = 0–1
+| match_SEV_RSO = 3–2
+| match_SEV_VAL = 1–0
+| match_SEV_VLL = 1–1
+| match_SEV_VIL = 1–2
+
+| match_VAL_ALA = 2–1
+| match_VAL_ATH = 0–2
+| match_VAL_ATM = 2–2
+| match_VAL_BAR = 2–0
+| match_VAL_CEL = 1–0
+| match_VAL_EIB = 1–0
+| match_VAL_ESP = 1–0
+| match_VAL_GET = 3–3
+| match_VAL_GRA = 2–0
+| match_VAL_LEG = 1–1
+| match_VAL_LEV = [[Valencia derby|1–1]]
+| match_VAL_MLL = 2–0
+| match_VAL_OSA = 2–0
+| match_VAL_BET = 2–1
+| match_VAL_RMA = 1–1
+| match_VAL_RSO = 1–1
+| match_VAL_SEV = 1–1
+| match_VAL_VLL = 2–1
+| match_VAL_VIL = [[Derbi de la Comunitat|2–1]]
+
+| match_VLL_ALA = 1–0
+| match_VLL_ATH = 1–4
+| match_VLL_ATM = 0–0
+| match_VLL_BAR = 0–1
+| match_VLL_CEL = 0–0
+| match_VLL_EIB = 2–0
+| match_VLL_ESP = 2–1
+| match_VLL_GET = 1–1
+| match_VLL_GRA = 1–1
+| match_VLL_LEG = 2–2
+| match_VLL_LEV = 0–0
+| match_VLL_MLL = 3–0
+| match_VLL_OSA = 1–1
+| match_VLL_BET = 2–0
+| match_VLL_RMA = 0–1
+| match_VLL_RSO = 0–0
+| match_VLL_SEV = 0–1
+| match_VLL_VAL = 1–1
+| match_VLL_VIL = 1–1
+
+| match_VIL_ALA = 4–1
+| match_VIL_ATH = 0–0
+| match_VIL_ATM = 0–0
+| match_VIL_BAR = 1–4
+| match_VIL_CEL = 1–3
+| match_VIL_EIB = 4–0
+| match_VIL_ESP = 1–2
+| match_VIL_GET = 1–0
+| match_VIL_GRA = 4–4
+| match_VIL_LEG = 1–2
+| match_VIL_LEV = 2–1
+| match_VIL_MLL = 1–0
+| match_VIL_OSA = 3–1
+| match_VIL_BET = 5–1
+| match_VIL_RMA = 2–2
+| match_VIL_RSO = 1–2
+| match_VIL_SEV = 2–2
+| match_VIL_VAL = [[Derbi de la Comunitat|2–0]]
+| match_VIL_VLL = 2–0
+}}
+
+==Season statistics==
+===Scoring===
+*'''First goal of the season:'''<br> {{flagicon|ESP}} [[Aritz Aduriz]] for Athletic Bilbao against Barcelona (16 August 2019)<ref>{{cite web |title=Athletic Bilbao 1–0 Barcelona: La Liga opener – as it happened|url=https://www.theguardian.com/football/live/2019/aug/16/athletic-bilbao-v-barcelona-la-liga-opener-live|work=The Guardian|date=16 August 2019}}</ref>
+*'''Last goal of the season:'''<br> {{flagicon|ESP}} [[Coke (footballer)|Coke]] for Levante against Getafe (19 July 2020)<ref>{{cite web |title=Levante 1–0 Getafe: results, summary and goals|url=https://en.as.com/resultados/futbol/primera/2019_2020/directo/regular_a_38_296120/|publisher=AS|date=19 July 2020}}</ref>
+
+===Top goalscorers===
+{| class="wikitable" style="text-align:center"
+! Rank
+! Player
+! Club  
+! Goals<ref>{{cite web|url=https://www.laliga.com/en-GB/leaderboard/all-leaders?stat_competition=laliga-santander&stat=total_goals_ranking|title=All leaders in Goals|access-date=26 June 2020|publisher=La Liga|archive-date=2 October 2020|archive-url=https://web.archive.org/web/20201002101734/https://www.laliga.com/en-GB/leaderboard/all-leaders?stat_competition=laliga-santander&stat=total_goals_ranking|url-status=dead}}</ref>
+|-
+|1
+|align=left|{{flagicon|ARG}} [[Lionel Messi]]
+|align=left|Barcelona
+|25
+
+|-
+|2
+|align=left|{{flagicon|FRA|1974}} [[Karim Benzema]]
+|align=left|Real Madrid
+|21
+|-
+|3
+| align="left" |{{flagicon|ESP}} [[Gerard Moreno]]
+| align="left" |Villarreal
+|18
+|-
+|4
+|align=left|{{flagicon|URU}} [[Luis Suárez (Uruguayan footballer)|Luis Suárez]]
+|align=left|Barcelona
+|16
+|-
+|5
+| align=left|{{flagicon|ESP}} [[Raúl García (footballer, born 1986)|Raúl García]]
+| align=left|Athletic Bilbao
+|15
+|-
+|rowspan=2|6
+| align=left|{{flagicon|ESP}} [[Iago Aspas]]
+| align=left|Celta Vigo
+|rowspan=2|14
+|-
+| align=left|{{flagicon|ARG}} [[Lucas Ocampos]]
+| align=left|Sevilla
+|-
+|8
+| align=left|{{flagicon|CRO}} [[Ante Budimir]]
+| align=left|Mallorca
+|13
+|-
+|9
+| align=left|{{flagicon|ESP}} [[Álvaro Morata]]
+| align=left|Atlético Madrid
+|12
+|-
+|rowspan=7|10
+| align=left|{{flagicon|ESP}} [[Santi Cazorla]]
+| align=left|Villarreal
+|rowspan=7|11
+|-
+| align=left|{{flagicon|BRA}} [[Willian José]]
+| align=left|Real Sociedad
+|-
+| align=left|{{flagicon|ESP}} [[Joselu]]
+| align=left|Alavés
+|-
+| align=left|{{flagicon|ESP}} [[Jaime Mata]]
+| align=left|Getafe
+|-
+| align=left|{{flagicon|ESP}} [[Lucas Pérez]]
+| align=left|Alavés
+|-
+| align=left|{{flagicon|ESP}} [[Sergio Ramos]]
+| align=left|Real Madrid
+|-
+| align=left|{{flagicon|ESP}} [[Roger Martí|Roger]]
+| align=left|Levante
+|}
+
+===Top assists===
+{| class="wikitable" style="text-align:center"
+! Rank
+! Player
+! Club  
+! Assists<ref>{{cite web|url=https://www.laliga.com/en-GB/leaderboard/all-leaders?stat_competition=laliga-santander&stat=total_assists_ranking|title=All leaders in Assists|access-date=26 June 2020|publisher=La Liga|archive-date=26 September 2020|archive-url=https://web.archive.org/web/20200926053836/https://www.laliga.com/en-GB/leaderboard/all-leaders?stat_competition=laliga-santander&stat=total_assists_ranking|url-status=dead}}</ref>
+|-
+|1
+| align="left"|{{flagicon|ARG}} [[Lionel Messi]]
+| align="left"|Barcelona
+|21
+|-
+|2
+| align="left"|{{flagicon|ESP}} [[Mikel Oyarzabal]]
+| align="left"|Real Sociedad
+|11
+|-
+|3
+| align="left"|{{flagicon|ESP}} [[Santi Cazorla]]
+| align="left"|Villarreal
+|9
+|-
+|rowspan=4|4
+| align="left"|{{flagicon|FRA}} [[Karim Benzema]]
+| align="left"|Real Madrid
+|rowspan=4|8
+|-
+| align="left"|{{flagicon|ESP}} [[Portu]]
+| align="left"|Real Sociedad
+|-
+| align="left"|{{flagicon|URU}} [[Luis Suárez (Uruguayan footballer)|Luis Suárez]]
+| align="left"|Barcelona
+|-
+| align="left"|{{flagicon|ESP}} [[Roberto Torres Morales|Roberto Torres]]
+| align="left"|Osasuna
+|-
+|rowspan=6|8
+| align="left"|{{flagicon|ARG}} [[Éver Banega]]
+| align="left"|Sevilla
+|rowspan=6|7
+|-
+| align="left"|{{flagicon|ESP}} [[José Campaña]]
+| align="left"|Levante
+|-
+| align="left"|{{flagicon|CRO}} [[Luka Modrić]]
+| align="left"|Real Madrid
+|-
+| align="left"|{{flagicon|ESP}} [[Jesús Navas]]
+| align="left"|Sevilla
+|-
+| align="left"|{{flagicon|CHI}} [[Fabián Orellana]]
+| align="left"|Eibar
+|-
+| align="left"|{{flagicon|ESP}} [[Rodrigo (footballer, born 1991)|Rodrigo]]
+| align="left"|Valencia
+|}
+
+===Zamora Trophy===
+The [[Ricardo Zamora Trophy]] was awarded by newspaper ''[[Marca (newspaper)|Marca]]'' to the goalkeeper with the lowest ratio of goals conceded to matches played. A goalkeeper had to play at least 28 matches of 60 or more minutes to be eligible for the trophy.<ref>{{cite web|url=https://www.marca.com/deporte/futbol/primera-division/zamora.html|title=Trofeo Zamora La Liga Santander|newspaper=Marca|language=es|date=4 September 2017}}</ref>
+
+{|class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Goals<br>against
+!Matches
+!Average
+|-
+|1
+|align=left|{{flagicon|BEL}} [[Thibaut Courtois]]
+|align=left|Real Madrid
+|20
+|34
+|0.59
+|-
+|2
+|align=left|{{flagicon|SVN}} [[Jan Oblak]]
+|align=left|Atlético Madrid
+|27
+|38
+|0.71
+|-
+|3
+|align=left|{{flagicon|ESP}} [[Unai Simón]]
+|align=left|Athletic Bilbao
+|29
+|33
+|0.88
+|-
+|rowspan=2|4
+|align=left|{{flagicon|ESP}} [[David Soria]]
+|align=left|Getafe
+|37
+|38
+|rowspan=2|0.97
+|-
+|align=left|{{flagicon|CZE}} [[Tomáš Vaclík]]
+|align=left|Sevilla
+|31
+|32
+|}
+
+===Hat-tricks===
+{{main|List of La Liga hat-tricks}}
+{| class="wikitable sortable"
+|-
+! Player !! For !! Against !! Result !! Date !! Round
+|-
+|data-sort-value="Messi, Lionel"|{{flagicon|ARG}} [[Lionel Messi]]
+|Barcelona
+|Celta Vigo
+|align=center|[https://www.laliga.com/en-GB/match/temporada-2019-2020-laliga-santander-fc-barcelona-rc-celta-13 4–1 (H)]
+|9 November 2019
+|align=center|13
+|-
+|data-sort-value="Messi, Lionel"|{{flagicon|ARG}} [[Lionel Messi]]
+|Barcelona
+|Mallorca
+|align=center| [https://www.laliga.com/en-GB/match/temporada-2019-2020-laliga-santander-fc-barcelona-rcd-mallorca-16 5–2 (H)]
+|7 December 2019
+|align=center|16
+|-
+|data-sort-value="Joaquín"|{{flagicon|ESP}} [[Joaquín (footballer, born 1981)|Joaquín]]
+|Real Betis
+|Athletic Bilbao
+|align=center| [https://www.laliga.com/en-GB/match/temporada-2019-2020-laliga-santander-real-betis-athletic-club-16 3–2 (H)]
+|8 December 2019
+|align=center|16
+|-
+|data-sort-value="Messi, Lionel"|{{flagicon|ARG}} [[Lionel Messi]]<sup>4</sup>
+|Barcelona
+|Eibar
+|align=center|[https://www.laliga.com/en-GB/match/temporada-2019-2020-laliga-santander-fc-barcelona-sd-eibar-25 5–0 (H)]
+|22 February 2020
+|align=center|25
+|}
+
+<sup>4</sup> – Player scored four goals.
+
+===Discipline===
+<ref>{{Cite web|url=https://www.laliga.com/en-ES/leaderboard/all-leaders?stat_competition=laliga-santander&stat=total_yellow_card_ranking|title=Leaderboard Yellow Cards {{!}} Liga de Fútbol Profesional|website=La Liga|access-date=8 October 2019|archive-date=12 March 2021|archive-url=https://web.archive.org/web/20210312012618/https://www.laliga.com/en-ES/leaderboard/all-leaders?stat_competition=laliga-santander&stat=total_yellow_card_ranking|url-status=dead}}</ref><ref>{{Cite web|url=https://www.laliga.com/en-ES/leaderboard/all-leaders?stat_competition=laliga-santander&stat=total_red_card_ranking|title=Leaderboard Red Cards {{!}} Liga de Fútbol Profesional|website=La Liga|access-date=8 October 2019|archive-date=8 November 2020|archive-url=https://web.archive.org/web/20201108052757/https://www.laliga.com/en-ES/leaderboard/all-leaders?stat_competition=laliga-santander&stat=total_red_card_ranking|url-status=dead}}</ref><ref>{{Cite web|url=https://www.laliga.com/en-ES/stats|title=Generals {{!}} Liga de Fútbol Profesional|website=La Liga|access-date=8 October 2019|archive-date=2 February 2021|archive-url=https://web.archive.org/web/20210202005436/https://www.laliga.com/en-ES/stats|url-status=dead}}</ref>
+====Player====
+* Most yellow cards: '''15'''
+**{{flagicon|ESP}} [[Gerard Piqué]] (Barcelona)
+**{{flagicon|URU}} [[Damián Suárez]] (Getafe)
+* Most red cards: '''2'''
+** {{flagicon|MAR}} [[Zouhair Feddal]] (Real Betis)
+** {{flagicon|FRA|1974}} [[Nabil Fekir]] (Real Betis)
+** {{flagicon|KOR}} [[Lee Kang-in]] (Valencia)
+** {{flagicon|FRA|1974}} [[Clément Lenglet]] (Barcelona)
+** {{flagicon|CMR}} [[Allan Nyom]] (Getafe)
+** {{flagicon|ARG}} [[Facundo Roncaglia]] (Osasuna)
+
+====Team====
+* Most yellow cards: '''130'''
+** Getafe
+* Most red cards: '''9'''
+** Espanyol
+** Real Betis
+* Fewest yellow cards: '''71'''
+** Levante
+* Fewest red cards: '''0'''
+** Valladolid
+
+==Match ball==
+On 15 April 2019, [[Puma (brand)|Puma]] announced their official partnership with [[La Liga]] to manufacture the official match ball for the [[Liga de Fútbol Profesional]]. This ended La Liga's 23-year partnership with [[Nike, Inc.|Nike]].<ref>{{cite web|title=PUMA BECOMES OFFICIAL PARTNER OF SPANISH FOOTBALL LEAGUE "LALIGA"|url=https://about.puma.com/en/newsroom/corporate-news/2019/2019-04-15-puma-becomes-official-parnter-of-spanish-laliga|publisher=Puma|access-date=15 April 2019|archive-date=16 April 2019|archive-url=https://web.archive.org/web/20190416025404/https://about.puma.com/en/newsroom/corporate-news/2019/2019-04-15-puma-becomes-official-parnter-of-spanish-laliga|url-status=dead}}</ref>
+
+== Average attendances ==
+Matches played under closed doors are not included in the table.
+{{fb a header}}
+{{fb a2 team|p=1|s=1014604|h=93426|l=58198|a=72472|pr=75208|t=[[FC Barcelona|Barcelona]]}}
+{{fb a2 team|p=2 |s=867570|h=78237|l=53870|a=66736|pr=60598|t=[[Real Madrid CF|Real&nbsp;Madrid]]}}
+{{fb a2 team|p=3 |s=801127|h=67942|l=45944|a=57223|pr=56055|t=[[Atlético Madrid]]}}
+{{fb a2 team|p=4 |s=671130|h=54426|l=42578|a=47938|pr=44128|t=[[Real Betis]]}}
+{{fb a2 team|p=5 |s=533364|h=47693|l=33364|a=41028|pr=40800|t=[[Athletic Bilbao]]|}}
+{{fb a2 team|p=6 |s=566772|h=45961|l=37570|a=40484|pr=39566|t=[[Valencia CF|Valencia]]}}
+{{fb a2 team|p=7 |s=475811|h=42375|l=31453|a=36601|pr=36105|t=[[Sevilla FC|Sevilla]]}}
+{{fb a2 team|p=8 |s=398165|h=36730|l=26446|a=30628|pr=22260|t=[[Real Sociedad]]}}
+{{fb a2 team|p=9 |s=296935|h=32084|l=17390|a=22841|pr=19064|t=[[RCD Espanyol|Espanyol]]}}
+{{fb a2 team|p=10|s=260496|h=23680|l=16333|a=20038|pr=18848|t=[[Real Valladolid|Valladolid]]}}
+{{fb a2 team|p=11|s=243632|h=22543|l=14886|a=18741|pr=19667|t=[[Levante UD|Levante]]}}
+{{fb a2 team|p=12|s=229137|h=23614|l=11983|a=17626|pr=17705|t=[[RC Celta de Vigo|Celta Vigo]]}}
+{{fb a2 team|p=13|s=213788|h=19753|l=12067|a=16445|pr=16660|t=[[Villarreal CF|Villarreal]]}}
+{{fb a2 team|p=14|s=212074|h=18895|l=14127|a=16313|pr=11566|t=[[Granada CF|Granada]]|nt=1}}
+{{fb a2 team|p=15|s=218165|h=17000|l=13993|a=15583|pr=14841|t=[[CA Osasuna|Osasuna]]|nt=1}}
+{{fb a2 team|p=16|s=198228|h=19503|l=8174 |a=14159|pr=8930 |t=[[RCD Mallorca|Mallorca]]|nt=1}}
+{{fb a2 team|p=17|s=188205|h=17089|l=10053|a=13443|pr=14704|t=[[Deportivo Alavés|Alavés]]}}
+{{fb a2 team|p=18|s=157601|h=15426|l=6536 |a=11257|pr=10836|t=[[Getafe CF|Getafe]]}}
+{{fb a2 team|p=19|s=139569|h=11742|l=6404 |a=9969 |pr=10017|t=[[CD Leganés|Leganés]]}}
+{{fb a2 team|p=20|s=78992 |h=7222 |l=5350 |a=6076 |pr=4878 |t=[[SD Eibar|Eibar]]}}
+{{fb a footer |s=7765365|h=93426|l=5341|a=28868|u=8 March 2020|pr=26817|source=[https://www.worldfootball.net/competition/co97/se31742/attendance/ World Football]|notes=1: Team played last season in Segunda División.|date=August 2019}}
+
+== Awards ==
+===Seasonal===
+{| class="wikitable"
+|-
+! width="150" | Award
+! Recipient
+|-
+! Best Player
+| {{nowrap|{{flagicon|France}} [[Karim Benzema]]}} ([[Real Madrid CF|Real Madrid]])
+|-
+! Best Goalkeeper
+| {{flagicon|Belgium}} [[Thibaut Courtois]] ([[Real Madrid CF|Real Madrid]])
+|-
+! Best Coach
+| {{flagicon|France}} [[Zinedine Zidane]] ([[Real Madrid CF|Real Madrid]])
+|}
+====Team of the Year====
+{| role="presentation" class="floatright" style="width:180px;"
+|style="text-align:center;"|
+{{Image label begin|image=Soccer Field Transparant.svg|width=175|font-size=80%}}
+{{Image label|x=0.40|y=1.35|scale=175|text={{font color|White|Courtois}}}}
+{{Image label|x=0.11|y=1.00|scale=175|text={{font color|Red|Navas}}}}
+{{Image label|x=0.39|y=1.13|scale=175|text={{font color|White|Ramos}}}}
+{{Image label|x=0.61|y=1.13|scale=175|text={{font color|Red|Diego Carlos}}}}
+{{Image label|x=0.89|y=1.13|scale=175|text={{font color|Red|Yuri Berchiche}}}}
+{{Image label|x=0.25|y=0.70|scale=175|text={{font color|White|Casemiro}}}}
+{{Image label|x=0.50|y=0.70|scale=175|text={{font color|White|Kroos}}}}
+{{Image label|x=0.75|y=0.70|scale=175|text={{font color|Yellow|Cazorla}}}}
+{{Image label|x=0.25|y=0.57|scale=175|text={{font color|#004D98|Messi}}}}
+{{Image label|x=0.50|y=0.57|scale=175|text={{font color|White|Benzema}}}}
+{{Image label|x=0.75|y=0.57|scale=175|text={{font color|Yellow|Moreno}}}}
+{{Image label end}}
+|}
+{| class="wikitable" style="text-align:center"
+|-
+! colspan="12" |Team of the Year<ref>{{cite web |title=El Real Madrid lidera el Equipo de la Liga 2019/20 seleccionado por UEFA.com |url=https://www.europapress.es/deportes/futbol-00162/noticia-real-madrid-lidera-equipo-liga-2019-20-seleccionado-uefacom-20200722201633.html |publisher=Europa Press |date=22 July 2020 |access-date=22 August 2026}}</ref>
+|-
+! Goalkeeper
+| colspan="12" | {{flagicon|Belgium}} [[Thibaut Courtois]] (Real Madrid)
+|-
+! Defenders
+| colspan="3" | {{flagicon|Spain}} [[Jesús Navas]] (Sevilla)
+| colspan="3" | {{flagicon|Spain}} [[Sergio Ramos]] (Real Madrid)
+| colspan="3" | {{flagicon|Brazil}} [[Diego Carlos (footballer, born 1993)|Diego Carlos]] (Sevilla)
+| colspan="3" | {{flagicon|Spain}} [[Yuri Berchiche]] (Athletic Bilbao)
+|-
+! Midfielders
+| colspan="4" | {{flagicon|Brazil}} [[Casemiro]] (Real Madrid)
+| colspan="4" | {{flagicon|Germany}} [[Toni Kroos]] (Real Madrid)
+| colspan="4" | {{flagicon|Spain}} [[Santi Cazorla]] (Villarreal)
+|-
+! Forwards
+| colspan="4" | {{flagicon|Argentina}} [[Lionel Messi]] (Barcelona)
+| colspan="4" | {{flagicon|France}} [[Karim Benzema]] (Real Madrid)
+| colspan="4" | {{flagicon|Spain}} [[Gerard Moreno]] (Villarreal)
+|}
+
+====EA Sports====
+{| class="wikitable" style="text-align:center"
+|-
+!{{Tooltip|Pos.|Position}}
+!Player
+!Club
+!{{Abbr|Ref.|Reference}}
+|-
+|{{Tooltip|GK|Goalkeeper}}
+|align=left|{{flagicon|SLO}} [[Jan Oblak]]
+|align=left|Atlético Madrid
+|rowspan=11|<ref>{{cite web|title=FIFA 20 Team of the Season So Far (TOTSSF)|url=https://www.ea.com/news/team-of-the-season-so-far-totssf|publisher=EA SPORTS|date=24 April 2020|access-date=22 August 2026}}</ref>
+|-
+|rowspan=4|{{Tooltip|DF|Defender}}
+|align=left|{{flagicon|FRA}} [[Raphaël Varane]]
+|align=left|Real Madrid
+|-
+|align=left|{{flagicon|ESP}} [[Sergio Ramos]]
+|align=left|Real Madrid
+|-
+|align=left|{{flagicon|BRA}} [[Marcelo]]
+|align=left|Real Madrid
+|-
+|align=left|{{flagicon|ESP}} [[Dani Carvajal]]
+|align=left|Real Madrid
+|-
+|rowspan=3|{{Tooltip|MF|Midfielder}}
+|align=left|{{flagicon|GER}} [[Toni Kroos]]
+|align=left|Real Madrid
+|-
+|align=left|{{flagicon|ESP}} [[Santi Cazorla]]
+|align=left|Villarreal
+|-
+|align=left|{{flagicon|FRA}} [[Nabil Fekir]]
+|align=left|Real Betis
+|-
+|rowspan=3|{{Tooltip|FW|Forward}}
+|align=left|{{flagicon|ARG}} [[Lionel Messi]]
+|align=left|Barcelona
+|-
+|align=left|{{flagicon|URU}} [[Luis Suárez (Uruguayan footballer)|Luis Suárez]]
+|align=left|Barcelona
+|-
+|align=left|{{flagicon|FRA}} [[Karim Benzema]]
+|align=left|Real Madrid
+|}
+=== Monthly ===
+
+{| class="wikitable"
+|-
+!rowspan="2"|Month
+!colspan="2"|[[La Liga Player of the Month|Player of the Month]]
+!rowspan="2"|Reference
+|-
+!Player
+!Club
+|-
+|September
+|{{flagicon|NOR}} [[Martin Ødegaard]]
+|Real Sociedad
+|align=center|<ref>{{Cite web|url=https://www.laliga.com/en-GB/news/martin-odegaard-september-player-of-the-month-in-laliga-santander|title=Martin Ødegaard, September Player of the Month in LaLiga Santander|date=3 October 2019|access-date=4 October 2019|publisher=La Liga|archive-date=9 October 2019|archive-url=https://web.archive.org/web/20191009123533/https://www.laliga.com/en-GB/news/martin-odegaard-september-player-of-the-month-in-laliga-santander|url-status=dead}}</ref>
+|-
+|October
+|{{flagicon|CMR}} [[Karl Toko Ekambi]]
+|Villarreal
+|align=center|<ref>{{cite web |title=Toko Ekambi named LaLiga Santander Player of the Month for October |url=https://www.laliga.com/en-GB/news/ekambi-named-laliga-santander-player-of-the-month-for-october |publisher=La Liga |access-date=13 November 2019 |date=7 November 2019 |archive-date=18 August 2020 |archive-url=https://web.archive.org/web/20200818233701/https://www.laliga.com/en-GB/news/ekambi-named-laliga-santander-player-of-the-month-for-october |url-status=dead }}</ref>
+|-
+|November
+|{{flagicon|ARG}} [[Lionel Messi]]
+|Barcelona
+|align=center|<ref>{{cite web|url=https://www.laliga.com/en-GB/news/lionel-messi-named-laliga-santander-player-of-the-month-for-november|title=Lionel Messi named LaLiga Santander Player of the Month for November|date=6 December 2019|publisher=La Liga|access-date=6 December 2019|archive-date=8 December 2019|archive-url=https://web.archive.org/web/20191208072707/https://www.laliga.com/en-GB/news/lionel-messi-named-laliga-santander-player-of-the-month-for-november|url-status=dead}}</ref>
+|-
+|December
+|{{flagicon|URU}} [[Luis Suárez (Uruguayan footballer)|Luis Suárez]]
+|Barcelona
+|align=center|<ref>{{cite web|url=https://www.laliga.com/en-GB/news/luis-suarez-named-laliga-santander-player-of-the-month-december|title=Luis Suárez named LaLiga Santander Player of the Month for December|date=6 January 2020|publisher=La Liga|access-date=6 January 2020|archive-date=9 February 2020|archive-url=https://web.archive.org/web/20200209060300/https://www.laliga.com/en-GB/news/luis-suarez-named-laliga-santander-player-of-the-month-december|url-status=dead}}</ref>
+|-
+|January
+|{{flagicon|BEL}} [[Thibaut Courtois]]
+|Real Madrid
+|align=center|<ref>{{cite web|url=https://www.laliga.com/en-GB/news/courtois-named-laliga-santander-player-of-the-month-for-january|title=Thibaut Courtois named LaLiga Santander Player of the Month for January|date=10 February 2020|publisher=La Liga|access-date=10 February 2020|archive-date=30 May 2020|archive-url=https://web.archive.org/web/20200530110505/https://www.laliga.com/en-GB/news/courtois-named-laliga-santander-player-of-the-month-for-january|url-status=dead}}</ref>
+|-
+|February
+|{{flagicon|ARG}} [[Lionel Messi]]
+|Barcelona
+|align=center|<ref>{{cite web|url=https://www.laliga.com/en-GB/news/leo-messi-named-laliga-santander-player-of-the-month-for-february|title=Leo Messi named LaLiga Santander Player of the Month for February|date=6 March 2020|publisher=La Liga|access-date=6 March 2020|archive-date=4 July 2020|archive-url=https://web.archive.org/web/20200704162738/https://www.laliga.com/en-GB/news/leo-messi-named-laliga-santander-player-of-the-month-for-february|url-status=dead}}</ref>
+|-
+|June
+|{{flagicon|FRA|1974}} [[Karim Benzema]]
+|Real Madrid
+|align=center|<ref>{{cite web|url=https://www.laliga.com/en-GB/news/karim-benzema-laliga-santander-player-of-the-month-for-june|title=Karim Benzema, LaLiga Santander Player of the Month for June|date=10 July 2020|publisher=La Liga|access-date=10 July 2020|archive-date=11 July 2020|archive-url=https://web.archive.org/web/20200711081708/https://www.laliga.com/en-GB/news/karim-benzema-laliga-santander-player-of-the-month-for-june|url-status=dead}}</ref>
+|}
+
+==Notes==
+{{notelist-ua}}
+
+==References==
+{{Reflist}}
+{{commons category}}
+
+{{La Liga seasons}}
+{{2019–20 in Spanish football}}
+{{2019–20 in European football (UEFA)}}
+
+{{DEFAULTSORT:La Liga}}
+[[Category:2019–20 La Liga| ]]
+[[Category:La Liga seasons|2019–20]]
+[[Category:2019–20 in Spanish men's football leagues|1]]
+[[Category:2019–20 in European men's top-tier association football leagues|Spain]]
+[[Category:Association football events postponed due to the COVID-19 pandemic]]

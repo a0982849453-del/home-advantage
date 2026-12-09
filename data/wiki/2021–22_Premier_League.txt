@@ -1,0 +1,1491 @@
+{{Short description|Football season in England}}
+{{Use dmy dates|date=April 2022}}
+{{Use British English|date=May 2021}}
+{{Other uses|2021–22 Premier League (disambiguation)}}
+{{Infobox football league season
+| season = [[2021–22 in English football|2021–22]]
+| dates = {{nowrap|13 
+August 2021 – 22 May 2022}}
+| competition = [[Premier League]]
+| winners = [[Manchester City F.C.|Manchester City]]<br>6th Premier League title<br>8th [[List of English football champions|English title]]
+| continentalcup1 = [[2022–23 UEFA Champions League|Champions League]]
+| continentalcup1 qualifiers = Manchester City<br>[[Liverpool F.C.|Liverpool]]<br>[[Chelsea F.C.|Chelsea]]<br>[[Tottenham Hotspur F.C.|Tottenham Hotspur]]
+| continentalcup2 = [[2022–23 UEFA Europa League|Europa League]]
+| continentalcup2 qualifiers = [[Arsenal F.C.|Arsenal]]<br>[[Manchester United F.C.|Manchester United]]
+| continentalcup3 = [[2022–23 UEFA Europa Conference League|Europa Conference League]]
+| continentalcup3 qualifiers = [[West Ham United F.C.|West Ham United]]
+| relegated = [[Burnley F.C.|Burnley]]<br>[[Watford F.C.|Watford]]<br>[[Norwich City F.C.|Norwich City]]
+| matches = 380
+| total goals = 1071
+| league topscorer section = Top scorers
+| league topscorer = [[Mohamed Salah]]<br>[[Son Heung-min]]<br>(23 goals each)
+| best player = [[Kevin De Bruyne]]
+| best goalkeeper = [[Alisson Becker|Alisson]]<br>[[Ederson (footballer, born 1993)|Ederson]]<br>(20 clean sheets each)
+| biggest home win = {{nowrap|Chelsea 7–0 Norwich City}}<br>(23 October 2021)<br>{{nowrap|Manchester City 7–0 [[Leeds United F.C.|Leeds United]]}}<br>(14 December 2021)
+| biggest away win = [[Southampton F.C.|Southampton]] 0–6 Chelsea<br>(9 April 2022)
+| highest scoring = {{nowrap|Manchester City 6–3 [[Leicester City F.C.|Leicester City]]}}<br>(26 December 2021)
+| longest wins = 12 matches<br>Manchester City
+| longest unbeaten = 19 matches<br>Liverpool
+| longest winless = 14 matches<br>[[Newcastle United F.C.|Newcastle United]]
+| longest losses = 6 matches<br/>[[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]<br/>Leeds United<br>Norwich City (thrice)<br>Watford (twice)
+| highest attendance = 73,564<br>{{nowrap|Manchester United 1–1 Chelsea}}<br>(28 April 2022)<ref name="ESPN">{{cite web |url=https://www.espn.com/football/stats/_/league/ENG.1/view/performance|title=English Premier League Performance Stats – 2021–22|work=ESPN|accessdate=2 December 2021}}</ref>
+| lowest attendance = 16,479<br>[[Brentford F.C.|Brentford]] 2–0 Arsenal<br>(13 August 2021)<ref name="ESPN"/>
+| prevseason = [[2020–21 Premier League|2020–21]]
+| nextseason = [[2022–23 Premier League|2022–23]]
+| attendance = 15,195,647
+| average attendance = 39,989
+}}
+The '''2021–22 Premier League''' was the 30th season of the [[Premier League]], the top English professional league for association football clubs since its establishment in 1992, and the 123rd season of top-flight English football overall. The start and end dates for the season were released on 25 March 2021,<ref>{{Cite news|url=https://www.skysports.com/football/news/11661/12256348/premier-league-2021-22-season-to-get-under-way-on-august-14-and-finish-on-may-22-2022|title=Premier League reveals dates for 2021/22 season|date=25 March 2021|work=Sky Sports|access-date=16 April 2021}}</ref> and the fixtures were released on 16 June 2021.<ref>{{cite web|title=Release date for 2021/22 fixtures announced|url=https://www.premierleague.com/news/2130516|date=7 May 2021|access-date=9 May 2021|publisher=Premier League}}</ref><ref>{{cite web|url=https://www.bbc.com/sport/football/57482122 |title=Premier League fixtures: Your club-by-club guide to the 2021–22 season |website=BBC Sport |date=16 June 2021 |access-date=16 June 2021}}</ref>
+
+[[Manchester City F.C.|Manchester City]] successfully defended their title, winning for the second consecutive year, securing a sixth Premier League title and eighth English league title overall on the last day of the campaign; it was also the club's fourth title in the last five seasons.<ref>{{cite press release|url=https://www.premierleague.com/news/2627138|title=Man City's dramatic fightback claims sixth title|publisher=The Football Association Premier League Limited|date=22 May 2022|access-date=22 May 2022}}</ref>
+
+== Summary ==
+[[Manchester City F.C.|Manchester City]] were the defending champions, having won their fifth Premier League title during the [[2020–21 Premier League|previous season]].
+
+This season saw the return of full attendance, after the final third of the [[2019–20 Premier League|2019–20]] and the entirety of the [[2020–21 Premier League|2020–21]] seasons were held with limited or no attendance due to the restrictions caused by the [[COVID-19 pandemic in the United Kingdom|COVID-19 pandemic]].<ref>{{Cite news|title=Crowds to return to sport from 19 July|work=BBC Sport|url=https://www.bbc.co.uk/sport/57727637|date=5 July 2021|access-date=25 September 2021}}</ref> This season was the second season to feature a winter break, with no Premier League matches scheduled between 24 January and 4 February 2022.<ref>{{cite news|url=https://www.goal.com/en-qa/news/when-is-the-premier-league-winter-break-in-2021-22/blt413593591ed13e3d |title=When is the Premier League winter break in 2021–22? |website=Goal |date=21 December 2021 |access-date=7 January 2022}}</ref>
+
+=== The race for first place ===
+The early title race was dominated by [[Liverpool F.C.|Liverpool]], [[Manchester City F.C.|Manchester City]] and [[Chelsea F.C.|Chelsea]], who were separated by two points by early December. By December, Chelsea led the way following a run of just one defeat in 14 matches until a shock defeat to [[West Ham United F.C.|West Ham United]] gave City the edge.<ref>{{cite news |title=Chelsea loses grip on its place atop Premier League table as Man City surges |url=https://www.theglobeandmail.com/sports/soccer/article-chelsea-loses-grip-on-its-place-atop-premier-league-table/ |website=The Globe and Mail |date=4 December 2021 |access-date=24 May 2022|last1=Karen |first1=Mattias }}</ref> A run of 12 consecutive victories, concluding in a victory over Chelsea that essentially ended their title hopes, gave Manchester City a 13-point lead by January (though Liverpool had two games in hand due to COVID-19 postponements).<ref>{{cite web |title=Kevin De Bruyne fires Manchester City 13 points clear of toothless Chelsea |url=https://www.theguardian.com/football/2022/jan/15/manchester-city-chelsea-premier-league-match-report |website=The Guardian |date=15 January 2022 |access-date=29 May 2022}}</ref> Liverpool then went on a 10-game winning run, including both their games in hand, helped by a costly 2–3 home loss for City to [[Tottenham Hotspur F.C.|Tottenham Hotspur]] in February, to cut City's lead to a single point ahead of their meeting at the [[City of Manchester Stadium|Etihad]] on 10 April. A 2–2 draw retained City's narrow lead going into the final weeks of the season.<ref>{{cite news |title=Manchester City 2–2 Liverpool |work=BBC Sport |url=https://www.bbc.co.uk/sport/football/60970965 |access-date=24 May 2022}}</ref>
+
+=== Newcastle takeover ===
+{{main|2021 takeover of Newcastle United F.C.}}
+On 7 October, Saudi Arabia's [[Public Investment Fund]] purchased an 80% stake and completed the £300m takeover of Newcastle United, ending the 14-year ownership of [[Mike Ashley (businessman)|Mike Ashley]]. On 12 October 2021, an emergency meeting was convened by the other 19 Premier League clubs between themselves and the Premier League, where they voiced their anger at the league's decision to ratify the takeover; Newcastle United were the only Premier League club to be excluded from attending the meeting.<ref>{{cite web |title=Premier League clubs v Newcastle: inside the stunning emergency vote |url=https://www.theguardian.com/football/2021/oct/19/premier-league-clubs-v-newcastle-inside-the-stunning-emergency-vote |website=The Guardian |date=19 October 2021 |access-date=26 May 2022}}</ref> On 18 November 2021, Premier League clubs voted to tighten the Premier League's financial controls in order to limit Newcastle United's spending power.<ref>{{cite web|url=https://www.theguardian.com/football/2021/oct/18/premier-league-clubs-vote-to-block-newcastle-sponsorship-deals-at-emergency-meeting|title=Premier League clubs vote to block Newcastle sponsorship deals at emergency meeting |work=The Guardian|date=18 October 2021 |accessdate=2021-11-19}}</ref>
+
+At the time of the takeover, Newcastle were in 19th position having failed to win any of their first seven games.<ref>{{cite web |title=Newcastle takeover: What's next? Will they spend big in January? How quick will they challenge top six? |url=https://www.nytimes.com/athletic/2873793/2021/10/09/newcastle-takeover-whats-next-will-they-spend-big-in-january-how-quick-will-they-challenge-top-six/ |website=The Athletic |date=10 October 2021 |access-date=29 May 2022 |last1=Waugh |first1=Chris }}</ref> The new ownership announced the departure of [[Steve Bruce]] and hired [[Eddie Howe]]; while Newcastle did not win a game until the 15th attempt, their form improved dramatically after five signings in the January transfer window.{{citation needed|date=May 2022}} A run of 12 wins in their final 18 games secured an 11th place finish.<ref>{{Cite news |title=Burnley relegated after home defeat by Newcastle |work=BBC Sport |url=https://www.bbc.com/sport/football/61453542 |access-date=24 May 2022}}</ref>
+
+=== COVID-19 outbreaks force postponements ===
+
+In December 2021, multiple matches were postponed due to the COVID-19 outbreaks in multiple clubs, with many clubs calling for the league to shut down until 2022.<ref>{{Cite news|last=Dawson|first=Rob|title=Premier League COVID-19 crisis: Clubs push for shutdown until 2022 – sources|url=https://www.espn.com/soccer/english-premier-league/story/4549444/premier-league-covid-19-crisis-clubs-push-for-shutdown-until-2022-sources|work=[[ESPN]]|date=16 December 2021|access-date=17 December 2021}}</ref> Following a meeting on 20 December involving all 20 Premier League clubs, a decision was made to fulfil the fixtures over the Christmas period "where it is safe to do so". Clubs were advised that if they had 13 fit players, plus a goalkeeper, then they should fulfil their fixtures.<ref>{{Cite web|url=https://www.bbc.com/sport/football/59732905|title=Premier League & EFL to fulfil fixtures|work=BBC Sport|date=20 December 2021}}</ref>
+
+=== Abramovich sanctions ===
+
+On 2 March, [[Roman Abramovich]] announced that he planned to sell Chelsea, stating his intent to donate all proceeds of the sale to the victims of the [[Russian invasion of Ukraine]].<ref name=":13">{{Cite web |title=Statement from Roman Abramovich |url=https://www.chelseafc.com/en/news/2022/03/02/statement-from-roman-abramovich |access-date=3 March 2022 |publisher=Chelsea FC}}</ref> In the following days, numerous reports about interested buyers surfaced including Swiss billionaire [[Hansjörg Wyss]], [[Los Angeles Dodgers]] and [[Los Angeles Lakers|Lakers]] shareholder [[Todd Boehly]], Pakistani businessman [[Javed Afridi]], and other unnamed parties.<ref>{{Cite news |last=Hu |first=Krystal |date=4 March 2022 |title=Exclusive: Chelsea FC's banker says Abramovich's exit will not be rushed |work=Reuters |url=https://www.reuters.com/markets/europe/exclusive-chelsea-fcs-banker-says-abramovichs-exit-will-not-be-rushed-2022-03-04/ |access-date=13 March 2022 }}</ref><ref>{{Cite web |date=3 March 2022 |title=Pakistani businessman in race to buy Chelsea. Peshawar Zalmi, London Zalmi float as new names |url=https://theprint.in/go-to-pakistan/pakistani-businessman-in-race-to-buy-chelsea-peshawar-zalmi-london-zalmi-float-as-new-names/856723/ |access-date=13 March 2022 |website=ThePrint }}</ref><ref>{{Cite web |date=5 March 2022 |title=Sources: Chelsea sale drawing rival U.S. bidders |url=https://www.espn.com/soccer/chelsea-engchelsea/story/4608804/chelsea-drawing-interest-from-at-least-10-credible-buyers-sources |access-date=13 March 2022 |website=ESPN.com }}</ref> 
+
+On 10 March, the British government froze all of Roman Abramovich's assets due to his close personal ties with [[Vladimir Putin]], leaving Chelsea unable to sell tickets or merchandise, buy or sell players, and negotiate contracts.<ref>{{Cite web |title=Statement from Chelsea FC |url=https://www.chelseafc.com/en/news/2022/03/10/statement-from-chelsea-fc |access-date=13 March 2022 |publisher=Chelsea FC}}</ref><ref>{{Cite news |last=Panja |first=Tariq |date=10 March 2022 |title=Britain Freezes Assets of Roman Abramovich, Creating Crisis at Chelsea |work=The New York Times |url=https://www.nytimes.com/2022/03/10/sports/soccer/abramovich-chelsea-sanctions.html |access-date=13 March 2022 |issn=0362-4331}}</ref> The UK government issued Chelsea a licence that allowed the club to continue footballing activities, ensured that employees continued to be paid, and allowed season-ticket holders to continue to attend games.<ref>{{Cite web |title=Abramovich and Deripaska among 7 oligarchs targeted in estimated £15 billion sanction hit |url=https://www.gov.uk/government/news/abramovich-and-deripaska-among-seven-oligarchs-targeted-in-estimated-15bn-sanction-hit |access-date=13 March 2022 |website=GOV.UK }}</ref>
+
+=== Final day climax ===
+Going into the last day of the season, the title race, [[2022–23 UEFA Champions League|Champions League]], [[2022–23 UEFA Europa League|Europa League]], [[2022–23 UEFA Europa Conference League|Conference League]] qualifications, and the [[2022-23 EFL Championship|relegation]] battle were all decided on the final day for the first time in Premier League history.<ref>{{cite web |title=MATCHDAY: Man City, AC Milan look to win titles in finales |url=https://apnews.com/article/soccer-sports-ac-milan-jesse-marsch-serie-a-6e4fb07e9efcb6619e4476a2ddd75391 |website=Associated Press |date=21 May 2022 |access-date=22 May 2022}}</ref>
+
+==== Title ====
+
+With a one point advantage over Liverpool, Manchester City  needed to match or better Liverpool's result to clinch back-to-back titles. Liverpool needed to win and hope that Manchester City dropped points to Aston Villa, managed by former Liverpool captain [[Steven Gerrard]].<ref>{{cite web|url= https://www.bbc.com/sport/football/61453540|title=Man City 3 Aston Villa 2|date=22 May 2022|work=BBC Sport|accessdate=23 May 2022}}</ref>
+ 
+Liverpool went behind to Wolves in the 3rd minute, but quickly equalised. Aston Villa took a shock 2–0 lead after 63 minutes thanks to goals from [[Matty Cash]] and [[Philippe Coutinho]]. Manchester City then scored three goals (from substitute [[Ilkay Gundogan]] and [[Rodri (footballer, born 1996)|Rodri]]) in under six minutes to take the lead in the match. Two late goals from Liverpool's [[Mohamed Salah]] and [[Andy Robertson]] meant they won their game 3–1, but their result was irrelevant as City's 3–2 comeback win over Villa confirmed City as champions for the fourth time in five seasons.<ref>{{cite news|url=https://www.manchestereveningnews.co.uk/sport/football/football-news/man-city-ahead-manchester-united-23973859|title=Man City ahead of Manchester United and Liverpool FC greats after joining elite club|date=23 May 2022|work=Manchester Evening News}}</ref>
+
+==== Relegation ====
+[[Norwich City F.C.|Norwich City]], who were promoted from the Championship last season, suffered relegation with four games to spare following a 10th loss in 12 matches, against Aston Villa. Norwich also recorded the worst goal difference since [[2007–08 Derby County F.C. season|Derby County]] in [[2007–08 Premier League|2007–08]].<ref>{{cite web |title=Norwich relegated from EPL after losing at Aston Villa 2–0 |url=https://apnews.com/article/business-sports-soccer-england-europe-763870ce37e8e168f8d9337eefe100cf |website=Associated Press |date=30 April 2022 |access-date=22 May 2022}}</ref> The next weekend [[Watford F.C.|Watford]], who were also promoted, were the second to go down after defeat to Crystal Palace.<ref>{{cite web |title=Hodgson's Watford relegated after losing at Crystal Palace |url=https://apnews.com/article/business-sports-soccer-premier-league-wilfried-zaha-a9fc8f7c2acdd83a2d7ef502caa10f12 |website=Associated Press |date=7 May 2022 |access-date=22 May 2022}}</ref>
+
+The final relegation spot was contested by [[Everton F.C.|Everton]], [[Burnley F.C.|Burnley]] and [[Leeds United F.C.|Leeds United]], all of whom spent time in the bottom three in the final months of the season. Everton endured a run of just three wins between October and April, but victories against Manchester United, Chelsea and Leicester City meant that victory over Crystal Palace in their final home game of the season would secure safety. Although they went 2–0 down at half time, [[Dominic Calvert-Lewin]]'s goal in the 85th minute to put Everton 3–2 ahead had fans invading the pitch.<ref>{{cite web |title=Everton safe after Calvert-Lewin completes epic revival against Palace |url=https://www.theguardian.com/football/2022/may/19/everton-crystal-pakace-premier-league-match-report |access-date=22 May 2022 |website=The Guardian|date=19 May 2022 }}</ref> Fans stormed the pitch again at full time, after avoiding what would have been the club's first relegation since [[1950–51 Everton F.C. season|1951]] and prolonging their top-flight status for a 69th year running.<ref>{{cite web |last1=King |first1=Ian |title=Everton summon up all their reserves to preserve a 69th top-flight season |url=https://www.football365.com/news/opinion-everton-summon-up-all-their-reserves-to-preserve-a-69th-top-flight-season-keane-richarlison-calvert-lewin |website=Football365 |date=19 May 2022 |access-date=24 May 2022}}</ref>
+
+Burnley and Leeds went into the final day level on 35 points, with Burnley having the edge over Leeds due to a superior goal difference. Burnley fell behind 2–0 to Newcastle, while a [[Raphinha (footballer, born 1996)|Raphinha]] penalty put Leeds ahead against Brentford in the 54th minute. A 78th minute equaliser from Brentford and a [[Maxwel Cornet]] goal gave Burnley hope of survival, but an added time winner from [[Jack Harrison (footballer, born 1996)|Jack Harrison]] confirmed safety for Leeds and relegated Burnley after six consecutive seasons in the Premier League.<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/61545143|title=Burnley 1–2 Newcastle: Clarets relegated after six seasons in the Premier League|website=BBC Sport|first=Michael|last=Emons|date=22 May 2022|access-date=23 May 2022}}</ref>
+
+==== Champions League, Europa League and Conference League spots ====
+With Chelsea securing a top-four finish for a fourth straight season, only Tottenham and Arsenal were in the hunt for the final Champions League spot. Arsenal were in 4th with three games remaining, but Arsenal's defeats against Tottenham in the [[North London derby]] and Newcastle in their final away game combined with Tottenham victory against Burnley in their final home game saw Tottenham leapfrog them with one game remaining.<ref>{{Cite news |title=Spurs beat 10-man Arsenal to close in on top four |language=en-GB |work=BBC Sport |url=https://www.bbc.com/sport/football/61374084 |access-date=2022-12-05}}</ref><ref>{{cite web |title=Tottenham wins to climb above Arsenal into 4th place in EPL |url=https://apnews.com/article/sports-soccer-harry-kane-premier-league-ashley-barnes-c69ce73502d889f2b41975a5c0a492ee |website=Associated Press |date=15 May 2022 |access-date=29 May 2022}}</ref><ref>{{Cite web |last=Davie |first=Chris |date=2022-05-16 |title=Advantage Tottenham as Arsenal lose to Newcastle United in top-four battle |url=https://metro.co.uk/2022/05/16/advantage-tottenham-as-arsenal-lose-to-newcastle-united-in-top-four-battle-16655696/ |access-date=2022-12-05 |website=Metro |language=en}}</ref><ref>{{Cite news |title=Newcastle deal big blow to Arsenal top-four hopes |language=en-GB |work=BBC Sport |url=https://www.bbc.com/sport/football/61375035 |access-date=2022-12-05}}</ref> Spurs just needed a point against already relegated Norwich on the final day to secure Champions League qualification for the first time in three years, and won 5–0 with two goals from [[Son Heung-min]], who secured a joint Golden Boot with [[Mohamed Salah]]. Arsenal failed to qualify for the Champions League for a sixth season, despite beating Everton 5–1.<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/61453544 |title=Arsenal 5 – 1 Everton |work=BBC Sport |first=Alistair |last=Magowan |date=22 May 2022 |accessdate=23 May 2022 }}</ref>
+
+[[Manchester United F.C.|Manchester United]] suffered another difficult season, culminating in the sacking of [[Ole Gunnar Solskjær]] on 21 November 2021, which followed a humiliating 4–1 defeat to Watford. [[Ralf Rangnick]] would be appointed as interim manager for the rest of the season.<ref name="OleSack" /><ref name="RangnickAppointment" /> The club ultimately finished the season in 6th, with a goal difference of zero and their worst points tally in the Premier League era, at just 58, as well as losing on the final day.<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/61453545 |title=Crystal Palace 1 – 0 Manchester United |work=BBC Sport |first=Shamoon |last=Hafez |date=22 May 2022 |accessdate=23 May 2022 }}</ref> United still managed to qualify for the Europa League, as West Ham's 3–1 defeat at Brighton prevented them from qualifying for back-to-back Europa League spots; they instead had to settle for a spot in the Europa Conference League.<ref>{{cite news |title=Manchester United: Inside Ralf Rangnick's spell as interim manager |url=https://www.nytimes.com/athletic/3326843/2022/05/22/manchester-united-inside-ralf-rangnick-spell-interim-manager/ |website=The Athletic |access-date=22 May 2022 |last1=Whitwell |first1=Laurie }}</ref>
+
+=== Other teams ===
+[[Brentford F.C.|Brentford]] manager [[Thomas Frank (football manager)|Thomas Frank]] had a promising first season in the Premier League. Thanks to January signing [[Christian Eriksen]], the team won seven out of their last 11 games of the season, which included a 4–1 victory against Chelsea. The Dane guided the Bees to a 13th place finish, 11 points above the relegation zone and not spending a single week in the relegation zone.<ref>{{cite news |title=Forget final-day defeat to Leeds, Brentford finishing 13th is an outstanding achievement |url=https://www.nytimes.com/athletic/3327345/2022/05/23/forget-final-day-defeat-to-leeds-brentford-finishing-13th-is-an-outstanding-achievement/ |website=The Athletic |access-date=24 May 2022 |last1=Harris |first1=Jay |date=23 May 2022 }}</ref>
+
+[[Brighton & Hove Albion F.C.|Brighton]] had their best season in the top-flight with [[Graham Potter]]'s side finishing ninth with a total of 51 points, despite their poor home record.<ref>{{cite news |title=Brighton post club record Premier League points tally with win |url=https://www.reuters.com/lifestyle/sports/brighton-outclass-wolves-impressive-3-0-victory-2022-04-30/ |website=Reuters |date=30 April 2022 |access-date=27 May 2022}}</ref> Their 4–0 win against Manchester United was another new high for them, as it was also their biggest top-flight win.<ref>{{cite web |title=Advantage Man City, Brighton's Record Win, and a European Roundup |url=https://www.theringer.com/2022/5/9/23063793/advantage-man-city-brighton-record-win-european-roundup |website=The Ringer |date=9 May 2022 |access-date=27 May 2022}}</ref>
+
+== Teams ==
+Twenty teams competed in the league – the top seventeen teams from the previous season and the three teams promoted from the [[2020–21 EFL Championship|Championship]]. The promoted teams were [[Norwich City F.C.|Norwich City]], [[Watford F.C.|Watford]] (who both returned to the top flight after a year's absence) and [[Brentford F.C.|Brentford]] (who returned to the top flight after a seventy-four year absence). This was also Brentford's first season in the Premier League.<ref>{{Cite web|url=https://www.theguardian.com/football/2021/may/29/brentford-promoted-to-premier-league-after-stinging-swansea-championship-play-off-final-report|title=Brentford promoted to Premier League for first time after stinging Swansea|website=The Guardian|date=29 May 2021 |access-date=1 June 2021}}</ref> They replaced [[Fulham F.C.|Fulham]], [[West Bromwich Albion F.C.|West Bromwich Albion]] (both teams relegated to the [[2021–22 EFL Championship|Championship]] after just one year in the top flight) and [[Sheffield United F.C.|Sheffield United]] (relegated after a two-year top flight spell).<ref>{{cite web |title=Football ups and downs 2020/21 |url=https://www.skysports.com/football/news/11095/12286047/football-ups-and-downs-2020-21-premier-league-championship-league-one-and-two-scottish-premiership-and-more |website=Sky Sports |access-date=24 May 2022}}</ref>
+
+=== Stadiums and locations ===
+{{location map+ |England |width=440 |float=right |caption=Locations of the 2021–22 Premier League teams |places=
+{{location map~ |England |lat=51.5155   |long=-0.0922   |label_size=80|label=London |mark=Blue pog.svg |position=left}}
+{{location map~ |England |lat=52.509112 |long=-1.884783 |label_size=80|label=[[Aston Villa F.C.|Aston Villa]]|position=bottom}}
+{{location map~ |England |lat=50.861551 |long=-0.083624 |label_size=80|label=[[Brighton & Hove Albion F.C.|Brighton & Hove Albion]] |position=bottom}}
+{{location map~ |England |lat=53.789 |long=-2.248 |label_size=80|label=[[Burnley F.C.|Burnley]]|position=top}}
+{{location map~ |England |lat=53.438846 |long=-2.966285 |label_size=80|label=[[Everton F.C.|Everton]]|position=top}}
+{{location map~ |England |lat=53.7778   |long=-1.5722   |label_size=80|label=[[Leeds United F.C.|{{nowrap|Leeds United}}]]|position=right}}
+{{location map~ |England |lat=52.620392 |long=-1.142267 |label_size=80|label=[[Leicester City F.C.|{{nowrap|Leicester City}}]]|position=right}}
+{{location map~ |England |lat=53.430845 |long=-2.960823 |label_size=80|label=[[Liverpool F.C.|Liverpool]]|position=left}}
+{{location map~ |England |lat=53.483056 |long=-2.200278 |label_size=80|label=[[Manchester City F.C.|{{nowrap|Manchester City}}]]|position=right}}
+{{location map~ |England |lat=53.463056 |long=-2.291389 |label_size=80|label=[[Manchester United F.C.|{{nowrap|Manchester United}}]]|position=bottom}}
+{{location map~ |England |lat=54.9756   |long=-1.6017   |label_size=80|label=[[Newcastle United F.C.|{{nowrap|Newcastle United}}]]|position=left}}
+{{location map~ |England |lat=52.622128 |long= 1.308653 |label_size=80|label=[[Norwich City F.C.|Norwich City]]|position=top}}
+{{location map~ |England |lat=50.905826 |long=-1.390979 |label_size=80|label=[[Southampton F.C.|Southampton]]|position=left}}
+{{location map~ |England |lat=51.649906 |long=-0.401531 |label_size=80|label=[[Watford F.C.|Watford]]|position=left}}
+{{location map~ |England |lat=52.590225 |long=-2.130389 |label_size=80|label=[[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]] |position=left}}
+
+<!--DISPLAY OF LONDON TEAMS IN UPPER RIGHT CORNER-->
+{{location map~ |England |mark=TransparentPlaceholder.png |marksize=1 |lat=55.7 |long=-.7|label_size=80|label='''{{nowrap|[[Football in London|London]] teams:}}'''<br/>
+[[Arsenal F.C.|Arsenal]]<br>
+[[Brentford F.C.|Brentford]]<br>
+[[Chelsea F.C.|Chelsea]]<br>
+[[Crystal Palace F.C.|Crystal Palace]]<br>
+{{nowrap|[[Tottenham Hotspur F.C.|Tottenham Hotspur]]}}<br>
+[[West Ham United F.C.|West Ham United]]
+|position=right}}
+}}
+
+{{Location map+|Greater London
+ |width=300
+ |float=right
+ |caption=Location of clubs around Greater London for the 2021–22 Premier League season
+ |alt=Location of clubs around Greater London for the 2021–22 Premier League season
+ |places =
+{{location map~ |Greater London |lat=51.557311 |long=-0.116789 |mark=Blue 000080 pog.svg |label='''[[Arsenal F.C.|Arsenal]]'''|label_size=75|marksize=|position=left}}
+{{location map~ |Greater London |lat=51.4882 |long=-0.3026 |mark=Blue 000080 pog.svg |label='''[[Brentford F.C.|Brentford]]'''|label_size=75|marksize=|position=top}}
+{{location map~ |Greater London |lat=51.481667 |long=-0.191111 |mark=Blue 000080 pog.svg |label='''[[Chelsea F.C.|Chelsea]]'''|label_size=75|marksize=|position=right}}
+{{location map~ |Greater London |lat=51.398333 |long=-0.085556 |mark=Blue 000080 pog.svg |label='''[[Crystal Palace F.C.|{{nowrap|Crystal Palace}}]]'''|label_size=75|marksize=|position=bottom}}
+{{location map~ |Greater London |lat=51.5974   |long=-0.0716   |mark=Blue 000080 pog.svg |label='''[[Tottenham Hotspur F.C.|{{nowrap|Tottenham Hotspur}}]]'''|label_size=75|marksize=|position=left}}
+{{location map~ |Greater London |lat=51.538611 |long=-0.016389 |mark=Blue 000080 pog.svg |label='''[[West Ham United F.C.|{{nowrap|West Ham United}}]]'''|label_size=75|marksize=|position=right}}
+}}
+<!-- Use the same name as the article name. Only use sponsored names where there is no alternative. -->
+:'' Note: Table lists in alphabetical order. Source:''<ref>{{cite web |title=Premier League Handbook – Season 2021/22 |url=https://resources.premierleague.com/premierleague/document/2021/11/30/235538a5-3927-4489-9812-7b426b80e6e1/PL_Handbook_2021_22_DIGITAL_29.11.21.pdf |website=Premier League |access-date=23 May 2022 |archive-url=https://web.archive.org/web/20211202125439/https://resources.premierleague.com/premierleague/document/2021/11/30/235538a5-3927-4489-9812-7b426b80e6e1/PL_Handbook_2021_22_DIGITAL_29.11.21.pdf |archive-date=2 December 2021 |url-status=live }}</ref>
+{| class="wikitable sortable"
+|-
+! Team
+! Location
+! Stadium
+! Capacity
+|-
+|[[Arsenal F.C.|Arsenal]]
+|[[London]] {{small|([[Holloway, London|Holloway]])}}
+|[[Emirates Stadium]]
+|style="text-align:center"|{{Nts|60,704}}
+|-
+|[[Aston Villa F.C.|Aston Villa]]
+|[[Birmingham]] 
+|[[Villa Park]]
+|style="text-align:center"|{{Nts|42,682}}
+|-
+|[[Brentford F.C.|Brentford]]
+|London {{small|([[Brentford]])}}
+|[[Brentford Community Stadium]]
+|style="text-align:center"|{{Nts|17,250}}
+|-
+|[[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]
+|[[Falmer]]
+|[[Falmer Stadium]]
+|style="text-align:center"|{{Nts|31,800}}
+|-
+|[[Burnley F.C.|Burnley]]
+|[[Burnley]]
+|[[Turf Moor]]
+|style="text-align:center"|{{Nts|21,944}}
+|-
+|[[Chelsea F.C.|Chelsea]]
+|London {{small|([[Fulham]])}}
+|[[Stamford Bridge (stadium)|Stamford Bridge]]
+|style="text-align:center"|{{Nts|40,834}}
+|-
+|[[Crystal Palace F.C.|Crystal Palace]]
+|London {{small|([[Selhurst]])}}
+|[[Selhurst Park]]
+|style="text-align:center"|{{Nts|25,486}}
+|-
+|[[Everton F.C.|Everton]]
+|[[Liverpool]] {{small|([[Walton, Liverpool|Walton]])}}
+|[[Goodison Park]]
+|style="text-align:center"|{{Nts|39,414}}
+|-
+|[[Leeds United F.C.|Leeds United]]
+|[[Leeds]]
+|[[Elland Road]]
+|style="text-align:center"|{{Nts|37,792}}
+|-
+|[[Leicester City F.C.|Leicester City]]
+|[[Leicester]]
+|[[King Power Stadium]]
+|style="text-align:center"|{{Nts|32,312}}
+|-
+|[[Liverpool F.C.|Liverpool]]
+|Liverpool {{small|([[Anfield (suburb)|Anfield]])}}
+|[[Anfield]]
+|style="text-align:center"|{{Nts|53,394}}
+|-
+|[[Manchester City F.C.|Manchester City]]
+|[[Manchester]] {{small|([[Bradford, Manchester|Bradford]])}}
+|[[City of Manchester Stadium]]
+|style="text-align:center"|{{Nts|53,400}}
+|-
+|[[Manchester United F.C.|Manchester United]]
+|[[Trafford]]
+|[[Old Trafford]]
+|style="text-align:center"|{{Nts|74,140}}
+|-
+|[[Newcastle United F.C.|Newcastle United]]
+|[[Newcastle upon Tyne]]
+|[[St James' Park]]
+|style="text-align:center"|{{Nts|52,305}}
+|-
+|[[Norwich City F.C.|Norwich City]]
+|[[Norwich]]
+|[[Carrow Road]]
+|style="text-align:center"|{{Nts|27,244}}
+|-
+|[[Southampton F.C.|Southampton]]
+|[[Southampton]]
+|[[St Mary's Stadium]]
+|style="text-align:center"|{{Nts|32,384}}
+|-
+|[[Tottenham Hotspur F.C.|Tottenham Hotspur]]
+|London {{small|([[Tottenham]])}}
+|[[Tottenham Hotspur Stadium]]
+|style="text-align:center"|{{Nts|62,850}}
+|-
+|[[Watford F.C.|Watford]]
+|[[Watford]]
+|[[Vicarage Road]]
+|style="text-align:center"|{{Nts|22,200}}
+|-
+|[[West Ham United F.C.|West Ham United]]
+|London {{small|([[Stratford, London|Stratford]])}}
+|[[London Stadium]]
+|style="text-align:center"|{{Nts|60,000}}
+|-
+|[[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]
+|[[Wolverhampton]]
+|[[Molineux Stadium]]
+|style="text-align:center"|{{Nts|32,050}}
+|}
+
+=== Personnel and kits ===
+{{Commons|2021–22 Premier League kits}}
+{| class="wikitable sortable"
+|-
+!Team
+!Manager
+!Captain
+!Kit manufacturer
+!Shirt sponsor (chest)
+!Shirt sponsor (sleeve)
+|-
+|Arsenal
+|data-sort-value="Arteta, Mikel"|{{flagicon|ESP}} [[Mikel Arteta]]
+|data-sort-value="Lacazette, Alexandre"|{{flagicon|FRA}} [[Alexandre Lacazette]]{{Ref|ArsenalCapt|a}}
+|[[Adidas]]<ref>{{cite news |title=Adidas and Arsenal launch new partnership |url=https://news.adidas.com/football/adidas-and-arsenal-launch-new-partnership-with-2019-20-home-kit/s/a792ee1b-7f39-4f66-a095-a689e151ec5b |publisher=Adidas |access-date=1 July 2019 }}</ref>
+|[[Emirates (airline)|Emirates]]<ref>{{cite news|url=https://www.emirates.com/media-centre/emirates-and-arsenal-renew-sponsorship-deal |title=Emirates and Arsenal Renew Sponsorship Deal |website=emirates.com |access-date=24 February 2019}}</ref>
+|[[Rwanda Development Board|Visit Rwanda]]<ref>{{cite news |title=Arsenal partner with 'Visit Rwanda' |url=https://www.arsenal.com/news/club-welcomes-visit-rwanda-new-partner |publisher=Arsenal F.C. |access-date=23 May 2018 }}</ref>
+|-
+|Aston Villa
+|data-sort-value="Gerrard, Steven"|{{flagicon|ENG}} [[Steven Gerrard]]
+|data-sort-value="Mings, Tyrone"|{{flagicon|ENG}} [[Tyrone Mings]]
+|[[Kappa (brand)|Kappa]]<ref>{{cite news|url=https://www.avfc.co.uk/News/2019/05/20/aston-villa-partner-with-kappa|title=Aston Villa announce Kappa as Principal Partner|publisher=Aston Villa F.C. |access-date=25 May 2019}}</ref>
+|[[Cazoo]]<ref>{{Cite web|date=29 June 2020|title=Cazoo confirmed as Aston Villa's principal partner|url=https://www.avfc.co.uk/News/2020/06/29/cazoo-principal-partner|access-date=2 August 2020|website=Aston Villa Official Site}}</ref>
+|OB Sports<ref>{{Cite web|date=22 June 2021|title=Villa announce OB Sports partnership|url=https://www.avfc.co.uk/news/2021/june/Villa-announce-OB-Sports-partnership/|access-date=22 June 2021|website=Aston Villa Official Site}}</ref>
+|-
+|Brentford
+|data-sort-value="Frank, Thomas"|{{flagicon|DEN}} [[Thomas Frank (football manager)|Thomas Frank]]
+|data-sort-value="Jansson, Pontus"|{{flagicon|SWE}} [[Pontus Jansson]]
+|[[Umbro]]
+|[[Hollywoodbets]]<ref>{{Cite web|date=29 June 2020|title= Brentford Announce Hollywoodbets as New principal Sponsor|publisher=Brentford F.C. |access-date=16 July 2021|url=https://www.brentfordfc.com/news/2021/july/brentford-announce-hollywoodbets-as-new-principal-partner/}}</ref>
+|[[Safety Culture (company)|Safetyculture]]<ref>{{cite web |title=SAFETYCULTURE NAMED OFFICIAL SLEEVE SPONSOR |url=https://www.brentfordfc.com/news/2021/july/safetyculture-named-official-sleeve-sponsor/ |website=Brentford F.C. |access-date=15 July 2021}}</ref>
+|-
+|Brighton & Hove Albion
+|data-sort-value="Potter, Graham"|{{flagicon|ENG}} [[Graham Potter]]
+|data-sort-value="Dunk, Lewis"|{{flagicon|ENG}} [[Lewis Dunk]]
+|[[Nike, Inc.|Nike]]<ref name=BrightonKitDeal>{{cite news |title=New Kit Partnership with Nike |url=http://www.seagulls.co.uk/news/article/brighton-and-hove-albion-announce-new-kit-partnership-with-nike-1432659.aspx/ |publisher=Brighton & Hove Albion F.C. |archive-url=https://web.archive.org/web/20140606234056/http://www.seagulls.co.uk/news/article/brighton-and-hove-albion-announce-new-kit-partnership-with-nike-1432659.aspx/ |access-date=6 June 2014|archive-date=6 June 2014 }}</ref>
+|[[American Express]]<ref name=BrightonKitDeal/>
+|SnickersUK.com<ref>{{cite news |url=https://www.sportbusiness.com/news/sleeve-sponsor-snickersuk-com-joins-amex-on-brighton-shirt-to-make-local-double/ |title=Sleeve sponsor SnickersUK.com joins Amex on Brighton shirt to make local double |publisher=SportBusiness |date=11 September 2020 |access-date=12 September 2020 |archive-url=https://web.archive.org/web/20190805110220/https://www.brightonandhovealbion.com/news/2019/august/albion-extend-jd-sponsorship-deal/ |archive-date=5 August 2019 |url-status=dead }}</ref>
+|-
+|Burnley
+|{{flagicon|ENG}} [[Mike Jackson (footballer, born 1973)|Mike Jackson]]<br>{{flagicon|ENG}} [[Connor King]]<br>{{flagicon|ENG}} [[Ben Mee]] (joint-caretakers)
+|data-sort-value="Mee, Ben"|{{flagicon|ENG}} [[Ben Mee]]
+|Umbro<ref>{{cite web |title=No More Puma – Umbra Burnley 19–20 Home Kit Released + Kit & Sponsor Deal Announced |url=https://www.footyheadlines.com/2019/05/no-more-puma-umbro-burnley-19-20-home-kit.html |website=Footy Headlines |accessdate=30 May 2022}}{{better source needed|date=May 2022}}</ref>
+|Spreadex Sports<ref>{{cite news |url=https://www.burnleyfootballclub.com/content/principal-shirt-sponsor-spreadex |title=PRINCIPAL SHIRT SPONSOR: SPREADEX SPORTS |publisher=Burnley F.C. |access-date=19 July 2021 |date=19 July 2021 |archive-date=30 August 2021 |archive-url=https://web.archive.org/web/20210830031102/https://www.burnleyfootballclub.com/content/principal-shirt-sponsor-spreadex |url-status=dead }}</ref>
+|AstroPay<ref>{{cite news |url=https://www.burnleyfootballclub.com/content/astropay-unveiled-as-burnley-fc-sleeve-sponsor |title=AstroPay Are Back |publisher=Burnley F.C. |access-date=16 July 2021 |date=15 July 2021 |archive-date=16 July 2021 |archive-url=https://web.archive.org/web/20210716083255/https://www.burnleyfootballclub.com/content/astropay-unveiled-as-burnley-fc-sleeve-sponsor |url-status=dead }}</ref>
+|-
+|Chelsea
+|data-sort-value="Tuchel, Thomas"|{{flagicon|GER}} [[Thomas Tuchel]]
+|data-sort-value="Azpilicueta, Cesar"|{{flagicon|ESP}} [[César Azpilicueta]]
+|Nike<ref>{{cite news |title=Chelsea and Nike announce long-term partnership |url=http://www.chelseafc.com/news/latest-news/2016/10/chelsea-and-nike-announce-long-term-partnership.html |publisher=Chelsea F.C. |date=13 October 2016 |access-date=31 August 2020}}</ref>
+|[[Three UK|Three]]{{Ref|ChelseaSponsor|c}} <ref>{{cite news |url=https://www.chelseafc.com/en/news/2020/01/24/chelsea-announces-three-as-new-official-shirt-partner |title=CHELSEA ANNOUNCES THREE AS NEW OFFICIAL SHIRT PARTNER |publisher=Chelsea F.C. |access-date=24 January 2020 |date=21 June 2020}}</ref>
+|[[Hyundai Motor Company|Hyundai]]{{Ref|ChelseaSponsor|c}} <ref>{{cite news |url=https://www.chelseafc.com/en/news/2018/6/11/chelsea-and-hyundai-begin-new-partnership |title=Chelsea and Hyundai Begin New Partnership |publisher=Chelsea F.C. |access-date=11 June 2018 |date=11 June 2018}}</ref>
+|-
+|Crystal Palace
+|data-sort-value="Vieira, Patrick"|{{flagicon|FRA}} [[Patrick Vieira]]
+|data-sort-value="Milivojevic, Luka"|{{flagicon|SRB}} [[Luka Milivojević]]
+|[[Puma (brand)|Puma]]<ref>{{cite news |title=Revealed: Crystal Palace and Puma 2018/19 Kits | url=https://www.cpfc.co.uk/news/2018/may/revealed-crystal-palace-and-puma-201819-kits/ |publisher=Crystal Palace F.C. | archive-url=https://web.archive.org/web/20180509230643/https://www.cpfc.co.uk/news/2018/may/revealed-crystal-palace-and-puma-201819-kits/ |access-date=10 May 2018| archive-date=9 May 2018 }}</ref>
+|W88<ref>{{cite news |title=Crystal Palace announces shirt sponsorship with W88 |url=https://www.cpfc.co.uk/news/2020/august/crystal-palace-announces-shirt-sponsorship-with-w88/ |publisher=Crystal Palace F.C. |access-date=3 August 2020}}</ref>
+|Facebank<ref>{{cite news |title=Crystal Palace announces sleeve partnership with mixed reality firm Facebank|url= https://www.cpfc.co.uk/news/partner-news/crystal-palace-announces-sleeve-partnership-with-mixed-reality-firm-facebank/2021-08-14/ |publisher=Crystal Palace |access-date=14 August 2021}}</ref>
+|-
+|Everton
+|data-sort-value="Ferguson, Duncan"|{{flagicon|ENG}} [[Frank Lampard]]
+|data-sort-value="Coleman, Seamus"|{{flagicon|IRL}} [[Séamus Coleman]]
+|[[Hummel International|Hummel]]<ref>{{Cite web|title=Everton Agrees Club-Record Kit Deal With hummel|url=https://www.evertonfc.com/news/1671087/everton-agrees-club-record-kit-deal-with-hummel|access-date=4 July 2020|website=evertonfc.com}}</ref>
+|Cazoo<ref>{{Cite web|title=Cazoo To Become Everton's New Main Partner|url=https://www.evertonfc.com/news/1678740/cazoo-to-become-evertons-new-main-partner|access-date=4 July 2020|website=evertonfc.com}}</ref>
+|None
+|-
+|Leeds United
+|data-sort-value="Marsch, Jesse"|{{flagicon|USA}} [[Jesse Marsch]]
+|data-sort-value="Cooper, Liam"|{{flagicon|SCO}} [[Liam Cooper]]
+|Adidas<ref>{{Cite web|date=21 July 2020|title=adidas becomes official kit partner of Leeds United|url=https://www.leedsunited.com/news/club/26829/adidas-becomes-official-kit-partner-of-leeds-united|archive-url=https://web.archive.org/web/20200722055508/https://www.leedsunited.com/news/club/26829/adidas-becomes-official-kit-partner-of-leeds-united|url-status=dead|archive-date=22 July 2020|access-date=21 July 2020|website=leedsunited.com}}</ref>
+|[[SBOBET|SBOTOP]]<ref>{{Cite web|date=10 August 2020|title=SBOTOP ENTERS MULTI-YEAR PARTNERSHIP TO BECOME PRINCIPAL SPONSOR|url=https://www.leedsunited.com/news/club/26890/sbotop-becomes-principal-sponsor-of-leeds-united|archive-url=https://web.archive.org/web/20200816115707/https://www.leedsunited.com/news/club/26890/sbotop-becomes-principal-sponsor-of-leeds-united|url-status=dead|archive-date=16 August 2020|access-date=10 August 2020|website=leedsunited.com}}</ref>
+|BOXT<ref>{{cite web |title=BOXT BECOME OFFICIAL SLEEVE PARTNER OF LEEDS UNITED |url=https://www.leedsunited.com/news/club/28374/boxt-become-official-sleeve-partner-of-leeds-united |archive-url=https://web.archive.org/web/20210723090127/https://www.leedsunited.com/news/club/28374/boxt-become-official-sleeve-partner-of-leeds-united |url-status=dead |archive-date=23 July 2021 |website=Leeds United |date=21 July 2021 |access-date=21 July 2021}}</ref>
+|-
+|Leicester City
+|data-sort-value="Rodgers, Brendan"|{{flagicon|NIR}} [[Brendan Rodgers]]
+|data-sort-value="Schmeichel, Kasper"|{{flagicon|DEN}} [[Kasper Schmeichel]]
+|Adidas<ref>{{Cite news |url=https://www.footyheadlines.com/2018/05/leak-confirmed-leicester-city-announce-adidas-kit-deal.html |title=Leak Confirmed – Leicester City Announce Adidas Kit Deal |work=Footy Headlines |date=17 May 2018|access-date=18 May 2018}}</ref>
+|FBS<ref>{{cite web|title=Leicester City & FBS Announce Record New Principal Club Partnership|url=https://www.lcfc.com/news/2153820/leicester-city--fbs-announce-record-new-principal-club-partnership|access-date=23 May 2021|publisher=Leicester City F.C.}}</ref>
+|[[Sabeco Brewery|Bia Saigon]]<ref>{{Cite news |url=https://www.lcfc.com/news/792418/leicester-city-and-thaibev-agree-multiyear-global-partnership/press-release |title=Leicester City And ThaiBev Agree Multi-Year Global Partnership|access-date=3 August 2018}}</ref>
+|-
+|Liverpool
+|data-sort-value="Klopp, Jurgen"|{{flagicon|GER}} [[Jürgen Klopp]]
+|data-sort-value="Henderson, Jordan"|{{flagicon|ENG}} [[Jordan Henderson]]
+|Nike<ref>{{cite news | title=LFC announces multi-year partnership with Nike as official kit supplier from 2020–21|url=https://www.liverpoolfc.com/news/announcements/381644-liverpool-fc-announces-multi-year-partnership-with-nike-as-official-kit-supplier-from-2020-21| work=Liverpool F.C. |access-date=7 January 2020}}</ref>
+|[[Standard Chartered]]<ref>{{cite news |title=Liverpool renew Standard Chartered sponsorship deal |url= https://www.reuters.com/article/uk-soccer-england-liv-sponsorship/liverpool-renew-standard-chartered-sponsorship-deal-idUKKCN1IP16S|date=24 May 2018| work=[[Reuters]]|access-date=12 January 2020}}</ref>
+||[[Expedia]]<ref>{{cite news |title=Liverpool Embarks on a Journey with Expedia |url= https://www.liverpoolfc.com/news/announcements/412266-liverpool-fc-embarks-on-a-journey-with-expedia|publisher=Liverpool Football Club|access-date=17 October 2020|date=17 October 2020}}</ref>
+|-
+|Manchester City
+|data-sort-value="Guardiola, Pep"|{{flagicon|ESP}} [[Pep Guardiola]]
+|data-sort-value="Fernandinho"|{{flagicon|BRA}} [[Fernandinho (footballer, born May 1985)|Fernandinho]]
+|Puma<ref>{{cite web |url=https://www.skysports.com/football/news/11679/11650329/manchester-city-strike-10-year-kit-deal-with-puma |title=Manchester City strike 10-year kit deal with Puma |work=[[Sky Sports]] |date=28 February 2019 |access-date=28 February 2019 }}</ref>
+|[[Etihad Airways]]<ref>{{cite news |title=Manchester City bank record £400m sponsorship deal with Etihad Airways |url=https://www.theguardian.com/football/2011/jul/08/manchester-city-deal-etihad-airways |newspaper=The Guardian |access-date=23 June 2015 |location=London |first=Daniel |last=Taylor |date=8 July 2011}}</ref>
+|[[Nexen Tire]]<ref>{{cite news |title=Man City and Nexen Tire announce Premier League first partnership |url=https://www.mancity.com/news/club-news/2017/03/17/manchester-city-and-nexen-tire-announce-first-premier-league-shirt-sleeve-partnership/1489758525960 |access-date=17 May 2017 |publisher=Manchester City F.C. |first=John |last=Edwards |date=17 March 2017 |archive-url=https://web.archive.org/web/20170509110955/https://www.mancity.com/news/club-news/2017/03/17/manchester-city-and-nexen-tire-announce-first-premier-league-shirt-sleeve-partnership/1489758525960 |archive-date=9 May 2017 |url-status=dead }}</ref>
+|-
+|Manchester United
+|data-sort-value="Rangnick, Ralf"|{{flagicon|GER}} [[Ralf Rangnick]] (interim)
+|data-sort-value="Maguire, Harry"|{{flagicon|ENG}} [[Harry Maguire]]
+|Adidas<ref>{{cite news |title=Manchester United and Adidas in £750m deal over 10 years |url=https://www.bbc.co.uk/news/business-28282444 |website=BBC News |access-date=23 June 2015}}</ref>
+|[[TeamViewer (company)|TeamViewer]]<ref>{{cite news |title=Man Utd and TeamViewer announce new principle shirt partnership from 2021/22 season |url=https://www.manutd.com/en/news/detail/man-utd-and-teamviewer-announce-new-principal-shirt-partnership-from-2021-22-season |publisher=Manchester United |access-date=19 March 2021|date=19 March 2021}}</ref>
+|[[Kohler Co.|Kohler]]<ref>{{cite news |title=Kohler Unveiled as Shirt Sleeve Sponsor |url=https://www.manutd.com/en/news/detail/kohler-unveiled-as-man-united-principal-partner-and-shirt-sleeve-sponsor |publisher=Manchester United |date=12 July 2018 |access-date=12 July 2018}}</ref>
+|-
+|Newcastle United
+|data-sort-value="Howe, Eddie"|{{flagicon|ENG}} [[Eddie Howe]]
+|data-sort-value="Lascelles, Jamaal"|{{flagicon|ENG}} [[Jamaal Lascelles]]
+|[[Castore (brand)|Castore]]<ref>{{cite news |url=https://www.chroniclelive.co.uk/sport/football/football-news/castore-reportedly-agreed-deal-leading-20914890 |title=Castore reportedly agreed deal with leading La Liga club on the eve of Newcastle kit announcement |date=29 June 2021}}</ref>
+|FUN88<ref>{{cite news |title=Newcastle United and FUN88 agree new partnership |url=https://www.nufc.co.uk/news/latest-news/newcastle-united-and-fun88-agree-new-partnership/ |publisher=Newcastle United |date=20 July 2020 |access-date=18 September 2020}}</ref>
+|[[Kayak (company)|Kayak]]<ref>{{cite news |title=KAYAK named Newcastle United's official shirt sleeve sponsor |url=https://www.nufc.co.uk/news/latest-news/newcastle-united-announces-icm-as-sleeve-partner/ |publisher=Newcastle United |date=9 July 2021 |access-date=9 July 2021}}</ref>
+|-
+|Norwich City
+|data-sort-value="Smith, Dean"|{{flagicon|ENG}} [[Dean Smith (footballer, born 1971)|Dean Smith]]
+|data-sort-value="Hanley, Grant"|{{flagicon|SCO}} [[Grant Hanley]]
+|[[Joma]]<ref>{{Cite web|date=1 July 2021|title=Club announces Joma as new technical kit partner|url=https://www.canaries.co.uk/News/2021/july/club-announces-joma-as-new-technical-kit-partner/|url-status=live|access-date=1 July 2021|publisher=Norwich City Football Club|website=canaries.co.uk |archive-url=https://web.archive.org/web/20210701091118/https://www.canaries.co.uk/News/2021/july/club-announces-joma-as-new-technical-kit-partner/ |archive-date=1 July 2021 }}</ref>
+|[[Lotus Cars]]<ref>{{Cite web|date=25 June 2021|title=Club announces Lotus Cars as new front of shirt sponsor for 2021–22 |url=https://www.canaries.co.uk/News/2021/june/club-reveal-lotus-as-new-principal-partner-for-2021-22-season/|url-status=live|access-date=26 June 2021 |publisher=Norwich City Football Club|website=canaries.co.uk|archive-url=https://web.archive.org/web/20210625104040/https://www.canaries.co.uk/News/2021/june/club-reveal-lotus-as-new-principal-partner-for-2021-22-season/ |archive-date=25 June 2021 }}</ref>
+|[[JD Sports]]<ref>{{Cite web|title=Club announces JD as official shirt sleeve sponsor for 2021–22|url=https://blog.jdsports.co.uk/jd-is-teaming-up-with-norwich-city/|access-date=9 July 2021|date=9 July 2021|website=jdsports.co.uk|publisher=JD Sports}}</ref>
+|-
+|Southampton
+|data-sort-value="Hasenhuttl, Ralph"|{{flagicon|AUT}} [[Ralph Hasenhüttl]]
+|data-sort-value="Ward-Prowse, James"|{{flagicon|ENG}} [[James Ward-Prowse]]
+|Hummel<ref>{{cite web|url=https://www.southamptonfc.com/news/2021-01-18/southampton-football-club-hummel-official-kit-supplier|date=18 January 2021|accessdate=9 October 2021|title=Saints welcome hummel as Official Kit Supplier|website=southamptonfc.com|archive-date=18 January 2021|archive-url=https://web.archive.org/web/20210118091607/https://www.southamptonfc.com/news/2021-01-18/southampton-football-club-hummel-official-kit-supplier|url-status=dead}}</ref>
+|Sportsbet.io<ref>{{cite news|last=Daniels|first=Tom|date=25 August 2020|title=Sportsbet.io becomes new Main Club Sponsor|work=Insider Sport|url=https://www.insidersport.com/2020/08/25/southampton-names-sportsbet-io-as-new-front-of-shirt-sponsor/|access-date=25 August 2020}}</ref>
+|[[Virgin Media]]<ref>{{cite news|date=10 May 2019|title=Virgin Media agree new three-year deal|publisher=Southampton F.C.|url=https://www.southamptonfc.com/news/2019-05-10/southampton-football-club-virgin-media-new-three-year-sponsorship-deal|access-date=11 May 2019}}</ref>
+|-
+|Tottenham Hotspur
+|data-sort-value="Conte, Antonio"|{{Flagicon|ITA}} [[Antonio Conte]]
+|data-sort-value="Lloris, Hugo"|{{flagicon|FRA}} [[Hugo Lloris]]
+|Nike<ref>{{cite news |title=Tottenham Hotspur announces multi-year partnership with Nike |url=http://www.tottenhamhotspur.com/news/club/announcement/tottenham-hotspur-announces-multi-year-partnership-with-nike-300617/ |publisher=Tottenham Hotspur F.C. |access-date=30 June 2017}}</ref>
+|[[AIA Group|AIA]]<ref>{{cite news |title=Tottenham Hotspur announce new £320m shirt deal |url=https://www.bbc.co.uk/sport/football/49110767 |website=BBC Sport |access-date=25 July 2019}}</ref>
+|[[BCA_Marketplace|Cinch]]<ref>{{cite news |url=https://www.tottenhamhotspur.com/news/2021/january/cinch-becomes-clubs-official-sleeve-partner |title=cinch becomes Club's Official Sleeve Partner |publisher=Tottenham Hotspur F.C. |access-date=8 January 2021 |date=8 January 2021}}</ref>
+|-
+|Watford
+|data-sort-value="Hodgson, Roy"|{{flagicon|ENG}} [[Roy Hodgson]]
+|''TBD''{{Ref|WatfordCapt|b}}<ref>{{cite web|url=https://www.watfordobserver.co.uk/sport/19570548.xisco-munoz-wants-watford-captaincy-shared-experienced-players/|title=Xisco Munoz wants Watford captaincy to be shared between experienced players|first=Ryan|last=Gray|newspaper=[[Watford Observer]]|publisher=[[Newsquest]]|date=10 September 2021|access-date=21 November 2021}}{{Better source needed|date=November 2021}}</ref>
+|[[Kelme (company)|Kelme]]<ref>{{Cite web|title=Watford Announces Record Four-Year Kelme Kit Deal|url=https://www.footyheadlines.com/2020/05/watford-announces-record-four-year.html|date= 15 May 2020 |access-date= 1 August 2020|website=Footy Headlines}}</ref>
+|[[Stake.com]]<ref>{{cite news |url= https://www.watfordfc.com/news/club/official-watford-fc-stakecom-announce-new-multi-year-principal-partnership |title=Watford FC & Stake.com Announce New Multi Year Principal Partnership |publisher=Watford F.C. |access-date=22 July 2021 |date= 22 July 2021}}</ref>
+|[[Dogecoin]]<ref>{{Cite news|title=Watford FC to feature Doge on football shirts|url=https://www.cityam.com/watford-fc-doge/|website=CityAM|date=16 August 2021|access-date=18 August 2021}}</ref>
+|-
+|West Ham United
+|data-sort-value="Moyes, David"|{{flagicon|SCO}} [[David Moyes]]
+|data-sort-value="Noble, Mark"|{{flagicon|ENG}} [[Mark Noble]]
+|Umbro<ref>{{cite web |title=Umbro extends partnership with West Ham United as official technical partner |url=https://www.whufc.com/news/articles/2019/may/02-may/umbro-extends-partnership-west-ham-united-official-technical-partner |website=West Ham United |access-date=2 May 2019}}</ref>
+|[[Betway]]<ref>{{cite web |title=West Ham announce record £20m shirt sponsorship deal with Betway |url=https://www.theguardian.com/football/2015/feb/06/west-ham-record-20m-shirt-sponsorship-deal |website=The Guardian |date=6 February 2015 |access-date=6 February 2015}}{{better source needed|date=May 2022}}</ref>
+|Scope Markets<ref>{{cite news |url= https://www.whufc.com/news/articles/2020/june/19-june/west-ham-united-unveil-new-sleeve-sponsor-ahead-run|title= West Ham United unveil new sleeve sponsor ahead of the run-in West Ham United|publisher=West Ham United F.C.|date=19 June 2020|access-date=19 June 2020}}</ref>
+|-
+|Wolverhampton Wanderers
+|data-sort-value="Lage, Bruno"|{{flagicon|POR}} [[Bruno Lage]]
+|data-sort-value="Coady, Conor"|{{flagicon|ENG}} [[Conor Coady]]
+|[[Castore (brand)|Castore]]<ref>{{cite web|url=https://uk.sports.yahoo.com/news/sir-andy-murray-sportswear-brand-082504801.html|title=Sir Andy Murray's sportswear brand signs up Wolves in first Premier kit deal|website=Yahoo Sports|date=21 May 2021|access-date=21 May 2021|archive-date=21 May 2021|archive-url=https://web.archive.org/web/20210521110918/https://uk.sports.yahoo.com/news/sir-andy-murray-sportswear-brand-082504801.html|url-status=dead}}</ref>
+|ManBetX<ref>{{Cite news |url=https://www.shropshirestar.com/sport/football/wolverhampton-wanderers-fc/2019/06/04/wolves-sign-new-lucrative-shirt-sponsorship-deal-with-manbetx/ |title=Wolves sign new lucrative shirt sponsorship deal with ManBetX|publisher=Shropshire Star |date=4 June 2019|access-date=5 June 2019}}</ref>
+|Bitci.com<ref>{{cite news |url=https://www.wolves.co.uk/news/club/20210601-bitcicom-become-wolves-new-sleeve-partners/ |title=Bitci.com become Wolves' new sleeve partners |publisher=Wolverhampton Wanderers F.C. |access-date=2 June 2021}}</ref>
+|}
+
+:a.{{Note|ArsenalCapt}} [[Pierre-Emerick Aubameyang]] was club captain at Arsenal until 14 December 2021, when he was stripped of the captaincy following a disciplinary breach;<ref>{{cite web|url=https://www.arsenal.com/news/club-update-pierre-emerick-aubameyang|title=Club update: Pierre-Emerick Aubameyang|publisher=Arsenal F.C.|date=14 December 2021|access-date=15 December 2021}}</ref> he was later let go by the club on 1 February. [[Alexandre Lacazette]] served as the ''de facto'' captain until early February,<ref>{{cite web|url=https://www.nytimes.com/athletic/3686962/2021/12/14/arsenal-to-rely-on-leadership-group-after-stripping-pierre-emerick-aubameyang-of-captaincy/|title=Arsenal to rely on 'leadership group' after stripping Pierre-Emerick Aubameyang of captaincy|first1=James|last1=McNicholas|first2=Art|last2=de Roché|publisher=[[The Athletic]]|date=14 December 2021|access-date=15 December 2021}}</ref> when he was officially named to the role.<ref>{{cite web|url=https://www.football.london/arsenal-fc/news/alexandre-lacazette-arsenal-mikel-arteta-23036907|title=Alexandre Lacazette picks players who could become Arsenal captain after Mikel Arteta decision|first=|website=[[football.london]]|publisher=[[Reach plc]]|date=9 February 2022|access-date=9 February 2022}}</ref>
+:b.{{Note|WatfordCapt}} [[Troy Deeney]] was club captain at Watford at the start of the season, but left the club on 30 August. [[Moussa Sissoko]] was named the captain following Deeney's departure.<ref>{{Cite web |title=Watford v Brentford, 2021/22 {{!}} Premier League |url=https://www.premierleague.com/match/66669 |access-date=2025-02-19 |website=www.premierleague.com |language=en}}</ref>
+:c. {{Note|ChelseaSponsor}} Three and Hyundai suspended their sponsorships of Chelsea in response to sanctions imposed on the club and Roman Abramovich following the [[2022 Russian invasion of Ukraine|Russian invasion of Ukraine.]]<ref>{{Cite web |date=10 March 2022 |title=Mobile phone company Three suspends Chelsea football shirt sponsorship |url=https://www.theguardian.com/football/2022/mar/10/mobile-phone-company-three-suspends-chelsea-shirt-sponsorship |access-date=22 March 2022 |website=The Guardian }}</ref> The former does however remain on the club's shirt and will at least until a new kit is released the following season. Should the sponsorship be put back on hold, Three will remain Chelsea's shirt sponsor.<ref>{{cite news |title=Chelsea forced to keep sponsor Three on match-day shirts due to special government licence |url=https://www.nytimes.com/athletic/4181275/2022/03/14/chelsea-forced-to-keep-sponsor-three-on-match-day-shirts-due-to-special-government-licence/ |website=The Athletic |access-date=15 March 2022 |last1=Twomey |first1=Liam |last2=Hay |first2=Anthony }}</ref>
+
+=== Managerial changes ===
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing manager
+!Manner of departure
+!Date of vacancy
+!Position in the table
+!Incoming manager
+!Date of appointment
+|-
+|[[Crystal Palace F.C.|Crystal Palace]]
+|{{flagicon|ENG}} [[Roy Hodgson]]<ref>{{cite news |author=<!--Staff writer(s)/no by-line.--> |title=Roy Hodgson to step down as Crystal Palace manager |url=https://www.cpfc.co.uk/news/2021/may/roy-hodgson-to-step-down-as-crystal-palace-manager/ |publisher=Crystal Palace F.C.|date=18 May 2021 |access-date=23 May 2021}}</ref>
+|End of contract
+|rowspan="2"|24 May 2021
+|rowspan="4"|{{nowrap|''Pre-season''}}
+|{{flagicon|FRA}} [[Patrick Vieira]]<ref>{{cite news|url=https://www.cpfc.co.uk/news/news/patrick-vieira-appointed-as-manager/2021-07-04/ |title=Patrick Vieira appointed as manager |publisher=Crystal Palace F.C. |date=4 July 2021 |access-date=4 July 2021}}</ref>
+|4 July 2021
+|-
+|[[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]
+|{{flagicon|POR}} [[Nuno Espírito Santo]]<ref>{{cite news |author=<!--Staff writer(s)/no by-line.--> |title=Nuno set to leave Wolves |url=https://www.wolves.co.uk/news/club/20210521-nuno-set-to-leave-wolves/ |publisher=Wolverhampton Wanderers F.C.|date=21 May 2021 |access-date=21 May 2021}}</ref>
+| Mutual consent
+|{{flagicon|POR}} [[Bruno Lage]]<ref>{{cite news|url=https://www.wolves.co.uk/news/club/20210609-lage-becomes-new-wolves-head-coach/|title=Lage becomes new Wolves head coach|publisher=Wolverhampton Wanderers F.C.|date=9 June 2021|access-date=9 June 2021}}</ref>
+|9 June 2021
+|-
+|[[Everton F.C.|Everton]]
+|{{flagicon|ITA}} [[Carlo Ancelotti]]<ref>{{cite news |author=<!--Staff writer(s)/no by-line.--> |title=Club Statement: Ancelotti Leaves Everton |url=https://www.evertonfc.com/news/2164100/club-statement-ancelotti-leaves-everton |publisher=Everton F.C.|date=1 June 2021 |access-date=1 June 2021}}</ref>
+|Signed by [[Real Madrid CF|Real Madrid]]
+|1 June 2021
+|{{flagicon|ESP}} [[Rafael Benítez]]<ref>{{cite news |author=<!--Staff writer(s)/no by-line.--> |title=Benitez Appointed Everton Manager |url=https://www.evertonfc.com/news/2181395/benitez-appointed-everton-manager |publisher=Everton F.C.|date=30 June 2021 |access-date=30 June 2021}}</ref>
+|rowspan="2" |30 June 2021
+|-
+|[[Tottenham Hotspur F.C.|Tottenham Hotspur]]
+|{{flagicon|ENG}} [[Ryan Mason]]<ref>{{cite news|url=https://www.tottenhamhotspur.com/news/2021/july/academy-coaching-update/|title=Academy coaching update|publisher=Tottenham Hotspur F.C.|date=3 July 2021|access-date=2 August 2021}}</ref>
+|End of caretaker spell
+|30 June 2021
+|{{flagicon|POR}} [[Nuno Espírito Santo]]<ref>{{cite news|url=https://www.tottenhamhotspur.com/news/2021/june/nuno-espirito-santo-appointed-new-head-coach/|title=Nuno Espírito Santo Appointed New Head Coach|publisher=Tottenham Hotspur F.C.|date=30 June 2021|access-date=2 August 2021}}</ref>
+|-
+|[[Watford F.C.|Watford]]
+|{{flagicon|ESP}} [[Xisco (footballer, born 1980)|Xisco Muñoz]]<ref>{{cite news|url=https://www.watfordfc.com/news/club-statement-xisco-munoz|title=Club Statement: Xisco Muñoz|publisher=Watford F.C.|date=3 October 2021|access-date=3 October 2021}}</ref>
+|Sacked
+|3 October 2021
+|14th
+|{{flagicon|ITA}} [[Claudio Ranieri]]<ref>{{cite news|url=https://www.watfordfc.com/news/official-ranieri-appointed-head-coach|title=Official: Ranieri Appointed Head Coach|publisher=Watford F.C.|date=4 October 2021|access-date=4 October 2021}}</ref>
+|4 October 2021
+|-
+|[[Newcastle United F.C.|Newcastle United]]
+|{{flagicon|ENG}} [[Steve Bruce]]<ref name="Steve Bruce leaves Newcastle United by mutual consent">{{cite news|url=https://www.nufc.co.uk/news/latest-news/steve-bruce-leaves-newcastle-united-by-mutual-consent|title=Steve Bruce leaves Newcastle United by mutual consent|publisher=Newcastle United F.C.|date=20 October 2021|access-date=20 October 2021|archive-date=2 November 2021|archive-url=https://web.archive.org/web/20211102110938/https://www.nufc.co.uk/news/latest-news/steve-bruce-leaves-newcastle-united-by-mutual-consent/|url-status=dead}}</ref>
+|Mutual consent
+|20 October 2021
+|19th
+|{{flagicon|ENG}} [[Graeme Jones]] (interim)<ref name="Steve Bruce leaves Newcastle United by mutual consent" />
+|20 October 2021
+|-
+|[[Tottenham Hotspur F.C.|Tottenham Hotspur]]
+|{{flagicon|POR}} [[Nuno Espírito Santo]]<ref>{{cite news|url=https://www.tottenhamhotspur.com/news/2021/october/club-announcement/|title=Club Announcement|publisher=Tottenham Hotspur F.C.|date=1 November 2021|access-date=1 November 2021}}</ref>
+|rowspan=3 |Sacked
+|1 November 2021
+|8th
+|{{flagicon|ITA}} [[Antonio Conte]]<ref>{{cite news|url=https://www.tottenhamhotspur.com/news/2021/october/antonio-conte-appointed-new-head-coach/|title=Antonio Conte appointed new Head Coach|publisher=Tottenham Hotspur F.C.|date=2 November 2021|access-date=2 November 2021}}</ref>
+|2 November 2021
+|-
+|[[Norwich City F.C.|Norwich City]]
+|{{flagicon|GER}} [[Daniel Farke]]<ref>{{cite news|url=https://www.canaries.co.uk/content/club-statement-daniel-farke|title=Club statement: Daniel Farke|publisher=Norwich City F.C.|date=6 November 2021|access-date=6 November 2021}}</ref>
+|6 November 2021
+|20th
+|{{flagicon|ENG}} [[Dean Smith (footballer, born 1971)|Dean Smith]]<ref>{{cite news|url=https://www.canaries.co.uk/content/norwich-city-announce-dean-smith-as-new-head-coach|title=Norwich City announce Dean Smith as new head coach|publisher=Norwich City F.C.|date=15 November 2021|access-date=15 November 2021}}</ref>
+|15 November 2021
+|-
+|[[Aston Villa F.C.|Aston Villa]]
+|{{flagicon|ENG}} [[Dean Smith (footballer, born 1971)|Dean Smith]]<ref>{{cite news|url=https://www.avfc.co.uk/news/2021/november/07/club-statement-dean-smith/|title=Club Statement|publisher=Aston Villa F.C.|date=7 November 2021|access-date=7 November 2021}}</ref>
+|7 November 2021
+|15th
+|{{flagicon|ENG}} [[Steven Gerrard]]<ref>{{cite news|url=https://www.avfc.co.uk/news/2021/november/11/villa-announce-steven-gerrard-as-head-coach/|title=Villa announce Steven Gerrard as Head Coach|publisher=Aston Villa F.C.|date=11 November 2021|access-date=11 November 2021}}</ref>
+|11 November 2021
+|-
+|[[Newcastle United F.C.|Newcastle United]]
+|{{flagicon|ENG}} [[Graeme Jones]]<ref name="Newcastle United appoint Eddie Howe as head coach" />
+|End of interim spell
+|8 November 2021
+|19th
+|{{flagicon|ENG}} [[Eddie Howe]]<ref name="Newcastle United appoint Eddie Howe as head coach" >{{cite news|url=https://www.nufc.co.uk/news/latest-news/newcastle-united-appoint-eddie-howe-as-head-coach/|title=Newcastle United appoint Eddie Howe as head coach|publisher=Newcastle United F.C.|date=8 November 2021|access-date=8 November 2021}}</ref>
+|8 November 2021
+|-
+|rowspan=2| [[Manchester United F.C.|Manchester United]]
+|{{flagicon|NOR}} [[Ole Gunnar Solskjær]]<ref>{{Cite news |title=Man Utd sack manager Solskjaer |work=BBC Sport |url=https://www.bbc.co.uk/sport/football/54826343 |access-date=19 May 2022 }}</ref>
+|Sacked
+|21 November 2021
+|rowspan="2"|7th
+|{{flagicon|ENG}} [[Michael Carrick]] (caretaker)<ref name="OleSack">{{cite news |date=21 November 2021 |title=Club Statement on Ole Gunnar Solskjaer |publisher=Manchester United F.C. |url=https://www.manutd.com/en/news/detail/man-utd-statement-on-ole-gunnar-solskjaer |access-date=21 November 2021}}</ref>
+|21 November 2021
+|-
+|{{flagicon|ENG}} [[Michael Carrick]]<ref name="OleSack"/>
+|End of caretaker spell
+|2 December 2021
+|{{flagicon|GER}} [[Ralf Rangnick]] (interim)<ref name="RangnickAppointment">{{cite news|url=https://www.manutd.com/en/news/detail/man-utd-official-statement-to-confirm-ralf-rangnick-appointment-as-interim-manager|title=United Appoint Rangnick as Interim Manager|publisher=Manchester United F.C.|date=29 November 2021|access-date=29 November 2021}}</ref>
+|3 December 2021
+|-
+|[[Everton F.C.|Everton]]
+|{{flagicon|ESP}} [[Rafael Benítez]]<ref>{{cite news|url=https://www.evertonfc.com/news/2451049/|title=Benitez Departs As Everton Manager |publisher=Everton F.C.|date=16 January 2022|access-date=16 January 2022}}</ref>
+|rowspan="2"|Sacked
+|16 January 2022
+|15th
+|{{flagicon|SCO}} [[Duncan Ferguson]] (caretaker)<ref>{{cite news|url=https://www.evertonfc.com/news/2452265/ferguson-appointed-caretaker-manager|title=Ferguson Appointed Caretaker Manager|publisher=Everton F.C.|date=16 January 2022|access-date=16 January 2022}}</ref>
+|18 January 2022
+|-
+|[[Watford F.C.|Watford]]
+|{{flagicon|ITA}} [[Claudio Ranieri]]<ref>{{cite news|url=https://www.watfordfc.com/news/club-statement-claudio-ranieri|title=Club Statement: Claudio Ranieri|publisher=Watford F.C.|date=24 January 2022|access-date=24 January 2022}}</ref>
+|24 January 2022
+|19th
+|{{flagicon|ENG}} [[Roy Hodgson]]<ref>{{cite news|url=https://www.watfordfc.com/news/official-hodgson-appointed-manager|title=Official: Hodgson Appointed Manager|publisher=Watford F.C.|date=25 January 2022|access-date=25 January 2022}}</ref>
+|25 January 2022
+|-
+|[[Everton F.C.|Everton]]
+|{{flagicon|SCO}} [[Duncan Ferguson]]<ref name="LampardAppointment"/>
+|End of caretaker spell
+|31 January 2022
+|rowspan="2" |16th
+|{{flagicon|ENG}} [[Frank Lampard]]<ref name="LampardAppointment">{{cite news|url= https://www.evertonfc.com/news/2467281/lampard-appointed-everton-manager|title=Lampard Appointed Everton Manager|publisher=Everton F.C. |date=31 January 2022|access-date=31 January 2022}}</ref>
+|31 January 2022
+|-
+|[[Leeds United F.C.|Leeds United]]
+|{{flagicon|ARG}} [[Marcelo Bielsa]]<ref>{{cite news|url=https://www.leedsunited.com/en/news/club-statement-marcelo-bielsa|title=Club Statement: Marcelo Bielsa|publisher=Leeds United F.C.|date=27 February 2022|access-date=27 February 2022}}</ref>
+|rowspan="2"|Sacked
+|27 February 2022
+|{{flagicon|USA}} [[Jesse Marsch]]<ref>{{cite news|url=https://www.leedsunited.com/en/news/jesse-marsch-appointed-leeds-united-head-coach|title=Jesse Marsch appointed Leeds United head coach|publisher=Leeds United F.C.|date=28 February 2022|access-date=28 February 2022}}</ref>
+|28 February 2022
+|-
+|[[Burnley F.C.|Burnley]]
+|{{flagicon|ENG}} [[Sean Dyche]]<ref name="DycheSacked">{{cite news|url=https://www.burnleyfootballclub.com/content/club-statement-sean-dyche|title=Club Statement|publisher=Burnley F.C.|date=15 April 2022|access-date=15 April 2022|archive-date=15 April 2022|archive-url=https://web.archive.org/web/20220415093451/https://www.burnleyfootballclub.com/content/club-statement-sean-dyche|url-status=dead}}</ref>
+|15 April 2022
+|18th
+|{{flagicon|ENG}} [[Mike Jackson (footballer, born 1973)|Mike Jackson]] (lead caretaker)<ref name="DycheSacked"/>
+|15 April 2022
+|}
+
+==League table==
+<onlyinclude>{{#invoke:Sports table|main|style=WDL|source=[https://www.premierleague.com/en/tables/premier-league/2021-22/all-matchweeks Premier League]
+
+<!--Update team qualifications here (defined below)-->
+|result1=CLGS |result2=CLGS |result3=CLGS |result4=CLGS |result5=ELGS |result6=ELGS |result7=ECLPO |result18=REL |result19=REL |result20=REL
+
+<!--Update team positions here-->
+|team_order=MCI, LIV, CHE, TOT, ARS, MUN, WHU, LEI, BHA, WOL, NEW, CRY, BRE, AVL, SOU, EVE, LEE, BUR, WAT, NOR
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter).-->
+|update=complete
+|win_ARS=22|draw_ARS=3 |loss_ARS=13|gf_ARS=61|ga_ARS=48<!--Arsenal-->
+|win_AVL=13|draw_AVL=6 |loss_AVL=19|gf_AVL=52|ga_AVL=54<!--Aston Villa-->
+|win_BRE=13|draw_BRE=7 |loss_BRE=18|gf_BRE=48|ga_BRE=56<!--Brentford-->
+|win_BHA=12|draw_BHA=15|loss_BHA=11|gf_BHA=42|ga_BHA=44<!--Brighton & Hove Albion-->
+|win_BUR=7 |draw_BUR=14|loss_BUR=17|gf_BUR=34|ga_BUR=53<!--Burnley-->
+|win_CHE=21|draw_CHE=11|loss_CHE=6 |gf_CHE=76|ga_CHE=33<!--Chelsea-->
+|win_CRY=11|draw_CRY=15|loss_CRY=12|gf_CRY=50|ga_CRY=46<!--Crystal Palace-->
+|win_EVE=11|draw_EVE=6 |loss_EVE=21|gf_EVE=43|ga_EVE=66<!--Everton-->
+|win_LEE=9 |draw_LEE=11|loss_LEE=18|gf_LEE=42|ga_LEE=79<!--Leeds United-->
+|win_LEI=14|draw_LEI=10|loss_LEI=14|gf_LEI=62|ga_LEI=59<!--Leicester City-->
+|win_LIV=28|draw_LIV=8 |loss_LIV=2 |gf_LIV=94|ga_LIV=26<!--Liverpool-->
+|win_MCI=29|draw_MCI=6 |loss_MCI=3 |gf_MCI=99|ga_MCI=26<!--Manchester City-->
+|win_MUN=16|draw_MUN=10|loss_MUN=12|gf_MUN=57|ga_MUN=57<!--Manchester United-->
+|win_NEW=13|draw_NEW=10|loss_NEW=15|gf_NEW=44|ga_NEW=62<!--Newcastle United-->
+|win_NOR=5 |draw_NOR=7 |loss_NOR=26|gf_NOR=23|ga_NOR=84<!--Norwich City-->
+|win_SOU=9 |draw_SOU=13|loss_SOU=16|gf_SOU=43|ga_SOU=67<!--Southampton-->
+|win_TOT=22|draw_TOT=5 |loss_TOT=11|gf_TOT=69|ga_TOT=40<!--Tottenham Hotspur-->
+|win_WAT=6 |draw_WAT=5 |loss_WAT=27|gf_WAT=34|ga_WAT=77<!--Watford-->
+|win_WHU=16|draw_WHU=8 |loss_WHU=14|gf_WHU=60|ga_WHU=51<!--West Ham United-->
+|win_WOL=15|draw_WOL=6 |loss_WOL=17|gf_WOL=38|ga_WOL=43<!--Wolverhampton Wanderers-->
+
+<!--status-->
+|status_MCI=C
+|status_NOR=R
+|status_BUR=R
+|status_WAT=R
+
+<!--Team definitions (wikilinks in table)-->
+|name_ARS=[[Arsenal F.C.|Arsenal]]
+|name_AVL=[[Aston Villa F.C.|Aston Villa]]
+|name_BRE=[[Brentford F.C.|Brentford]]
+|name_BHA=[[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]
+|name_BUR=[[Burnley F.C.|Burnley]]
+|name_CHE=[[Chelsea F.C.|Chelsea]]
+|name_CRY=[[Crystal Palace F.C.|Crystal Palace]]
+|name_EVE=[[Everton F.C.|Everton]]
+|name_LEE=[[Leeds United F.C.|Leeds United]]
+|name_LEI=[[Leicester City F.C.|Leicester City]]
+|name_LIV=[[Liverpool F.C.|Liverpool]]
+|name_MCI=[[Manchester City F.C.|Manchester City]]
+|name_MUN=[[Manchester United F.C.|Manchester United]]
+|name_NEW=[[Newcastle United F.C.|Newcastle United]]
+|name_NOR=[[Norwich City F.C.|Norwich City]]
+|name_SOU=[[Southampton F.C.|Southampton]]
+|name_TOT=[[Tottenham Hotspur F.C.|Tottenham Hotspur]]
+|name_WAT=[[Watford F.C.|Watford]]
+|name_WHU=[[West Ham United F.C.|West Ham United]]
+|name_WOL=[[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules= 1) Points; 2) Goal difference; 3) Goals scored; 4) If the champions, relegated teams or qualified teams for UEFA competitions cannot be determined by rules 1 to 3, rules 4.1 to 4.3 are applied – 4.1) Points gained in head-to-head record between such teams; 4.2) Away goals scored in head-to-head record between such teams; 4.3) Play-offs<ref>{{cite web|url=https://resources.premierleague.com/premierleague/document/2021/08/12/0232d998-f26f-49d5-8a82-a78aaa0a7dd1/PL_Handbook_2021_22_DIGITAL_11.08.pdf|title=Premier League Handbook 2021/22|pages=105–107|publisher=Premier League|access-date=14 August 2021|archive-url=https://web.archive.org/web/20211202125439/https://resources.premierleague.com/premierleague/document/2021/11/30/235538a5-3927-4489-9812-7b426b80e6e1/PL_Handbook_2021_22_DIGITAL_29.11.21.pdf|archive-date=2 December 2021|url-status=live}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CLGS=green1   |text_CLGS=Qualification for the [[2022–23 UEFA Champions League|Champions League group stage]]
+|col_ELGS=blue1    |text_ELGS={{nowrap|Qualification for the [[2022–23 UEFA Europa League|Europa League group stage]]}}
+|col_ECLPO=yellow1 |text_ECLPO={{nowrap|Qualification for the [[2022–23 UEFA Europa Conference League|Europa Conference League play-off round]]}}
+|note_res_ELGS=Since the winners of the [[2021–22 FA Cup]] and the [[2021–22 EFL Cup]], Liverpool, qualified for the Champions League, the spot given to the FA Cup winners (Europa League group stage) was passed to the sixth-placed team and the spot given to the League Cup winners (Europa Conference League play-off round) was passed to the seventh-placed team.<ref name="Qualification Rules">{{cite web |title=European qualification for UEFA competitions explained |url=https://www.premierleague.com/european-qualification-explained |access-date=17 April 2022 |website=Premier League |archive-date=25 May 2017 |archive-url=https://web.archive.org/web/20170525124517/https://www.premierleague.com/european-qualification-explained |url-status=dead }}</ref>
+|note_res_ECLPO=ELGS
+|col_REL=red1      |text_REL=Relegation to [[2022–23 EFL Championship|EFL Championship]]
+}}</onlyinclude>
+
+== Results ==
+{{#invoke:sports results|main
+| source        = [https://www.premierleague.com/en/matches/premier-league/2021-22 Premier League]
+| update        = complete
+| matches_style = FBR
+|team1=ARS |team2=AVL |team3=BRE |team4=BHA |team5=BUR |team6=CHE |team7=CRY |team8=EVE |team9=LEE |team10=LEI |team11=LIV |team12=MCI |team13=MUN |team14=NEW |team15=NOR |team16=SOU |team17=TOT |team18=WAT |team19=WHU |team20=WOL
+
+| name_ARS      = [[Arsenal F.C.|Arsenal]]
+| name_AVL      = [[Aston Villa F.C.|Aston Villa]]
+| name_BRE      = [[Brentford F.C.|Brentford]]
+| name_BHA      = [[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]
+| name_BUR      = [[Burnley F.C.|Burnley]]
+| name_CHE      = [[Chelsea F.C.|Chelsea]]
+| name_CRY      = [[Crystal Palace F.C.|Crystal Palace]]
+| name_EVE      = [[Everton F.C.|Everton]]
+| name_LEE      = [[Leeds United F.C.|Leeds United]]
+| name_LEI      = [[Leicester City F.C.|Leicester City]]
+| name_LIV      = [[Liverpool F.C.|Liverpool]]
+| name_MCI      = [[Manchester City F.C.|Manchester City]]
+| name_MUN      = [[Manchester United F.C.|Manchester United]]
+| name_NEW      = [[Newcastle United F.C.|Newcastle United]]
+| name_NOR      = [[Norwich City F.C.|Norwich City]]
+| name_SOU      = [[Southampton F.C.|Southampton]]
+| name_TOT      = [[Tottenham Hotspur F.C.|Tottenham Hotspur]]
+| name_WAT      = [[Watford F.C.|Watford]]
+| name_WHU      = [[West Ham United F.C.|West Ham United]]
+| name_WOL      = {{nowrap|[[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]}}
+
+| match_ARS_AVL = 3–1
+| match_ARS_BRE = 2–1
+| match_ARS_BHA = 1–2
+| match_ARS_BUR = 0–0
+| match_ARS_CHE = [[Arsenal F.C.–Chelsea F.C. rivalry|0–2]]
+| match_ARS_CRY = 2–2
+| match_ARS_EVE = 5–1
+| match_ARS_LEE = 2–1
+| match_ARS_LEI = 2–0
+| match_ARS_LIV = 0–2
+| match_ARS_MCI = [[Arsenal F.C.–Manchester City F.C. rivalry|1–2]]
+| match_ARS_MUN = [[Arsenal F.C.–Manchester United F.C. rivalry|3–1]]
+| match_ARS_NEW = 2–0
+| match_ARS_NOR = 1–0
+| match_ARS_SOU = 3–0
+| match_ARS_TOT = [[North London derby|3–1]]
+| match_ARS_WAT = 1–0
+| match_ARS_WHU = 2–0
+| match_ARS_WOL = 2–1
+
+| match_AVL_ARS = 0–1
+| match_AVL_BRE = 1–1
+| match_AVL_BHA = 2–0
+| match_AVL_BUR = 1–1
+| match_AVL_CHE = 1–3
+| match_AVL_CRY = 1–1
+| match_AVL_EVE = 3–0
+| match_AVL_LEE = 3–3
+| match_AVL_LEI = 2–1
+| match_AVL_LIV = 1–2
+| match_AVL_MCI = 1–2
+| match_AVL_MUN = 2–2
+| match_AVL_NEW = 2–0
+| match_AVL_NOR = 2–0
+| match_AVL_SOU = 4–0
+| match_AVL_TOT = 0–4
+| match_AVL_WAT = 0–1
+| match_AVL_WHU = 1–4
+| match_AVL_WOL = 2–3
+
+| match_BRE_ARS = 2–0
+| match_BRE_AVL = 2–1
+| match_BRE_BHA = 0–1
+| match_BRE_BUR = 2–0
+| match_BRE_CHE = [[West London derby|0–1]]
+| match_BRE_CRY = 0–0
+| match_BRE_EVE = 1–0
+| match_BRE_LEE = 1–2
+| match_BRE_LEI = 1–2
+| match_BRE_LIV = 3–3
+| match_BRE_MCI = 0–1
+| match_BRE_MUN = 1–3
+| match_BRE_NEW = 0–2
+| match_BRE_NOR = 1–2
+| match_BRE_SOU = 3–0
+| match_BRE_TOT = 0–0
+| match_BRE_WAT = 2–1
+| match_BRE_WHU = 2–0
+| match_BRE_WOL = 1–2
+
+| match_BHA_ARS = 0–0
+| match_BHA_AVL = 0–2
+| match_BHA_BRE = 2–0
+| match_BHA_BUR = 0–3
+| match_BHA_CHE = 1–1
+| match_BHA_CRY = [[Brighton & Hove Albion F.C.–Crystal Palace F.C. rivalry|1–1]]
+| match_BHA_EVE = 0–2
+| match_BHA_LEE = 0–0
+| match_BHA_LEI = 2–1
+| match_BHA_LIV = 0–2
+| match_BHA_MCI = 1–4
+| match_BHA_MUN = 4–0
+| match_BHA_NEW = 1–1
+| match_BHA_NOR = 0–0
+| match_BHA_SOU = 2–2
+| match_BHA_TOT = 0–2
+| match_BHA_WAT = 2–0
+| match_BHA_WHU = 3–1
+| match_BHA_WOL = 0–1
+
+| match_BUR_ARS = 0–1
+| match_BUR_AVL = 1–3
+| match_BUR_BRE = 3–1
+| match_BUR_BHA = 1–2
+| match_BUR_CHE = 0–4
+| match_BUR_CRY = 3–3
+| match_BUR_EVE = 3–2
+| match_BUR_LEE = 1–1
+| match_BUR_LEI = 0–2
+| match_BUR_LIV = 0–1
+| match_BUR_MCI = 0–2
+| match_BUR_MUN = 1–1
+| match_BUR_NEW = 1–2
+| match_BUR_NOR = 0–0
+| match_BUR_SOU = 2–0
+| match_BUR_TOT = 1–0
+| match_BUR_WAT = 0–0
+| match_BUR_WHU = 0–0
+| match_BUR_WOL = 1–0
+
+| match_CHE_ARS = [[Arsenal F.C.–Chelsea F.C. rivalry|2–4]]
+| match_CHE_AVL = 3–0
+| match_CHE_BRE = [[West London derby|1–4]]
+| match_CHE_BHA = 1–1
+| match_CHE_BUR = 1–1
+| match_CHE_CRY = 3–0
+| match_CHE_EVE = 1–1
+| match_CHE_LEE = [[Chelsea F.C.–Leeds United F.C. rivalry|3–2]]
+| match_CHE_LEI = 1–1
+| match_CHE_LIV = [[Chelsea F.C.–Liverpool F.C. rivalry|2–2]]
+| match_CHE_MCI = 0–1
+| match_CHE_MUN = 1–1
+| match_CHE_NEW = 1–0
+| match_CHE_NOR = 7–0
+| match_CHE_SOU = 3–1
+| match_CHE_TOT = [[Chelsea F.C.–Tottenham Hotspur F.C. rivalry|2–0]]
+| match_CHE_WAT = 2–1
+| match_CHE_WHU = 1–0
+| match_CHE_WOL = 2–2
+
+| match_CRY_ARS = 3–0
+| match_CRY_AVL = 1–2
+| match_CRY_BRE = 0–0
+| match_CRY_BHA = [[Brighton & Hove Albion F.C.–Crystal Palace F.C. rivalry|1–1]]
+| match_CRY_BUR = 1–1
+| match_CRY_CHE = 0–1
+| match_CRY_EVE = 3–1
+| match_CRY_LEE = 0–0
+| match_CRY_LEI = 2–2
+| match_CRY_LIV = 1–3
+| match_CRY_MCI = 0–0 
+| match_CRY_MUN = 1–0
+| match_CRY_NEW = 1–1
+| match_CRY_NOR = 3–0
+| match_CRY_SOU = 2–2
+| match_CRY_TOT = 3–0
+| match_CRY_WAT = 1–0
+| match_CRY_WHU = 2–3
+| match_CRY_WOL = 2–0
+
+| match_EVE_ARS = 2–1
+| match_EVE_AVL = 0–1
+| match_EVE_BRE = 2–3
+| match_EVE_BHA = 2–3
+| match_EVE_BUR = 3–1
+| match_EVE_CHE = 1–0
+| match_EVE_CRY = 3–2
+| match_EVE_LEE = 3–0
+| match_EVE_LEI = 1–1
+| match_EVE_LIV = [[Merseyside derby|1–4]]
+| match_EVE_MCI = 0–1
+| match_EVE_MUN = 1–0
+| match_EVE_NEW = 1–0
+| match_EVE_NOR = 2–0
+| match_EVE_SOU = 3–1
+| match_EVE_TOT = 0–0
+| match_EVE_WAT = 2–5
+| match_EVE_WHU = 0–1
+| match_EVE_WOL = 0–1
+
+| match_LEE_ARS = 1–4
+| match_LEE_AVL = 0–3
+| match_LEE_BRE = 2–2
+| match_LEE_BHA = 1–1
+| match_LEE_BUR = 3–1
+| match_LEE_CHE = [[Chelsea F.C.–Leeds United F.C. rivalry|0–3]]
+| match_LEE_CRY = 1–0
+| match_LEE_EVE = 2–2
+| match_LEE_LEI = 1–1
+| match_LEE_LIV = 0–3
+| match_LEE_MCI = 0–4
+| match_LEE_MUN = [[Leeds United F.C.–Manchester United F.C. rivalry|2–4]]
+| match_LEE_NEW = 0–1
+| match_LEE_NOR = 2–1
+| match_LEE_SOU = 1–1
+| match_LEE_TOT = 0–4
+| match_LEE_WAT = 1–0
+| match_LEE_WHU = 1–2
+| match_LEE_WOL = 1–1
+
+| match_LEI_ARS = 0–2
+| match_LEI_AVL = 0–0
+| match_LEI_BRE = 2–1
+| match_LEI_BHA = 1–1
+| match_LEI_BUR = 2–2
+| match_LEI_CHE = 0–3
+| match_LEI_CRY = 2–1
+| match_LEI_EVE = 1–2
+| match_LEI_LEE = 1–0
+| match_LEI_LIV = 1–0
+| match_LEI_MCI = 0–1
+| match_LEI_MUN = 4–2
+| match_LEI_NEW = 4–0
+| match_LEI_NOR = 3–0
+| match_LEI_SOU = 4–1
+| match_LEI_TOT = 2–3
+| match_LEI_WAT = 4–2
+| match_LEI_WHU = 2–2
+| match_LEI_WOL = 1–0
+
+| match_LIV_ARS = 4–0
+| match_LIV_AVL = 1–0
+| match_LIV_BRE = 3–0
+| match_LIV_BHA = 2–2
+| match_LIV_BUR = 2–0
+| match_LIV_CHE = [[Chelsea F.C.–Liverpool F.C. rivalry|1–1]]
+| match_LIV_CRY = 3–0
+| match_LIV_EVE = [[Merseyside derby|2–0]]
+| match_LIV_LEE = 6–0
+| match_LIV_LEI = 2–0
+| match_LIV_MCI = [[Liverpool F.C.–Manchester City F.C. rivalry|2–2]]
+| match_LIV_MUN = [[Liverpool F.C.–Manchester United F.C. rivalry|4–0]]
+| match_LIV_NEW = 3–1
+| match_LIV_NOR = 3–1
+| match_LIV_SOU = 4–0
+| match_LIV_TOT = 1–1
+| match_LIV_WAT = 2–0
+| match_LIV_WHU = 1–0
+| match_LIV_WOL = 3–1
+
+| match_MCI_ARS = [[Arsenal F.C.–Manchester City F.C. rivalry|5–0]]
+| match_MCI_AVL = 3–2
+| match_MCI_BRE = 2–0
+| match_MCI_BHA = 3–0
+| match_MCI_BUR = 2–0
+| match_MCI_CHE = 1–0
+| match_MCI_CRY = 0–2
+| match_MCI_EVE = 3–0
+| match_MCI_LEE = 7–0
+| match_MCI_LEI = 6–3
+| match_MCI_LIV = [[Liverpool F.C.–Manchester City F.C. rivalry|2–2]]
+| match_MCI_MUN = [[Manchester derby|4–1]]
+| match_MCI_NEW = 5–0
+| match_MCI_NOR = 5–0
+| match_MCI_SOU = 0–0
+| match_MCI_TOT = 2–3
+| match_MCI_WAT = 5–1
+| match_MCI_WHU = 2–1
+| match_MCI_WOL = 1–0
+
+| match_MUN_ARS = [[Arsenal F.C.–Manchester United F.C. rivalry|3–2]]
+| match_MUN_AVL = 0–1
+| match_MUN_BRE = 3–0
+| match_MUN_BHA = 2–0
+| match_MUN_BUR = 3–1
+| match_MUN_CHE = 1–1
+| match_MUN_CRY = 1–0
+| match_MUN_EVE = 1–1
+| match_MUN_LEE = [[Leeds United F.C.–Manchester United F.C. rivalry|5–1]]
+| match_MUN_LEI = 1–1
+| match_MUN_LIV = [[Liverpool F.C.–Manchester United F.C. rivalry|0–5]]
+| match_MUN_MCI = [[Manchester derby|0–2]]
+| match_MUN_NEW = 4–1
+| match_MUN_NOR = 3–2
+| match_MUN_SOU = 1–1
+| match_MUN_TOT = 3–2
+| match_MUN_WAT = 0–0
+| match_MUN_WHU = 1–0
+| match_MUN_WOL = 0–1
+
+| match_NEW_ARS = 2–0
+| match_NEW_AVL = 1–0
+| match_NEW_BRE = 3–3
+| match_NEW_BHA = 2–1
+| match_NEW_BUR = 1–0
+| match_NEW_CHE = 0–3
+| match_NEW_CRY = 1–0
+| match_NEW_EVE = 3–1
+| match_NEW_LEE = 1–1
+| match_NEW_LEI = 2–1
+| match_NEW_LIV = 0–1
+| match_NEW_MCI = 0–4
+| match_NEW_MUN = 1–1
+| match_NEW_NOR = 1–1
+| match_NEW_SOU = 2–2
+| match_NEW_TOT = 2–3
+| match_NEW_WAT = 1–1
+| match_NEW_WHU = 2–4
+| match_NEW_WOL = 1–0
+
+| match_NOR_ARS = 0–5
+| match_NOR_AVL = 0–2
+| match_NOR_BRE = 1–3
+| match_NOR_BHA = 0–0
+| match_NOR_BUR = 2–0
+| match_NOR_CHE = 1–3
+| match_NOR_CRY = 1–1
+| match_NOR_EVE = 2–1
+| match_NOR_LEE = 1–2
+| match_NOR_LEI = 1–2
+| match_NOR_LIV = 0–3
+| match_NOR_MCI = 0–4
+| match_NOR_MUN = 0–1
+| match_NOR_NEW = 0–3
+| match_NOR_SOU = 2–1
+| match_NOR_TOT = 0–5
+| match_NOR_WAT = 1–3
+| match_NOR_WHU = 0–4
+| match_NOR_WOL = 0–0
+
+| match_SOU_ARS = 1–0
+| match_SOU_AVL = 1–0
+| match_SOU_BRE = 4–1
+| match_SOU_BHA = 1–1
+| match_SOU_BUR = 2–2
+| match_SOU_CHE = 0–6
+| match_SOU_CRY = 1–2
+| match_SOU_EVE = 2–0
+| match_SOU_LEE = 1–0
+| match_SOU_LEI = 2–2
+| match_SOU_LIV = 1–2
+| match_SOU_MCI = 1–1
+| match_SOU_MUN = 1–1
+| match_SOU_NEW = 1–2
+| match_SOU_NOR = 2–0
+| match_SOU_TOT = 1–1
+| match_SOU_WAT = 1–2
+| match_SOU_WHU = 0–0
+| match_SOU_WOL = 0–1
+
+| match_TOT_ARS = [[North London derby|3–0]]
+| match_TOT_AVL = 2–1
+| match_TOT_BRE = 2–0
+| match_TOT_BHA = 0–1
+| match_TOT_BUR = 1–0
+| match_TOT_CHE = [[Chelsea F.C.–Tottenham Hotspur F.C. rivalry|0–3]]
+| match_TOT_CRY = 3–0
+| match_TOT_EVE = 5–0
+| match_TOT_LEE = 2–1
+| match_TOT_LEI = 3–1
+| match_TOT_LIV = 2–2
+| match_TOT_MCI = 1–0
+| match_TOT_MUN = 0–3
+| match_TOT_NEW = 5–1
+| match_TOT_NOR = 3–0
+| match_TOT_SOU = 2–3
+| match_TOT_WAT = 1–0
+| match_TOT_WHU = [[Tottenham Hotspur F.C.–West Ham United F.C. rivalry|3–1]]
+| match_TOT_WOL = 0–2
+
+| match_WAT_ARS = 2–3
+| match_WAT_AVL = 3–2
+| match_WAT_BRE = 1–2
+| match_WAT_BHA = 0–2
+| match_WAT_BUR = 1–2
+| match_WAT_CHE = 1–2
+| match_WAT_CRY = 1–4
+| match_WAT_EVE = 0–0
+| match_WAT_LEE = 0–3
+| match_WAT_LEI = 1–5
+| match_WAT_LIV = 0–5
+| match_WAT_MCI = 1–3
+| match_WAT_MUN = 4–1
+| match_WAT_NEW = 1–1
+| match_WAT_NOR = 0–3
+| match_WAT_SOU = 0–1
+| match_WAT_TOT = 0–1
+| match_WAT_WHU = 1–4
+| match_WAT_WOL = 0–2
+
+| match_WHU_ARS = 1–2
+| match_WHU_AVL = 2–1
+| match_WHU_BRE = 1–2
+| match_WHU_BHA = 1–1
+| match_WHU_BUR = 1–1
+| match_WHU_CHE = 3–2
+| match_WHU_CRY = 2–2
+| match_WHU_EVE = 2–1
+| match_WHU_LEE = 2–3
+| match_WHU_LEI = 4–1
+| match_WHU_LIV = 3–2
+| match_WHU_MCI = 2–2
+| match_WHU_MUN = 1–2
+| match_WHU_NEW = 1–1
+| match_WHU_NOR = 2–0
+| match_WHU_SOU = 2–3
+| match_WHU_TOT = [[Tottenham Hotspur F.C.–West Ham United F.C. rivalry|1–0]]
+| match_WHU_WAT = 1–0
+| match_WHU_WOL = 1–0
+
+| match_WOL_ARS = 0–1
+| match_WOL_AVL = 2–1
+| match_WOL_BRE = 0–2
+| match_WOL_BHA = 0–3
+| match_WOL_BUR = 0–0
+| match_WOL_CHE = 0–0
+| match_WOL_CRY = 0–2
+| match_WOL_EVE = 2–1
+| match_WOL_LEE = 2–3
+| match_WOL_LEI = 2–1
+| match_WOL_LIV = 0–1
+| match_WOL_MCI = 1–5
+| match_WOL_MUN = 0–1
+| match_WOL_NEW = 2–1
+| match_WOL_NOR = 1–1
+| match_WOL_SOU = 3–1
+| match_WOL_TOT = 0–1
+| match_WOL_WAT = 4–0
+| match_WOL_WHU = 1–0
+}}
+
+==Season statistics==
+===Top scorers===
+[[File:BFA 2023 -2 Heung-Min Son.jpg|thumb|upright|[[Son Heung-min]] became the first Asian footballer to win the [[Premier League Golden Boot]], sharing the award with [[Mohamed Salah]].<ref>{{cite web |title=With historic Golden Boot, Son Heung-min cements case as greatest S. Korean footballer ever |url=http://www.koreaherald.com/view.php?ud=20220523000167 |website=The Korea Herald | date=23 May 2022 |access-date=27 May 2022}}</ref>]]
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Goals<ref name="top goals">{{cite web |access-date=20 May 2026 |publisher=Premier League |title=Premier League Top Player Stats: Goals |url=https://www.premierleague.com/en/stats/top/players/goals/2021-22}}</ref>
+|-
+|rowspan="2"|1
+|align="left"|{{flagicon|EGY}} [[Mohamed Salah]]
+|align="left"|Liverpool
+|rowspan="2"|23
+|-
+|align="left"|{{flagicon|KOR}} [[Son Heung-min]]
+|align="left"|Tottenham Hotspur
+|-
+|3
+|align="left"|{{flagicon|POR}} [[Cristiano Ronaldo]]
+|align="left"|Manchester United
+|18
+|-
+|4
+|align="left"|{{flagicon|ENG}} [[Harry Kane]]
+|align="left"|Tottenham Hotspur
+|17
+|-
+|5
+|align="left"|{{flagicon|SEN}} [[Sadio Mané]]
+|align="left"|Liverpool
+|16
+|-
+|rowspan="3"|6
+|align="left"|{{flagicon|BEL}} [[Kevin De Bruyne]]
+|align="left"|Manchester City
+|rowspan="3"|15
+|-
+|align="left"|{{flagicon|POR}} [[Diogo Jota]]
+|align="left"|Liverpool
+|-
+|align="left"|{{flagicon|ENG}} [[Jamie Vardy]]
+|align="left"|Leicester City
+|-
+|9
+|align="left"|{{flagicon|CIV}} [[Wilfried Zaha]]
+|align="left"|Crystal Palace
+|14
+|-
+|10
+|align="left"|{{flagicon|ENG}} [[Raheem Sterling]]
+|align="left"|Manchester City
+|13
+|}
+
+====Hat-tricks====
+{{main|List of Premier League hat-tricks}}
+[[File:Cr7 11 September 2021.jpg|thumb|upright|[[Cristiano Ronaldo]] scored two hat-tricks in this season, the most by a single player.<ref>{{cite news |title=Cristiano Ronaldo hits hat-trick to give Manchester United edge over Norwich |url=https://www.theguardian.com/football/2022/apr/16/manchester-united-norwich-premier-league-match-report |newspaper=The Observer |date=16 April 2022 |access-date=29 May 2022 |last1=Jackson |first1=Jamie }}</ref>]]
+
+{|class="wikitable"
+|-
+! Player !! For !! Against !! style="text-align:center"| Result !! Date
+|-
+|{{flagicon|POR}} [[Bruno Fernandes]]
+|Manchester United
+|Leeds United
+|5–1 (H)<ref>{{cite news |first=Simon|last=Stone |title=Manchester United 5–1 Leeds United: Bruno Fernandes hat-trick earns hosts thumping win |url=https://www.bbc.co.uk/sport/football/58124893|work=BBC Sport|date=14 August 2021|access-date=14 August 2021|publisher=British Broadcasting Corporation}}</ref>
+|14 August 2021
+|-
+|{{flagicon|BRA}} [[Roberto Firmino]]
+|Liverpool
+|Watford
+|5–0 (A)<ref>{{cite news|first=Simon|last=Stone|title=Watford 0–5 Liverpool: Roberto Firmino hat-trick and Mohamed Salah scores another stunner |url=https://www.bbc.co.uk/sport/football/58833884|work=BBC Sport|date=16 October 2021|access-date=16 October 2021|publisher=British Broadcasting Corporation}}</ref>
+|16 October 2021
+|-
+|{{flagicon|ENG}} [[Mason Mount]]
+|Chelsea
+|Norwich City
+|7–0 (H)<ref>{{cite news|first=Thomas|last=Mallows|title=Chelsea 7–0 Norwich City: Mount scores hat-trick as Blues thrash Canaries |url=https://www.bbc.co.uk/sport/football/58936299|work=BBC Sport|date=23 October 2021|access-date=23 October 2021|publisher=British Broadcasting Corporation}}</ref>
+|rowspan=2|23 October 2021
+|-
+|{{flagicon|NOR}} [[Joshua King (footballer, born 1992)|Joshua King]]
+|Watford
+|Everton
+|5–2 (A)<ref>{{cite news|first=Tim|last=Oscroft|title=Everton 2–5 Watford: King hat-trick stuns Everton to give Ranieri first win as Watford boss |url=https://www.bbc.com/sport/football/58936301|work=BBC Sport|date=23 October 2021|access-date=23 October 2021|publisher=British Broadcasting Corporation}}</ref>
+|-
+|{{flagicon|EGY}} [[Mohamed Salah]]
+|Liverpool
+|Manchester United
+|5–0 (A)<ref>{{cite news|first=Phil|last=McNulty|title=Manchester United 0–5 Liverpool: Salah hat-trick as Solskjaer's side thrashed|url=https://www.bbc.com/sport/football/58943625|work=BBC Sport|date=24 October 2021|access-date=24 October 2021|publisher=British Broadcasting Corporation}}</ref>
+|24 October 2021
+|-
+|{{flagicon|ENG}} [[Jack Harrison (footballer, born 1996)|Jack Harrison]]
+|Leeds United
+|West Ham United
+|3–2 (A)<ref>{{cite news|first=Mantej|last=Mann|title=West Ham 2–3 Leeds United: Jack Harrison scores first career hat-trick|url=https://www.bbc.com/sport/football/59925851|work=BBC Sport|date=16 January 2022|access-date=16 January 2022|publisher=British Broadcasting Corporation}}</ref>
+|16 January 2022
+|-
+|{{flagicon|ENG}} [[Raheem Sterling]]
+|Manchester City
+|Norwich City
+|4–0 (A)<ref>{{cite news|first=Alex|last=Bysouth|title=Norwich City 0–4 Manchester City: Sterling scores hat-trick as Man City beat Norwich|url=https://www.bbc.co.uk/sport/football/60269091|work=BBC Sport|date=12 February 2022|access-date=12 February 2022|publisher=British Broadcasting Corporation}}</ref>
+|12 February 2022
+|-
+|{{flagicon|ENG}} [[Ivan Toney]]
+|Brentford
+|Norwich City
+|3–1 (A)<ref>{{cite news |title=Norwich City 1–3 Brentford: Ivan Toney hat-trick as Bees move five points clear of bottom three|publisher=British Broadcasting Corporation |url=https://www.bbc.co.uk/sport/football/60531464|date=5 March 2022|access-date=5 March 2022}}</ref>
+|5 March 2022
+|-
+|{{flagicon|POR}} [[Cristiano Ronaldo]]
+|Manchester United
+|Tottenham Hotspur
+|3–2 (H)<ref>{{cite news |first=Simon|last=Stone|title=Manchester United 3–2 Tottenham Hotspur: Cristiano Ronaldo scores hat-trick in thriller |url=https://www.bbc.co.uk/sport/football/60628394|work=BBC Sport|date=12 March 2022|access-date=12 March 2022|publisher=British Broadcasting Corporation}}</ref>
+|12 March 2022
+|-
+|{{flagicon|KOR}} [[Son Heung-min]]
+|Tottenham Hotspur
+|Aston Villa
+|4–0 (A)<ref>{{cite news |first=Michael|last=Beardmore|title=Aston Villa 0–4 Tottenham Hotspur: Son hits hat-trick as clinical Spurs thrash Villa|url=https://www.bbc.co.uk/sport/football/60963795|work=BBC Sport|date=12 March 2022|access-date=9 April 2022|publisher=British Broadcasting Corporation}}</ref>
+|9 April 2022
+|-
+|{{flagicon|POR}} [[Cristiano Ronaldo]]
+|Manchester United
+|Norwich City
+|3–2 (H)<ref>{{cite news |first=Simon|last=Stone|title=Manchester United 3–2 Norwich City: Cristiano Ronaldo nets superb hat-trick|url=https://www.bbc.co.uk/sport/football/61048518|work=BBC Sport|date=16 April 2022|access-date=16 April 2022|publisher=British Broadcasting Corporation}}</ref>
+|16 April 2022
+|-
+|{{flagicon|BRA}} [[Gabriel Jesus]]<sup>4</sup>
+|Manchester City
+|Watford
+|5–1 (H)<ref>{{cite news |last=Bevan|first=Chris|title=Man City 5–1 Watford: Gabriel Jesus scores four as Premier League leaders move four points clear|url=https://www.bbc.co.uk/sport/football/61125045|work=BBC Sport|date=23 April 2022|access-date=23 April 2022|publisher=British Broadcasting Corporation}}</ref>
+|23 April 2022
+|-
+|{{flagicon|BEL}} [[Kevin De Bruyne]]<sup>4</sup>
+|Manchester City
+|Wolverhampton Wanderers
+|5–1 (A)<ref>{{cite news |last=Bevan|first=Chris|title=Wolves 1–5 Man City: Kevin de Bruyne scores four goals to send leaders three points clear|url=https://www.bbc.co.uk/sport/football/61055884|work=BBC Sport|date=11 May 2022|access-date=11 May 2022|publisher=British Broadcasting Corporation}}</ref>
+|11 May 2022
+|}
+
+;Notes
+<sup>4</sup> Player scored 4 goals<br>(H) – Home team<br>(A) – Away team
+
+===Clean sheets===
+{{multiple image
+| footer = [[Alisson Becker|Alisson]] ''(left)'' and [[Ederson (footballer, born 1993)|Ederson]] ''(right)'' won a second and third [[Premier League Golden Glove]] respectively after keeping 20 clean sheets each. This was Ederson's third consecutive Golden Glove award and the fourth consecutive season that the accolade was won by Brazilian goalkeeper(s).<ref>{{cite news|title=Golden Boot: Mohamed Salah and Son Heung-min finish as Premier League's top scorers |url=https://www.bbc.com/sport/football/61470030 |work=BBC Sport|access-date=22 May 2022|date=22 May 2022}}</ref>| image1 = 20180610 FIFA Friendly Match Austria vs. Brazil 850 1625.jpg
+| width1 = 143
+| image2 = Ederson_(cropped).png
+| width2 = 150
+}}
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Clean sheets<ref name="CS">{{cite web |url=https://www.premierleague.com/en/stats/top/players/clean-sheets/2021-22?position=Goalkeeper |title=Premier League Top Player Stats – Clean Sheets |publisher=Premier League |access-date=20 May 2026}}</ref>
+|-
+|rowspan=2|1
+|align="left"|{{flagicon|BRA}} [[Alisson Becker|Alisson]]
+|align="left"|Liverpool
+|rowspan=2|20
+|-
+|align="left"|{{flagicon|BRA}} [[Ederson (footballer, born 1993)|Ederson]]
+|align="left"|Manchester City
+|-
+|3
+|align="left"|{{flagicon|FRA}} [[Hugo Lloris]]
+|align="left"|Tottenham Hotspur
+|16
+|-
+|4
+|align="left"|{{flagicon|SEN}} [[Édouard Mendy]]
+|align="left"|Chelsea
+|14
+|-
+|5
+|align="left"|{{flagicon|ENG}} [[Aaron Ramsdale]]
+|align="left"|Arsenal
+|12
+|-
+|rowspan=4|6
+|align="left"|{{flagicon|ESP}} [[Vicente Guaita]]
+|align="left"|Crystal Palace
+|rowspan=4|11
+|-
+|align="left"|{{flagicon|ARG}} [[Emiliano Martínez]]
+|align="left"|Aston Villa
+|-
+|align="left"|{{flagicon|POR}} [[José Sá]]
+|align="left"|Wolverhampton Wanderers
+|-
+|align="left"|{{flagicon|ESP}} [[Robert Sánchez]]
+|align="left"|Brighton & Hove Albion
+|-
+|10
+|align="left"|{{flagicon|ENG}} [[Nick Pope (footballer)|Nick Pope]]
+|align="left"|Burnley
+|9
+|}
+
+===Discipline===
+====Player====
+* Most yellow cards: '''11'''<ref>{{cite web|title=Premier League Top Player Stats – Yellow Cards|url=https://www.premierleague.com/en/stats/top/players/yellow-cards/2021-22|publisher=Premier League|access-date=20 May 2026}}</ref>
+**{{flagicon|ESP}} [[Junior Firpo]] (Leeds United)
+**{{flagicon|ENG}} [[Tyrone Mings]] (Aston Villa)
+**{{flagicon|ENG}} [[James Tarkowski]] (Burnley)
+
+* Most red cards: '''2'''<ref>{{cite web|title=Premier League Top Player Stats – Red Cards|url=https://www.premierleague.com/en/stats/top/players/total-red-cards/2021-22|publisher=Premier League|access-date=20 May 2026}}</ref>
+**{{flagicon|MEX}} [[Raúl Jiménez]] (Wolverhampton Wanderers)
+**{{flagicon|ENG}} [[Ezri Konsa]] (Aston Villa)
+
+====Club====
+* Most yellow cards: '''101'''<ref name="Yellow cards">{{cite web|title=Premier League Top Club Stats – Yellow Cards|url=https://www.premierleague.com/en/stats/top/clubs/yellow-cards/2021-22|publisher=Premier League|access-date=20 May 2026}}</ref>
+**Leeds United
+
+* Most red cards: '''6'''<ref name="Red cards">{{cite web|title=Premier League Top Club Stats – Red Cards|url=https://www.premierleague.com/en/stats/top/clubs/total-red-cards/2021-22|publisher=Premier League|access-date=20 May 2026}}</ref>
+**Everton
+
+==Awards==
+===Monthly awards===
+{| class="wikitable"
+|-
+!rowspan="2"|Month
+!colspan="2"|[[Premier League Manager of the Month|Manager of the Month]]
+!colspan="2"|[[Premier League Player of the Month|Player of the Month]]
+!colspan="2"|[[Premier League Goal of the Month|Goal of the Month]]
+!rowspan="2"|References
+|-
+!Manager!!Club!!Player!!Club!!Player!!Club
+|-
+|August
+|{{flagicon|POR}} [[Nuno Espírito Santo]]
+|Tottenham Hotspur
+|{{flagicon|JAM}} [[Michail Antonio]]
+|West Ham United
+|{{flagicon|ENG}} [[Danny Ings]]
+|Aston Villa
+|align=center|<ref>{{cite web |url=https://www.premierleague.com/news/2245543|title=Nuno earns August's Barclays Manager of the Month award|publisher=Premier League |date=10 September 2021|access-date=10 September 2021}}</ref><ref>{{cite web |url=https://www.premierleague.com/news/2245539|title=Antonio named August's EA SPORTS Player of the Month |publisher=Premier League |date=10 September 2021 |access-date=10 September 2021}}</ref><ref>{{cite web |url=https://www.premierleague.com/news/2245545|title=Ings wins August's Budweiser Goal of the Month award|publisher=Premier League |date=10 September 2021 |access-date=10 September 2021}}</ref>
+|-
+|September
+|{{flagicon|ESP}} [[Mikel Arteta]]
+|Arsenal
+|{{flagicon|POR}} [[Cristiano Ronaldo]]
+|Manchester United
+|{{flagicon|ENG}} [[Andros Townsend]]
+|Everton
+|align=center|<ref>{{cite web |url=https://www.premierleague.com/news/2282126|title=Arteta named Barclays Manager of the Month |publisher=Premier League |date=8 October 2021 |access-date=8 October 2021}}</ref><ref>{{cite web |url=https://www.premierleague.com/news/2282125|title=Ronaldo voted EA SPORTS Player of the Month |publisher=Premier League |date=8 October 2021 |access-date=8 October 2021}}</ref><ref>{{cite web |url=https://www.premierleague.com/news/2282127|title=Townsend claims Budweiser Goal of the Month |publisher=Premier League |date=8 October 2021 |access-date=8 October 2021}}</ref>
+|-
+|October
+|{{flagicon|GER}} [[Thomas Tuchel]]
+|Chelsea
+|{{flagicon|EGY}} [[Mohamed Salah]]
+|Liverpool
+|{{flagicon|EGY}} [[Mohamed Salah]]
+|Liverpool
+|align=center|<ref>{{cite web |url=https://www.premierleague.com/news/2346152|title=Tuchel named Barclays Manager of the Month |publisher=Premier League |date=12 November 2021 |access-date=12 November 2021}}</ref><ref>{{cite web |url=https://www.premierleague.com/news/2347037|title=Salah wins EA SPORTS Player of the Month award |publisher=Premier League |date=12 November 2021 |access-date=12 November 2021}}</ref><ref>{{cite web |url=https://www.premierleague.com/news/2346850|title=Salah completes double with Budweiser Goal of the Month |publisher=Premier League |date=12 November 2021 |access-date=12 November 2021}}</ref>
+|-
+|November
+|rowspan="2"|{{flagicon|ESP}} [[Pep Guardiola]]
+|rowspan="2"|Manchester City
+|{{flagicon|ENG}} [[Trent Alexander-Arnold]]
+|Liverpool
+|{{flagicon|ESP}} [[Rodri (footballer, born 1996)|Rodri]]
+|Manchester City
+|align=center|<ref>{{cite web |url=https://www.premierleague.com/news/2407415|title=Guardiola named Barclays Manager of the Month |publisher=Premier League |date=10 December 2021 |access-date=10 December 2021}}</ref><ref>{{cite web |url=https://www.premierleague.com/news/2406868|title=Alexander-Arnold voted EA SPORTS Player of the Month |publisher=Premier League |date=10 December 2021 |access-date=10 December 2021}}</ref><ref>{{cite web |url=https://www.premierleague.com/news/2407251|title=Stunning Rodri strike wins Budweiser Goal of the Month |publisher=Premier League |date=10 December 2021 |access-date=10 December 2021}}</ref>
+|-
+|December
+|{{flagicon|ENG}} [[Raheem Sterling]]
+|Manchester City
+|{{flagicon|FRA}} [[Alexandre Lacazette]]
+|Arsenal
+|align=center|<ref>{{cite web |url=https://www.premierleague.com/news/2444570|title=Guardiola claims Barclays Manager of the Month award |publisher=Premier League |date=14 January 2022 |access-date=14 January 2022}}</ref><ref>{{Cite web|url=http://www.premierleague.com/news/2444493|title=Sterling wins EA SPORTS Player of the Month award|publisher=Premier League |date=14 January 2022 |access-date=14 January 2022}}</ref><ref>{{cite web |url=https://www.premierleague.com/news/2444769 |title=Lacazette strike voted Budweiser Goal of the Month |publisher=Premier League |date=14 January 2022 |access-date=14 January 2022}}</ref>
+|-
+|January
+|{{flagicon|POR}} [[Bruno Lage]]
+|Wolverhampton Wanderers
+|{{flagicon|ESP}} [[David de Gea]]
+|Manchester United
+|{{flagicon|CRO}} [[Mateo Kovačić]]
+|Chelsea
+|align=center|<ref>{{cite web |url=https://www.premierleague.com/news/2469936 |title=Lage claims Barclays Manager of the Month award|publisher=Premier League |date=4 February 2022 |accessdate=4 February 2022}}</ref><ref>{{cite web |url=https://www.premierleague.com/news/2469842 |title=De Gea wins EA SPORTS Player of the Month award|publisher=Premier League |date=4 February 2022 |accessdate=4 February 2022}}</ref><ref>{{cite web |url=https://www.premierleague.com/news/2470108 |title=Kovacic volley voted Budweiser Goal of the Month|publisher=Premier League |date=4 February 2022 |accessdate=4 February 2022}}</ref>
+|-
+|February
+|{{flagicon|ENG}} [[Eddie Howe]]
+|Newcastle United
+|{{flagicon|CMR}} [[Joël Matip]]
+|Liverpool
+|{{flagicon|CIV}} [[Wilfried Zaha]]
+|Crystal Palace
+|align=center|<ref>{{cite web |url=https://www.premierleague.com/news/2522110|title=Howe named Barclays Manager of the Month|publisher=Premier League |date=11 March 2022 |accessdate=11 March 2022}}</ref><ref>{{cite web |url=https://www.premierleague.com/news/2522133|title=Matip wins EA SPORTS Player of the Month award|publisher=Premier League |date=11 March 2022 |accessdate=11 March 2022}}</ref><ref>{{cite web |url=https://www.premierleague.com/news/2522069|title=Zaha wonder strike voted Budweiser Goal of the Month |publisher=Premier League |date=11 March 2022 |accessdate=11 March 2022}}</ref>
+|-
+|March
+|{{flagicon|ESP}} [[Mikel Arteta]]
+|Arsenal
+|{{flagicon|ENG}} [[Harry Kane]]
+|Tottenham Hotspur
+|{{flagicon|POR}} [[Cristiano Ronaldo]]
+|Manchester United
+|align=center|<ref>{{cite web |url=https://www.premierleague.com/news/2554636|title=Arteta earns March's Barclays Manager of the Month award |publisher=Premier League |date=1 April 2022 |accessdate=1 April 2022}}</ref><ref>{{cite web |url=https://www.premierleague.com/news/2554697|title=Kane claims EA SPORTS Player of the Month award |publisher=Premier League |date=1 April 2022 |accessdate=1 April 2022}}</ref><ref>{{cite web |url=https://www.premierleague.com/news/2554012|title=Ronaldo wins March's Budweiser Goal of the Month |publisher=Premier League |date=1 April 2022 |accessdate=1 April 2022}}</ref>
+|-
+|April
+|{{flagicon|ENG}} [[Mike Jackson (footballer, born 1973)|Michael Jackson]]
+|Burnley
+|{{flagicon|POR}} [[Cristiano Ronaldo]]
+|Manchester United
+|{{flagicon|PAR}} [[Miguel Almirón]]
+|Newcastle United
+|align=center|<ref>{{cite web |url=https://www.premierleague.com/news/2612153 |title=Jackson chosen as April's Barclays Manager of the Month|publisher=Premier League |date=12 May 2022 |accessdate=12 May 2022}}</ref><ref>{{cite web |url=https://www.premierleague.com/news/2612151 |title=Ronaldo named April EA SPORTS Player of the Month|publisher=Premier League |date=12 May 2022 |accessdate=12 May 2022}}</ref><ref>{{cite web |url=https://www.premierleague.com/news/2612154 |title=Almiron wonder strike voted Budweiser Goal of the Month |publisher=Premier League |date=12 May 2022 |accessdate=12 May 2022}}</ref>
+|}
+
+=== Annual awards ===
+{| class="wikitable"
+|-
+! Award
+! Winner
+! Club
+|-
+| [[Premier League Manager of the Season]]
+| {{flagicon|GER}} [[Jürgen Klopp]]<ref>{{Cite web|url=https://www.premierleague.com/news/2621846 |publisher=Premier League |date=24 May 2022|access-date=24 May 2022 |title=Klopp named Barclays Manager of the Season}}</ref>
+| Liverpool
+|-
+| [[Premier League Player of the Season]]
+| {{flagicon|BEL}} [[Kevin De Bruyne]]<ref>{{cite web|url=https://www.premierleague.com/news/2621844|title=De Bruyne voted EA SPORTS Player of the Season |publisher=Premier League|date=21 May 2022|access-date=21 May 2022}}</ref>
+| Manchester City
+|-
+| [[Premier League Young Player of the Season]]
+| {{flagicon|ENG}} [[Phil Foden]]<ref>{{cite news|title=Foden named Hublot Young Player of the Season|publisher=Premier League |url=https://www.premierleague.com/news/2621849|date=21 May 2022|access-date=21 May 2022}}</ref>
+| Manchester City
+|-
+| [[Premier League Goal of the Season]]
+| {{flagicon|EGY}} [[Mohamed Salah]]<ref>{{cite web|title=Salah wins 2021/22 Budweiser Goal of the Season award|url=https://www.premierleague.com/news/2635573|publisher=Premier League|date=29 May 2022|access-date=29 May 2022}}</ref>
+| Liverpool
+|-
+| [[Premier League Save of the Season]]
+| {{flagicon|ENG}} [[Jordan Pickford]]<ref>{{cite web|title=Pickford wins Castrol Save of the Season award|url=https://www.premierleague.com/news/2635571|publisher=Premier League|date=28 May 2022|access-date=28 May 2022}}</ref>
+| Everton
+|-
+| [[Premier League Game Changer of the Season]]
+| {{flagicon|GER}} [[İlkay Gündoğan]]<ref>{{cite web|url=https://www.premierleague.com/news/2635570|title=Gundogan claims Castrol Game Changer award|publisher=Premier League |date=28 May 2022|access-date=23 August 2024}}</ref>
+| Manchester City
+|-
+| [[Premier League Most Powerful Goal]]
+| {{flagicon|BRA}} [[Fernandinho (footballer, born May 1985)|Fernandinho]]<ref>{{Cite web|url=https://www.premierleague.com/news/2634301|title=Fernandinho wins 2021/22 Oracle Most Powerful Goal award|publisher=Premier League|date=26 May 2022|access-date=23 August 2024}}</ref>
+| Manchester City
+|-
+| [[PFA Players' Player of the Year]]
+| {{flagicon|EGY}} Mohamed Salah<ref name="PFA">{{cite news|url=https://www.bbc.co.uk/sport/football/61736732|title=Mohamed Salah and Sam Kerr win PFA player of year awards|date=9 June 2022|work=BBC Sport|access-date=9 June 2022}}</ref>
+| Liverpool
+|-
+| [[PFA Young Player of the Year]]
+| {{flagicon|ENG}} Phil Foden<ref name="PFA"/>
+| Manchester City
+|-
+| [[FWA Footballer of the Year]]
+| {{flagicon|EGY}} Mohamed Salah<ref>{{cite news|url=https://www.bbc.com/sport/articles/c513y2dg96yo|title=Salah named writers' Footballer of the Year|date=29 April 2022|work=BBC Sport|access-date=29 April 2022}}</ref>
+| Liverpool
+|-
+| [[PFA Fans' Player of the Year]]
+| {{flagicon|EGY}} Mohamed Salah<ref>{{cite news|url=https://www.liverpoolfc.com/news/mohamed-salah-wins-pfa-fans-player-year|title=Mohamed Salah wins PFA Fans' Player of the Year|date=30 May 2022|publisher=Liverpool F.C.|access-date=30 May 2022}}</ref>
+| Liverpool
+|}
+
+{| class="wikitable" style="text-align:center"
+|-
+! colspan="13" | [[PFA Team of the Year]]<ref name="PFA"/>
+|-
+! Goalkeeper
+| colspan="12" | {{flagicon|BRA}} [[Alisson Becker|Alisson]]<br>(Liverpool)
+|-
+! Defenders
+| style="width:25%;" colspan="3" | {{flagicon|ENG}} [[Trent Alexander-Arnold]]<br>(Liverpool)
+| style="width:25%;" colspan="3" | {{flagicon|NED}} [[Virgil van Dijk]]<br>(Liverpool)
+| style="width:25%;" colspan="3" | {{flagicon|GER}} [[Antonio Rüdiger]]<br>(Chelsea)
+| style="width:25%;" colspan="3" | {{flagicon|POR}} [[João Cancelo]]<br>(Manchester City)
+|-
+! Midfielders
+| colspan="4" | {{flagicon|BEL}} [[Kevin De Bruyne]]<br>(Manchester City)
+| colspan="4" | {{flagicon|ESP}} [[Thiago Alcântara|Thiago]]<br>(Liverpool)
+| colspan="4" | {{flagicon|POR}} [[Bernardo Silva]]<br>(Manchester City)
+|-
+! Forwards
+| colspan="4" | {{flagicon|EGY}} [[Mohamed Salah]]<br>(Liverpool)
+| colspan="4" | {{flagicon|POR}} [[Cristiano Ronaldo]]<br>(Manchester United)
+| colspan="4" | {{flagicon|SEN}} [[Sadio Mané]]<br>(Liverpool)
+|}
+
+==Attendances==
+
+{{row counter|{| class{{=}}"wikitable sortable"
+!#!!Football club!!Home games!!Average attendance<ref>{{cite web | url=https://www.european-football-statistics.co.uk/attn/archive/eng/aveeng2022.htm | title=Attendances England average }}</ref>
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Manchester United]] || 19 || 73,150
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Arsenal FC]] || 19 || 59,776
+|-
+| style{{=}}"text-align:center;"| _row_count || [[West Ham United]] || 19 || 58,894
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Tottenham Hotspur]] || 19 || 56,428
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Liverpool FC]] || 19 || 53,027
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Manchester City]] || 19 || 52,774
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Newcastle United]] || 19 || 51,487
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Aston Villa]] || 19 || 41,681
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Everton FC]] || 19 || 38,945
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Chelsea FC]] || 19 || 37,810
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Leeds United]] || 19 || 36,308
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Leicester City]] || 19 || 32,061
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Brighton & Hove Albion]] || 19 || 30,988
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Wolverhampton Wanderers]] || 19 || 30,741
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Southampton FC]] || 19 || 29,889
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Norwich City]] || 19 || 26,836
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Crystal Palace FC]] || 19 || 24,282
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Watford FC]] || 19 || 20,614
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Burnley FC]] || 19 || 19,399
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Brentford FC]] || 19 || 16,912
+|-
+|} }}
+
+==References==
+{{reflist}}
+
+==External links==
+{{commons category}}
+* [https://www.premierleague.com Official website]
+
+{{Premier League}}
+{{2021–22 in English men's football}}
+{{2021–22 in European football (UEFA)}}
+
+{{DEFAULTSORT:Premier League}}
+[[Category:2021–22 Premier League| ]]
+[[Category:Premier League seasons|2021–22]]
+[[Category:2021–22 in English men's football leagues|1]]
+[[Category:2021–22 in European men's top-tier association football leagues|England]]

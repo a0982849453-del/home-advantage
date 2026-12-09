@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>空場主場優勢情報</title>
+<meta name="claude:search" content="一頁式運動情報：比較歐洲五大足球聯賽在疫情前、空場比賽期與觀眾回歸後的主場優勢。以小圖組呈現各聯賽主客進球差與黃牌差及其 95% 信賴區間，並附控制球隊實力的迴歸結果、統計限制與空場日期出處。風格像球場記分板加上報紙圖表版。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a briefing for a supporters' group, newspaper graphics-desk standard
+   IDEA the stadium scoreboard and the matchday programme: mown-pitch band, scoreboard of the three eras
+   PICTURE small multiples, one per league, of home-minus-away goals across the three eras; empty era drawn as a hollow ring (an empty seat)
+   COLOUR pitch green band, white/near-black page, grey for before, green for fans back, orange for the empty era
+   TYPE Barlow Condensed for figures (shirt numerals) + Noto Sans TC for text
+   LAYOUT laptop: band with title left and scoreboard right, multiples in one row of six below; 720px: three a row; phone: stacked, two a row */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1410);--ink:light-dark(#13201a,#e6eee8);--mute:light-dark(#5d6b63,#9aaba1);--rule:light-dark(#dfe6e1,#25332b);--soft:light-dark(#f3f6f4,#131f18);--pitch:light-dark(#0f5a33,#0b3d24);--pitch2:light-dark(#11633a,#0d4429);--pre:light-dark(#66737a,#9eaab0);--emp:light-dark(#c2410c,#ff8a4c);--ret:light-dark(#1f7a45,#4cc27a);--link:light-dark(#0f5a33,#7fd6a2)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--link);text-underline-offset:2px}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.num{font-family:"Barlow Condensed","Noto Sans TC",sans-serif;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.hero{background:repeating-linear-gradient(90deg,var(--pitch) 0 90px,var(--pitch2) 90px 180px);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center}
+h1{font-size:clamp(32px,4.4vw,50px);line-height:1.1;letter-spacing:-.01em;margin:0 0 16px;text-wrap:balance}
+.lede{font-size:17px;max-width:34em;margin:0;color:#e9f4ed}
+.lede b{color:#ffc38f}
+.board{background:rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.18);border-radius:8px;padding:14px 16px 10px;overflow-x:auto}
+.board table{width:100%;border-collapse:collapse}
+.board th,.board td{padding:6px 8px;text-align:right;border-bottom:1px solid rgba(255,255,255,.14)}
+.board tr:last-child td{border-bottom:0}
+.board th{font-weight:400;font-size:14px;color:#cfe3d6;vertical-align:bottom;line-height:1.3}
+.board th b{display:block;font-size:16px;color:#fff}
+.board th.e b{color:#ffb27a}
+.board td:first-child{text-align:left;font-size:14px;color:#cfe3d6;white-space:nowrap}
+.board td.num{font-size:clamp(22px,2.4vw,30px);font-weight:600;line-height:1.1}
+.board td.e{color:#ffb27a}
+.board td small{display:block;font:400 13px/1.3 "Noto Sans TC",sans-serif;color:#cfe3d6}
+h2{font-size:clamp(24px,2.6vw,32px);line-height:1.2;margin:0 0 8px;text-wrap:balance}
+.sub{color:var(--mute);margin:0 0 20px;max-width:60em}
+.key{display:inline-flex;align-items:center;gap:6px;margin-right:14px;white-space:nowrap}
+.key i{width:11px;height:11px;border-radius:50%;display:inline-block}
+.multi{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.pan{margin:0;border-top:2px solid var(--ink);padding-top:8px}
+.pan.all{border-top-color:var(--emp)}
+.pan figcaption{display:flex;justify-content:space-between;gap:8px;align-items:baseline;font-size:14px}
+.pan figcaption b{font-size:16px}
+.pan figcaption span{color:var(--mute);white-space:nowrap}
+.fig{position:relative;height:250px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fig>.prt{display:none}
+svg text{font:600 14px "Barlow Condensed","Noto Sans TC",sans-serif;paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+svg text.ax{font-weight:400;fill:var(--mute)}
+.notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:22px}
+.notes p{margin:0;border-left:3px solid var(--rule);padding-left:12px}
+.alt{background:var(--soft)}
+.po{display:none}
+.fp{display:grid;gap:2px}
+.fpr{display:grid;grid-template-columns:7em minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:center;padding:8px 0;border-bottom:1px solid var(--rule)}
+.fpr.h{font-size:14px;color:var(--mute);border-bottom:2px solid var(--ink);align-items:end}
+.fpr .nm{font-weight:700}
+.trk{position:relative;height:20px}
+.trk i{position:absolute;top:50%}
+.trk .z{top:0;bottom:0;border-left:1px dashed var(--mute)}
+.trk .ci{height:4px;margin-top:-2px;background:color-mix(in srgb,var(--emp) 45%,transparent);border-radius:2px}
+.trk .dot{width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;border:3px solid var(--emp);background:var(--bg)}
+.v{font-size:14px;color:var(--mute)}
+.v .num{font-size:20px;color:var(--ink);margin-right:6px}
+.two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.two aside p{margin:0 0 12px}
+.traps{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:18px 28px;margin:0;padding:0;list-style:none}
+.traps li{border-top:1px solid var(--rule);padding-top:10px}
+.traps b{display:block;font-size:17px;margin-bottom:4px}
+.scroll{overflow-x:auto}
+table.def{width:100%;border-collapse:collapse;font-size:15px}
+table.def th,table.def td{text-align:left;padding:9px 10px 9px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+table.def th{font-size:14px;color:var(--mute);font-weight:400;border-bottom:2px solid var(--ink)}
+table.def td:first-child{font-weight:700;white-space:nowrap}
+table.def td:nth-child(2){white-space:nowrap}
+footer{border-top:1px solid var(--rule);font-size:14px;color:var(--mute)}
+footer p{margin:0 0 8px;max-width:70em}
+code{font-size:13px;background:var(--soft);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+@media(max-width:1000px){.multi{grid-template-columns:repeat(3,minmax(0,1fr))}.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}.notes{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.multi{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.fig{height:200px}.fpr{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.fpr .nm{grid-column:1/-1}.fpr.h span:first-child{display:none}table.def thead{display:none}table.def tr{display:grid;padding-block:8px;border-bottom:1px solid var(--rule)}table.def td{border:0;padding:2px 0;white-space:normal}}
+/* print: one A4 page, black on white, same content */
+@page{size:A4;margin:8mm}
+@media print{
+:root,:root[data-theme=dark]{color-scheme:light !important}
+body{font-size:8.3pt;line-height:1.38;background:#fff}
+.band{padding:3px 0}
+.hero{background:none;color:var(--ink);border-bottom:2px solid var(--pitch);padding-bottom:7px}
+.hero .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:16px}
+h1{font-size:17pt;margin:0 0 5px;color:var(--pitch)}
+.lede{font-size:8.8pt;color:var(--ink)}
+.lede b{color:var(--emp)}
+.board{background:none;border:1px solid var(--rule);border-radius:4px;padding:2px 6px}
+.board th,.board td{padding:1px 5px;border-bottom-color:var(--rule)}
+.board th,.board td:first-child,.board td small{color:var(--mute)}
+.board th{font-size:7pt}
+.board th b{color:var(--ink);font-size:8.5pt}
+.board th.e b,.board td.e{color:var(--emp)}
+.board td:first-child{font-size:7.5pt}
+.board td.num{font-size:12pt}
+.board td small{font-size:6.3pt}
+h2{font-size:11pt;margin:0 0 2px}
+.sub{font-size:7.8pt;margin:0 0 3px}
+.multi{grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.pan{padding-top:2px;border-top-width:1.5px}
+.pan figcaption,.pan figcaption b{font-size:7.8pt}
+.fig{height:96px}
+.fig>.scr{display:none}
+.fig>.prt{display:block}
+svg text{font-size:10px;stroke-width:3px}
+.notes{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:4px}
+.notes p{padding-left:7px;border-left-width:2px}
+.alt{background:none}
+.two{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:16px}
+.two aside p{margin:0 0 3px}
+.fpr{grid-template-columns:5em minmax(0,1fr) minmax(0,1fr);gap:10px;padding:1px 0}
+.fpr.h{font-size:7pt}
+.trk{height:11px}
+.trk .dot{width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-width:2px}
+.v{font-size:7pt;line-height:1.2}
+.v .num{font-size:9.5pt}
+.traps{grid-template-columns:repeat(3,minmax(0,1fr));gap:3px 14px}
+.traps li{padding-top:2px;font-size:7.6pt}
+.traps b{font-size:8.2pt;margin:0}
+table.def{font-size:7.6pt}
+table.def th,table.def td{padding:1px 8px 1px 0}
+table.def th{font-size:7pt}
+footer{font-size:6.8pt;border-top:1px solid var(--rule)}
+footer p{margin:0 0 1px}
+code{font-size:6.8pt;padding:0 3px}
+.key{font-size:7.8pt;margin-right:8px}
+figure,.fpr,tr,.traps li{break-inside:avoid}
+.so{display:none !important}
+.po{display:block}
+.fpr>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;align-items:center}
+.pt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px 16px;margin:0;padding:0;list-style:none;font-size:7.6pt}
+.pt b{margin-right:4px}
+}
+</style>
+</head>
+<body>
+<header class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>沒有觀眾，主場優勢少了將近六成</h1>
+      <p class="lede">2020–21 年疫情空場期間，歐洲五大聯賽每場的主客進球差從 <b>+0.34</b> 掉到 <b>+0.14</b>；觀眾一回來，又回到 +0.31。變化最一致的是裁判：主隊少拿黃牌的優勢，空場時完全消失。</p>
+    </div>
+    <div class="board" id="board" aria-label="五大聯賽合計記分板"></div>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap">
+    <h2>空場時，四個聯賽的進球差明顯下滑，義甲幾乎沒變</h2>
+    <p class="sub">每場主隊進球減客隊進球。點＝平均，直線＝95% 信賴區間，虛線＝0（沒有主場優勢）。
+      <span class="key"><i style="background:var(--pre)"></i>疫情前</span><span class="key"><i style="border:2.5px solid var(--emp)"></i>空場（空心＝空位）</span><span class="key"><i style="background:var(--ret)"></i>觀眾回歸</span></p>
+    <div class="multi" id="goals"></div>
+    <div class="notes">
+      <p><b>英超、法甲掉最多。</b>空場期間客隊勝場甚至比主隊多：<span id="n-epl"></span>；<span id="n-l1"></span>。</p>
+      <p><b>德甲：方向一樣，但證據不夠。</b>空場只有 <span id="n-bl"></span> 場，信賴區間跨過 0，單看德甲無法下定論。</p>
+      <p><b>義甲幾乎沒變。</b>進球差 <span id="n-sa"></span>。但義甲的黃牌差一樣消失了（見下圖）。</p>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <h2>主隊少拿黃牌的優勢，空場時五個聯賽全部消失</h2>
+    <p class="sub">每場主隊黃牌減客隊黃牌，負數＝主隊拿得比較少。這是本研究最一致的發現：疫情前五個聯賽都是負數，空場時全部回到 0 附近，觀眾回來後又變回負數。每場犯規差也有同樣的變化（五大聯賽合計：<span id="n-foul"></span>）。</p>
+    <div class="multi" id="cards"></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap two">
+    <div>
+      <h2>不是強隊剛好在客場：控制球隊實力後，結果幾乎不變</h2>
+      <p class="sub po">控制每隊每季實力後，空場期相對疫情前的變化；橫線＝95% CI，沒碰到虛線（0）＝統計上站得住。</p>
+      <p class="sub so">迴歸模型把每支球隊每一季的實力固定住，只比較「同一季、同樣兩隊」的對戰。下圖是空場期相對疫情前的變化，橫線是 95% 信賴區間，沒碰到虛線（0）就代表變化在統計上站得住。</p>
+      <div class="fp" id="fp"></div>
+    </div>
+    <aside>
+      <h2 class="so">怎麼讀這張圖</h2>
+      <p>五大聯賽合計，空場期間每場進球差少了 <b id="r-g"></b>，跟原始差距（<span id="r-raw"></span>）幾乎一樣；主隊每場多拿 <b id="r-y"></b> 張黃牌。</p>
+      <p>控制實力後幾乎不變，原因是聯賽採雙循環賽制：每隊都和每個對手主客各踢一次，實力差異本來就大致抵銷。</p>
+      <p>觀眾回歸後，五大聯賽合計和疫情前沒有顯著差別（進球差 <span id="r-ret"></span>）。<b>例外是法甲</b>：觀眾回來後仍少了 <span id="r-l1"></span>，還沒完全恢復。</p>
+    </aside>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap">
+    <h2>讀數字前請注意</h2>
+    <ul class="pt po">
+      <li><b>樣本小：</b>單一聯賽空場只有 290–470 場，下結論請看合計或區間。</li>
+      <li><b>基準要對：</b>和同聯賽疫情前比，不是和 50% 比（約四分之一是和局）。</li>
+      <li><b>定義有影響：</b>排除部分觀眾的 380 場；2021 年 11–12 月巴伐利亞、薩克森的德甲已空場，仍算「回歸」。</li>
+      <li><b>不等於因果：</b>同期還有 5 人換人制、賽程擠壓、VAR 陸續引進。</li>
+      <li><b>查證有限：</b>比分抽查 50/50 一致，但空場期只有 6 場；黃牌、犯規沒有獨立來源核對。</li>
+    </ul>
+    <ul class="traps so">
+      <li><b>單一聯賽樣本小</b>空場期每個聯賽只有 290–470 場，區間很寬。下結論請看五大聯賽合計，或看區間有沒有跨過 0。</li>
+      <li><b>比較基準要選對</b>主場勝率不該跟 50% 比，因為約四分之一是和局。要跟同一聯賽的疫情前比，或直接比主勝與客勝。</li>
+      <li><b>空場的定義會影響結果</b>有少量觀眾入場的 380 場已排除。反過來說，2021 年 11–12 月巴伐利亞、薩克森兩州的德甲已經空場，卻仍算「觀眾回歸」，會讓德甲回歸期的主場優勢略微低估。</li>
+      <li><b>相關不等於因果</b>空場期間還有其他改變：5 人換人制、賽程擠壓，VAR 也在不同季度陸續引進。觀眾是最大的變化，但不是唯一的變化。</li>
+      <li><b>查證的範圍有限</b>比分抽查 50 場全數一致，但只有 6 場在空場期；黃牌、犯規沒有另找獨立來源核對。維基百科賽果表也可能抄自相同資料源，不算完全獨立。</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>空場期怎麼定義：每個日期都有出處</h2>
+    <p class="sub">觀眾回歸期一律從 2021/22 季開始。疫情前從 2017/18 季開始，到各聯賽 2020 年 3 月停賽前最後一場有觀眾的比賽為止。</p>
+    <div class="scroll">
+      <table class="def">
+        <thead><tr><th>聯賽</th><th>空場期</th><th>出處與排除的場次</th></tr></thead>
+        <tbody>
+          <tr><td>英超</td><td>2020/6/17 – 2021/5/23</td><td><a href="https://en.wikipedia.org/wiki/2020%E2%80%9321_Premier_League#Impact_of_COVID-19_pandemic">維基百科 2020–21 英超</a>；排除 <a href="https://www.nbcsports.com/soccer/news/premier-league-fans-return-details">2020/12 限量入場</a> 與 <a href="https://www.manutd.com/en/news/detail/premier-league-statement-on-the-return-of-fans-5-may-2021">最後兩輪（英超官方聲明）</a></td></tr>
+          <tr><td>德甲</td><td>2020/5/16 – 2021/5/22</td><td><a href="https://www.aljazeera.com/sports/2020/5/7/german-football-league-bundesliga-to-resume-on-may-16">Al Jazeera：5/16 空場復賽</a>；排除 2020/9/18–11/1 <a href="https://tsg-hoffenheim.de/en/news/overview/2020/10/november-games-behind-closed-doors">限量入場（霍芬海姆官方）</a></td></tr>
+          <tr><td>義甲</td><td>2020/6/20 – 2021/5/23</td><td><a href="https://www.thescore.com/seri/news/1975943/serie-a-confirms-details-for-first-fixtures-as-season-nears-restart">theScore：聯盟確認全部空場</a>；排除 2020/9/19–10/25 <a href="https://www.open.online/2020/09/19/riapertura-stadi-serie-a">每場 1,000 人</a></td></tr>
+          <tr><td>西甲</td><td>2020/6/11 – 2021/5/14</td><td><a href="https://www.aljazeera.com/sports/2020/6/12/football-leagues-in-spain-turkey-resume-after-coronavirus-break">Al Jazeera：6/11 空場復賽</a>；排除 <a href="https://www.euronews.com/2021/05/12/spain-to-allow-some-fans-into-football-games-for-season-finale">最後兩輪部分開放</a></td></tr>
+          <tr><td>法甲</td><td>2020/10/30 – 2021/5/18</td><td><a href="https://www.asmonaco.com/en/as-monaco-girondins-de-bordeaux-a-huis-clos/">摩納哥隊官方公告</a>、<a href="https://www.info.gouv.fr/actualite/covid-19-ce-qui-change-au-19-mai-2021">法國政府 5/19 解封</a>；2019/20 球季提前結束，沒有空場比賽</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <p class="po"><b>資料：</b><a href="https://www.football-data.co.uk/">football-data.co.uk</a>，2017/18–2023/24 五大聯賽 12,607 場。<b>查證：</b>每聯賽抽 10 場與維基百科比對，50/50 比分一致。<b>重跑：</b><code>scripts/</code> 下依序執行 download、analyze、regression、build_page。完整出處見 <code>config/periods.csv</code>。產出日期 2026-12-09。</p>
+    <p class="so"><b>資料來源：</b><a href="https://www.football-data.co.uk/">football-data.co.uk</a> 歷年賽果，2017/18–2023/24，五大聯賽共 12,607 場。空場、觀眾回歸各期的完整出處見專案的 <code>config/periods.csv</code>。</p>
+    <p class="so"><b>查證：</b>每個聯賽隨機抽 10 場，與英文維基百科各季賽果表比對，50/50 場比分一致（<code>output/verification_sample.csv</code>，每列附連結）。</p>
+    <p class="so"><b>重跑：</b>依序執行 <code>download.py</code>、<code>analyze.py</code>、<code>regression.py</code>、<code>build_page.py</code>（都在 <code>scripts/</code>）。本頁所有圖表與數字都由腳本從分析結果產生。產出日期：2026-12-09。</p>
+  </div>
+</footer>
+
+<script>
+{
+const D = {"t": [{"league": "Bundesliga", "period": "empty", "n": 335.0, "home_win": 0.40597, "home_win_lo": 0.354737, "home_win_hi": 0.459336, "draw": 0.247761, "away_win": 0.346269, "goal_diff": 0.179104, "goal_diff_lo": -0.032265, "goal_diff_hi": 0.390474, "yellow_diff": -0.050746, "yellow_diff_lo": -0.220787, "yellow_diff_hi": 0.119294, "foul_diff": -0.056716, "foul_diff_lo": -0.588284, "foul_diff_hi": 0.474851, "shot_diff": 1.223881, "shot_diff_lo": 0.362311, "shot_diff_hi": 2.08545}, {"league": "Bundesliga", "period": "pre", "n": 835.0, "home_win": 0.446707, "home_win_lo": 0.413306, "home_win_hi": 0.480595, "draw": 0.245509, "away_win": 0.307784, "goal_diff": 0.360479, "goal_diff_lo": 0.222554, "goal_diff_hi": 0.498405, "yellow_diff": -0.338922, "yellow_diff_lo": -0.446888, "yellow_diff_hi": -0.230956, "foul_diff": -0.598802, "foul_diff_lo": -0.942009, "foul_diff_hi": -0.255596, "shot_diff": 2.493413, "shot_diff_lo": 1.952389, "shot_diff_hi": 3.034437}, {"league": "Bundesliga", "period": "return", "n": 832.0, "home_win": 0.457933, "home_win_lo": 0.424348, "home_win_hi": 0.491904, "draw": 0.252404, "away_win": 0.289663, "goal_diff": 0.455529, "goal_diff_lo": 0.315591, "goal_diff_hi": 0.595466, "yellow_diff": -0.296875, "yellow_diff_lo": -0.414349, "yellow_diff_hi": -0.179401, "foul_diff": -0.324519, "foul_diff_lo": -0.672317, "foul_diff_hi": 0.023279, "shot_diff": 2.91226, "shot_diff_lo": 2.355561, "shot_diff_hi": 3.468958}, {"league": "La Liga", "period": "empty", "n": 470.0, "home_win": 0.410638, "home_win_lo": 0.367061, "home_win_hi": 0.455664, "draw": 0.289362, "away_win": 0.3, "goal_diff": 0.206383, "goal_diff_lo": 0.057319, "goal_diff_hi": 0.355447, "yellow_diff": -0.019149, "yellow_diff_lo": -0.178598, "yellow_diff_hi": 0.1403, "foul_diff": 0.153191, "foul_diff_lo": -0.361037, "foul_diff_hi": 0.66742, "shot_diff": 1.323404, "shot_diff_lo": 0.680089, "shot_diff_hi": 1.966719}, {"league": "La Liga", "period": "pre", "n": 1029.0, "home_win": 0.462585, "home_win_lo": 0.432316, "home_win_hi": 0.493133, "draw": 0.263362, "away_win": 0.274052, "goal_diff": 0.391642, "goal_diff_lo": 0.288679, "goal_diff_hi": 0.494605, "yellow_diff": -0.218659, "yellow_diff_lo": -0.341569, "yellow_diff_hi": -0.095749, "foul_diff": -0.105928, "foul_diff_lo": -0.470644, "foul_diff_hi": 0.258788, "shot_diff": 3.14966, "shot_diff_lo": 2.734636, "shot_diff_hi": 3.564684}, {"league": "La Liga", "period": "return", "n": 1140.0, "home_win": 0.450877, "home_win_lo": 0.422206, "home_win_hi": 0.479879, "draw": 0.269298, "away_win": 0.279825, "goal_diff": 0.353509, "goal_diff_lo": 0.258476, "goal_diff_hi": 0.448541, "yellow_diff": -0.167544, "yellow_diff_lo": -0.280165, "yellow_diff_hi": -0.054923, "foul_diff": 0.274561, "foul_diff_lo": -0.059142, "foul_diff_hi": 0.608265, "shot_diff": 3.008772, "shot_diff_lo": 2.579255, "shot_diff_hi": 3.438289}, {"league": "Ligue 1", "period": "empty", "n": 291.0, "home_win": 0.357388, "home_win_lo": 0.304513, "home_win_hi": 0.41398, "draw": 0.254296, "away_win": 0.388316, "goal_diff": -0.017182, "goal_diff_lo": -0.221262, "goal_diff_hi": 0.186898, "yellow_diff": 0.09622, "yellow_diff_lo": -0.111879, "yellow_diff_hi": 0.304319, "foul_diff": 0.487973, "foul_diff_lo": -0.061264, "foul_diff_hi": 1.037209, "shot_diff": 1.972509, "shot_diff_lo": 1.140908, "shot_diff_hi": 2.804109}, {"league": "Ligue 1", "period": "pre", "n": 1039.0, "home_win": 0.453321, "home_win_lo": 0.423277, "home_win_hi": 0.483707, "draw": 0.26564, "away_win": 0.281039, "goal_diff": 0.389798, "goal_diff_lo": 0.282284, "goal_diff_hi": 0.497312, "yellow_diff": -0.296439, "yellow_diff_lo": -0.393608, "yellow_diff_hi": -0.199269, "foul_diff": -0.432146, "foul_diff_lo": -0.74171, "foul_diff_hi": -0.122583, "shot_diff": 2.435034, "shot_diff_lo": 1.98635, "shot_diff_hi": 2.883718}, {"league": "Ligue 1", "period": "return", "n": 1066.0, "home_win": 0.417448, "home_win_lo": 0.388193, "home_win_hi": 0.447297, "draw": 0.257974, "away_win": 0.324578, "goal_diff": 0.243902, "goal_diff_lo": 0.138157, "goal_diff_hi": 0.349648, "yellow_diff": -0.329268, "yellow_diff_lo": -0.429643, "yellow_diff_hi": -0.228894, "foul_diff": -0.439024, "foul_diff_lo": -0.74282, "foul_diff_hi": -0.135229, "shot_diff": 2.153846, "shot_diff_lo": 1.694856, "shot_diff_hi": 2.612836}, {"league": "Premier League", "period": "empty", "n": 387.0, "home_win": 0.392765, "home_win_lo": 0.34539, "home_win_hi": 0.442248, "draw": 0.209302, "away_win": 0.397933, "goal_diff": 0.069767, "goal_diff_lo": -0.121941, "goal_diff_hi": 0.261476, "yellow_diff": 0.031008, "yellow_diff_lo": -0.117676, "yellow_diff_hi": 0.179691, "foul_diff": 0.521964, "foul_diff_lo": 0.071499, "foul_diff_hi": 0.972429, "shot_diff": 1.222222, "shot_diff_lo": 0.32793, "shot_diff_hi": 2.116514}, {"league": "Premier League", "period": "pre", "n": 1048.0, "home_win": 0.460878, "home_win_lo": 0.430896, "home_win_hi": 0.491145, "draw": 0.230916, "away_win": 0.308206, "goal_diff": 0.333969, "goal_diff_lo": 0.219401, "goal_diff_hi": 0.448538, "yellow_diff": -0.156489, "yellow_diff_lo": -0.252489, "yellow_diff_hi": -0.060488, "foul_diff": -0.323473, "foul_diff_lo": -0.603325, "foul_diff_hi": -0.043621, "shot_diff": 2.723282, "shot_diff_lo": 2.172817, "shot_diff_hi": 3.273748}, {"league": "Premier League", "period": "return", "n": 1140.0, "home_win": 0.457895, "home_win_lo": 0.429162, "home_win_hi": 0.48691, "draw": 0.225439, "away_win": 0.316667, "goal_diff": 0.314912, "goal_diff_lo": 0.199195, "goal_diff_hi": 0.430629, "yellow_diff": -0.229825, "yellow_diff_lo": -0.329109, "yellow_diff_hi": -0.13054, "foul_diff": -0.346491, "foul_diff_lo": -0.618032, "foul_diff_hi": -0.074951, "shot_diff": 2.657895, "shot_diff_lo": 2.108897, "shot_diff_hi": 3.206892}, {"league": "Serie A", "period": "empty", "n": 457.0, "home_win": 0.415755, "home_win_lo": 0.371453, "home_win_hi": 0.461461, "draw": 0.249453, "away_win": 0.334792, "goal_diff": 0.212254, "goal_diff_lo": 0.043304, "goal_diff_hi": 0.381204, "yellow_diff": 0.032823, "yellow_diff_lo": -0.125894, "yellow_diff_hi": 0.191539, "foul_diff": 0.102845, "foul_diff_lo": -0.361655, "foul_diff_hi": 0.567345, "shot_diff": 1.196937, "shot_diff_lo": 0.530728, "shot_diff_hi": 1.863145}, {"league": "Serie A", "period": "pre", "n": 1010.0, "home_win": 0.425743, "home_win_lo": 0.395586, "home_win_hi": 0.456462, "draw": 0.245545, "away_win": 0.328713, "goal_diff": 0.233663, "goal_diff_lo": 0.123509, "goal_diff_hi": 0.343817, "yellow_diff": -0.333663, "yellow_diff_lo": -0.442573, "yellow_diff_hi": -0.224753, "foul_diff": -0.285149, "foul_diff_lo": -0.610589, "foul_diff_hi": 0.040292, "shot_diff": 2.310891, "shot_diff_lo": 1.832226, "shot_diff_hi": 2.789556}, {"league": "Serie A", "period": "return", "n": 1140.0, "home_win": 0.410526, "home_win_lo": 0.382317, "home_win_hi": 0.439337, "draw": 0.27193, "away_win": 0.317544, "goal_diff": 0.220175, "goal_diff_lo": 0.120327, "goal_diff_hi": 0.320024, "yellow_diff": -0.384211, "yellow_diff_lo": -0.489538, "yellow_diff_hi": -0.278883, "foul_diff": -0.514912, "foul_diff_lo": -0.814057, "foul_diff_hi": -0.215768, "shot_diff": 2.268421, "shot_diff_lo": 1.783013, "shot_diff_hi": 2.753829}, {"league": "五大聯賽合計", "period": "empty", "n": 1940.0, "home_win": 0.399485, "home_win_lo": 0.377908, "home_win_hi": 0.421458, "draw": 0.251546, "away_win": 0.348969, "goal_diff": 0.142268, "goal_diff_lo": 0.060902, "goal_diff_hi": 0.223634, "yellow_diff": 0.014948, "yellow_diff_lo": -0.059879, "yellow_diff_hi": 0.089775, "foul_diff": 0.228866, "foul_diff_lo": 0.003542, "foul_diff_hi": 0.45419, "shot_diff": 1.353608, "shot_diff_lo": 1.009614, "shot_diff_hi": 1.697602}, {"league": "五大聯賽合計", "period": "pre", "n": 4961.0, "home_win": 0.450111, "home_win_lo": 0.436311, "home_win_hi": 0.463988, "draw": 0.250353, "away_win": 0.299536, "goal_diff": 0.341665, "goal_diff_lo": 0.29076, "goal_diff_hi": 0.39257, "yellow_diff": -0.265471, "yellow_diff_lo": -0.313421, "yellow_diff_hi": -0.21752, "foul_diff": -0.339649, "foul_diff_lo": -0.48508, "foul_diff_hi": -0.194218, "shot_diff": 2.628704, "shot_diff_lo": 2.41057, "shot_diff_hi": 2.846838}, {"league": "五大聯賽合計", "period": "return", "n": 5318.0, "home_win": 0.438135, "home_win_lo": 0.424849, "home_win_hi": 0.45151, "draw": 0.255547, "away_win": 0.306318, "goal_diff": 0.310643, "goal_diff_lo": 0.261452, "goal_diff_hi": 0.359835, "yellow_diff": -0.279992, "yellow_diff_lo": -0.327856, "yellow_diff_hi": -0.232129, "foul_diff": -0.264573, "foul_diff_lo": -0.403616, "foul_diff_hi": -0.12553, "shot_diff": 2.588379, "shot_diff_lo": 2.366451, "shot_diff_hi": 2.810307}], "r": [{"outcome": "goal_diff", "league": "五大聯賽合計", "raw_empty_minus_pre": -0.199397, "empty_coef": -0.199556, "empty_lo": -0.283408, "empty_hi": -0.115704, "empty_p": 3e-06, "return_coef": -0.029475, "return_lo": -0.091129, "return_hi": 0.032179, "n": 12219}, {"outcome": "goal_diff", "league": "Bundesliga", "raw_empty_minus_pre": -0.181375, "empty_coef": -0.179239, "empty_lo": -0.402926, "empty_hi": 0.044448, "empty_p": 0.116298, "return_coef": 0.090385, "return_lo": -0.083392, "return_hi": 0.264163, "n": 2002}, {"outcome": "goal_diff", "league": "La Liga", "raw_empty_minus_pre": -0.185259, "empty_coef": -0.190587, "empty_lo": -0.350501, "empty_hi": -0.030673, "empty_p": 0.019496, "return_coef": -0.039407, "return_lo": -0.163914, "return_hi": 0.085099, "n": 2639}, {"outcome": "goal_diff", "league": "Ligue 1", "raw_empty_minus_pre": -0.40698, "empty_coef": -0.407777, "empty_lo": -0.609167, "empty_hi": -0.206387, "empty_p": 7.2e-05, "return_coef": -0.143096, "return_lo": -0.27567, "return_hi": -0.010521, "n": 2396}, {"outcome": "goal_diff", "league": "Premier League", "raw_empty_minus_pre": -0.264202, "empty_coef": -0.253114, "empty_lo": -0.448882, "empty_hi": -0.057346, "empty_p": 0.011274, "return_coef": -0.014933, "return_lo": -0.153827, "return_hi": 0.123961, "n": 2575}, {"outcome": "goal_diff", "league": "Serie A", "raw_empty_minus_pre": -0.02141, "empty_coef": -0.020702, "empty_lo": -0.190653, "empty_hi": 0.149249, "empty_p": 0.811305, "return_coef": -0.013213, "return_lo": -0.140334, "return_hi": 0.113908, "n": 2607}, {"outcome": "yellow_diff", "league": "五大聯賽合計", "raw_empty_minus_pre": 0.280419, "empty_coef": 0.283425, "empty_lo": 0.19711, "empty_hi": 0.369739, "empty_p": 0.0, "return_coef": -0.01425, "return_lo": -0.079401, "return_hi": 0.0509, "n": 12219}, {"outcome": "yellow_diff", "league": "Bundesliga", "raw_empty_minus_pre": 0.288176, "empty_coef": 0.285964, "empty_lo": 0.090241, "empty_hi": 0.481686, "empty_p": 0.004188, "return_coef": 0.044781, "return_lo": -0.109232, "return_hi": 0.198793, "n": 2002}, {"outcome": "yellow_diff", "league": "La Liga", "raw_empty_minus_pre": 0.19951, "empty_coef": 0.207772, "empty_lo": 0.013187, "empty_hi": 0.402357, "empty_p": 0.036368, "return_coef": 0.053004, "return_lo": -0.106625, "return_hi": 0.212632, "n": 2639}, {"outcome": "yellow_diff", "league": "Ligue 1", "raw_empty_minus_pre": 0.392659, "empty_coef": 0.391396, "empty_lo": 0.167135, "empty_hi": 0.615657, "empty_p": 0.000625, "return_coef": -0.033181, "return_lo": -0.169062, "return_hi": 0.1027, "n": 2396}, {"outcome": "yellow_diff", "league": "Premier League", "raw_empty_minus_pre": 0.187496, "empty_coef": 0.183883, "empty_lo": 0.014589, "empty_hi": 0.353177, "empty_p": 0.033265, "return_coef": -0.075438, "return_lo": -0.208244, "return_hi": 0.057368, "n": 2575}, {"outcome": "yellow_diff", "league": "Serie A", "raw_empty_minus_pre": 0.366486, "empty_coef": 0.378863, "empty_lo": 0.194282, "empty_hi": 0.563445, "empty_p": 5.7e-05, "return_coef": -0.047298, "return_lo": -0.191923, "return_hi": 0.097327, "n": 2607}]};
+const ZH = {"五大聯賽合計":"五大合計","Premier League":"英超","La Liga":"西甲","Bundesliga":"德甲","Serie A":"義甲","Ligue 1":"法甲"};
+const ORDER = ["五大聯賽合計","Premier League","La Liga","Bundesliga","Serie A","Ligue 1"];
+const P = ["pre","empty","return"];
+const LAB = {pre:"疫情前",empty:"空場",return:"回歸"};
+const SHORT = {pre:"前",empty:"空",return:"回"};
+const COL = {pre:"var(--pre)",empty:"var(--emp)",return:"var(--ret)"};
+const get = (lg,p) => D.t.find(r => r.league === lg && r.period === p);
+const reg = (o,lg) => D.r.find(r => r.outcome === o && r.league === lg);
+const sg = (x,d=2) => (x < 0 ? "−" : x > 0 ? "+" : "") + Math.abs(x).toFixed(d);
+const pc = x => (x*100).toFixed(1) + "%";
+const txt = (id,s) => { document.getElementById(id).textContent = s; };
+
+// scoreboard
+const A = p => get("五大聯賽合計",p);
+const rows = [
+  ["場數", p => A(p).n.toLocaleString("en-US"), null],
+  ["主場勝率", p => pc(A(p).home_win), p => "95% CI " + (A(p).home_win_lo*100).toFixed(1) + "–" + (A(p).home_win_hi*100).toFixed(1)],
+  ["客場勝率", p => pc(A(p).away_win), null],
+  ["每場進球差", p => sg(A(p).goal_diff), p => "CI " + sg(A(p).goal_diff_lo) + " 至 " + sg(A(p).goal_diff_hi)],
+  ["每場黃牌差", p => sg(A(p).yellow_diff), null]
+];
+const hd = {pre:"2017/18–2020 年 3 月",empty:"2020 復賽–2020/21 季末",return:"2021/22–2023/24"};
+document.getElementById("board").innerHTML =
+  "<table><thead><tr><th>五大聯賽<br>合計</th>" + P.map(p => `<th class="${p==="empty"?"e":""}"><b>${LAB[p]==="回歸"?"觀眾回歸":LAB[p]}</b>${hd[p]}</th>`).join("") + "</tr></thead><tbody>" +
+  rows.map(([k,f,s]) => `<tr><td>${k}</td>` + P.map(p => `<td class="num ${p==="empty"?"e":""}">${f(p)}${s?`<small>${s(p)}</small>`:""}</td>`).join("") + "</tr>").join("") +
+  "</tbody></table>";
+
+// small multiples: a responsive screen SVG, plus a print SVG drawn once at A4 size
+// (A4 minus 8mm margins is about 733px wide: six panels with 8px gaps, 96px tall)
+const PW = (733 - 5*8) / 6, PH = 96;
+const observers = [];
+function multiples(id, m) {
+  const el = document.getElementById(id);
+  el.innerHTML = ORDER.map((lg,i) => `<figure class="pan${i?"":" all"}"><figcaption><b>${ZH[lg]}</b><span>空場 n=${get(lg,"empty").n}</span></figcaption><div class="fig"><svg class="scr" role="img" aria-label="${ZH[lg]}"></svg><svg class="prt" aria-hidden="true"></svg></div></figure>`).join("");
+  const all = D.t.filter(r => P.includes(r.period));
+  const lo = Math.floor(Math.min(...all.map(r => r[m+"_lo"]))*10)/10;
+  const hi = Math.ceil(Math.max(...all.map(r => r[m+"_hi"]))*10)/10;
+  const draw = (s, lg, W, H, pr) => {
+    if (!W || !H) return;
+    s.setAttribute("viewBox", `0 0 ${W} ${H}`);
+    const narrow = W < 150;
+    const mg = {l: narrow ? 6 : 34, r: 8, t: pr ? 7 : 12, b: pr ? 28 : 50};
+    const x = k => mg.l + (k + .5) * (W - mg.l - mg.r) / 3;
+    const y = v => mg.t + (hi - v) / (hi - lo) * (H - mg.t - mg.b);
+    const rad = pr ? 4 : 6, sw = pr ? 2 : 3;
+    let g = "";
+    const step = hi - lo > 1.2 ? .4 : .2;
+    for (let v = Math.ceil(lo/step)*step; v <= hi + 1e-9; v += step) {
+      const vv = Math.round(v*10)/10;
+      g += `<line x1="${mg.l}" x2="${W-mg.r+8}" y1="${y(vv)}" y2="${y(vv)}" ${vv===0?'stroke="var(--mute)" stroke-dasharray="4 3"':'stroke="var(--rule)"'}/>`;
+      if (!narrow) g += `<text class="ax" x="${mg.l-6}" y="${y(vv)+5}" text-anchor="end">${vv===0?"0":sg(vv,1)}</text>`;
+    }
+    const pts = P.map((p,k) => [x(k), y(get(lg,p)[m])]);
+    g += `<polyline points="${pts.map(q => q.join(",")).join(" ")}" fill="none" stroke="var(--mute)" stroke-width="1.5" opacity=".6"/>`;
+    P.forEach((p,k) => {
+      const r = get(lg,p), c = COL[p], X = x(k);
+      g += `<line x1="${X}" x2="${X}" y1="${y(r[m+"_lo"])}" y2="${y(r[m+"_hi"])}" stroke="${c}" stroke-width="${sw-.5}" stroke-linecap="round"/>`;
+      g += p === "empty"
+        ? `<circle cx="${X}" cy="${y(r[m])}" r="${rad}" fill="var(--bg)" stroke="${c}" stroke-width="${sw}"/>`
+        : `<circle cx="${X}" cy="${y(r[m])}" r="${rad}" fill="${c}"/>`;
+      g += `<text class="ax" x="${X}" y="${H-(pr?16:28)}" text-anchor="middle" style="fill:${c}">${W < 200 ? SHORT[p] : LAB[p]}</text>`;
+      g += `<text x="${X}" y="${H-(pr?3:7)}" text-anchor="middle" fill="${c}">${sg(r[m])}</text>`;
+    });
+    s.innerHTML = g;
+  };
+  el.querySelectorAll("figure").forEach((f,i) => {
+    const lg = ORDER[i], s = f.querySelector(".scr");
+    draw(f.querySelector(".prt"), lg, PW, PH, true);
+    const ro = new ResizeObserver(() => draw(s, lg, s.clientWidth, s.clientHeight, false));
+    ro.observe(s);
+    observers.push(ro);
+  });
+}
+multiples("goals","goal_diff");
+multiples("cards","yellow_diff");
+
+// notes
+const wl = lg => `${ZH[lg]}主勝 ${pc(get(lg,"empty").home_win)}、客勝 ${pc(get(lg,"empty").away_win)}`;
+txt("n-epl", wl("Premier League"));
+txt("n-l1", wl("Ligue 1") + "，進球差從 " + sg(get("Ligue 1","pre").goal_diff) + " 掉到 " + sg(get("Ligue 1","empty").goal_diff));
+txt("n-bl", get("Bundesliga","empty").n);
+txt("n-sa", sg(get("Serie A","pre").goal_diff) + " → " + sg(get("Serie A","empty").goal_diff));
+txt("n-foul", P.map(p => LAB[p] + " " + sg(A(p).foul_diff)).join("、"));
+
+// forest plot
+const dom = o => {
+  const rs = ORDER.map(lg => reg(o,lg));
+  const a = Math.min(0, ...rs.map(r => r.empty_lo)) - .05, b = Math.max(0, ...rs.map(r => r.empty_hi)) + .05;
+  return v => (v - a) / (b - a) * 100;
+};
+const fg = dom("goal_diff"), fy = dom("yellow_diff");
+const cell = (r,f) => `<div><div class="trk"><i class="z" style="left:${f(0)}%"></i><i class="ci" style="left:${f(r.empty_lo)}%;width:${f(r.empty_hi)-f(r.empty_lo)}%"></i><i class="dot" style="left:${f(r.empty_coef)}%"></i></div><div class="v"><span class="num">${sg(r.empty_coef)}</span>${sg(r.empty_lo)} 至 ${sg(r.empty_hi)}</div></div>`;
+document.getElementById("fp").innerHTML =
+  `<div class="fpr h"><span></span><span>每場進球差的變化（負＝主場優勢變小）</span><span>每場黃牌差的變化（正＝主隊多拿）</span></div>` +
+  ORDER.map(lg => `<div class="fpr"><span class="nm">${ZH[lg]}</span>${cell(reg("goal_diff",lg),fg)}${cell(reg("yellow_diff",lg),fy)}</div>`).join("");
+const rg = reg("goal_diff","五大聯賽合計"), ry = reg("yellow_diff","五大聯賽合計"), rl = reg("goal_diff","Ligue 1");
+txt("r-g", Math.abs(rg.empty_coef).toFixed(2) + " 球（CI " + sg(rg.empty_lo) + " 至 " + sg(rg.empty_hi) + "）");
+txt("r-raw", sg(rg.raw_empty_minus_pre));
+txt("r-y", ry.empty_coef.toFixed(2));
+txt("r-ret", sg(rg.return_coef) + "，CI " + sg(rg.return_lo) + " 至 " + sg(rg.return_hi));
+txt("r-l1", Math.abs(rl.return_coef).toFixed(2) + " 球（CI " + sg(rl.return_lo) + " 至 " + sg(rl.return_hi) + "）");
+}
+</script>
+</body>
+</html>

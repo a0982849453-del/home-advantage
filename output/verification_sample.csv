@@ -1,0 +1,51 @@
+﻿league,season,date,period,home,away,fd_score,wiki_home,wiki_away,wiki_score,agree,wiki_url
+Bundesliga,2023/24,2023-11-25,return,Werder Bremen,Leverkusen,0-3,Werder Bremen,Bayer Leverkusen,0-3,True,https://en.wikipedia.org/wiki/2023%E2%80%9324_Bundesliga#Results
+Bundesliga,2017/18,2017-11-25,pre,RB Leipzig,Werder Bremen,2-0,RB Leipzig,Werder Bremen,2-0,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_Bundesliga#Results
+Bundesliga,2019/20,2020-01-25,pre,M'gladbach,Mainz,3-1,Borussia Mönchengladbach,Mainz 05,3-1,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_Bundesliga#Results
+Bundesliga,2022/23,2022-08-28,return,FC Koln,Stuttgart,0-0,1. FC Köln,VfB Stuttgart,0-0,True,https://en.wikipedia.org/wiki/2022%E2%80%9323_Bundesliga#Results
+Bundesliga,2023/24,2023-11-11,return,Stuttgart,Dortmund,2-1,VfB Stuttgart,Borussia Dortmund,2-1,True,https://en.wikipedia.org/wiki/2023%E2%80%9324_Bundesliga#Results
+Bundesliga,2019/20,2020-02-01,pre,Augsburg,Werder Bremen,2-1,FC Augsburg,Werder Bremen,2-1,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_Bundesliga#Results
+Bundesliga,2017/18,2018-05-05,pre,Augsburg,Schalke 04,1-2,FC Augsburg,Schalke 04,1-2,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_Bundesliga#Results
+Bundesliga,2023/24,2023-12-10,return,Stuttgart,Leverkusen,1-1,VfB Stuttgart,Bayer Leverkusen,1-1,True,https://en.wikipedia.org/wiki/2023%E2%80%9324_Bundesliga#Results
+Bundesliga,2019/20,2020-03-07,pre,Wolfsburg,RB Leipzig,0-0,VfL Wolfsburg,RB Leipzig,0-0,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_Bundesliga#Results
+Bundesliga,2020/21,2021-02-19,empty,Bielefeld,Wolfsburg,0-3,Arminia Bielefeld,VfL Wolfsburg,0-3,True,https://en.wikipedia.org/wiki/2020%E2%80%9321_Bundesliga#Results
+La Liga,2023/24,2024-02-25,return,Real Madrid,Sevilla,1-0,Real Madrid,Sevilla,1-0,True,https://en.wikipedia.org/wiki/2023%E2%80%9324_La_Liga#Results
+La Liga,2023/24,2024-05-11,return,Villarreal,Sevilla,3-2,Villarreal,Sevilla,3-2,True,https://en.wikipedia.org/wiki/2023%E2%80%9324_La_Liga#Results
+La Liga,2022/23,2023-04-30,return,Villarreal,Celta,3-1,Villarreal,Celta Vigo,3-1,True,https://en.wikipedia.org/wiki/2022%E2%80%9323_La_Liga#Results
+La Liga,2017/18,2017-09-11,pre,Malaga,Las Palmas,1-3,Málaga,Las Palmas,1-3,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_La_Liga#Results
+La Liga,2019/20,2020-06-15,empty,Betis,Granada,2-2,Real Betis,Granada,2-2,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_La_Liga#Results
+La Liga,2019/20,2019-09-28,pre,Granada,Leganes,1-0,Granada,Leganés,1-0,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_La_Liga#Results
+La Liga,2021/22,2021-08-21,return,Ath Bilbao,Barcelona,1-1,Athletic Bilbao,Barcelona,1-1,True,https://en.wikipedia.org/wiki/2021%E2%80%9322_La_Liga#Results
+La Liga,2019/20,2019-12-21,pre,Villarreal,Getafe,1-0,Villarreal,Getafe,1-0,True,https://en.wikipedia.org/wiki/2019%E2%80%9320_La_Liga#Results
+La Liga,2020/21,2020-12-05,empty,Ath Madrid,Valladolid,2-0,Atlético Madrid,Valladolid,2-0,True,https://en.wikipedia.org/wiki/2020%E2%80%9321_La_Liga#Results
+La Liga,2021/22,2021-08-22,return,Levante,Real Madrid,3-3,Levante,Real Madrid,3-3,True,https://en.wikipedia.org/wiki/2021%E2%80%9322_La_Liga#Results
+Ligue 1,2018/19,2019-05-05,pre,Nantes,Dijon,3-0,Nantes,Dijon,3-0,True,https://en.wikipedia.org/wiki/2018%E2%80%9319_Ligue_1#Results
+Ligue 1,2022/23,2023-06-03,return,Lorient,Strasbourg,2-1,Lorient,Strasbourg,2-1,True,https://en.wikipedia.org/wiki/2022%E2%80%9323_Ligue_1#Results
+Ligue 1,2017/18,2017-08-05,pre,St Etienne,Nice,1-0,Saint-Étienne,Nice,1-0,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_Ligue_1#Results
+Ligue 1,2022/23,2023-01-28,return,Marseille,Monaco,1-1,Marseille,Monaco,1-1,True,https://en.wikipedia.org/wiki/2022%E2%80%9323_Ligue_1#Results
+Ligue 1,2018/19,2018-11-10,pre,Guingamp,Lyon,2-4,Guingamp,Lyon,2-4,True,https://en.wikipedia.org/wiki/2018%E2%80%9319_Ligue_1#Results
+Ligue 1,2017/18,2017-09-17,pre,Rennes,Nice,0-1,Rennes,Nice,0-1,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_Ligue_1#Results
+Ligue 1,2018/19,2018-10-27,pre,Amiens,Nantes,1-2,Amiens,Nantes,1-2,True,https://en.wikipedia.org/wiki/2018%E2%80%9319_Ligue_1#Results
+Ligue 1,2022/23,2023-02-19,return,Rennes,Clermont,2-0,Rennes,Clermont,2-0,True,https://en.wikipedia.org/wiki/2022%E2%80%9323_Ligue_1#Results
+Ligue 1,2023/24,2023-08-27,return,Clermont,Metz,0-1,Clermont,Metz,0-1,True,https://en.wikipedia.org/wiki/2023%E2%80%9324_Ligue_1#Results
+Ligue 1,2022/23,2022-09-03,return,Auxerre,Marseille,0-2,Auxerre,Marseille,0-2,True,https://en.wikipedia.org/wiki/2022%E2%80%9323_Ligue_1#Results
+Premier League,2021/22,2022-01-15,return,Man City,Chelsea,1-0,Manchester City,Chelsea,1-0,True,https://en.wikipedia.org/wiki/2021%E2%80%9322_Premier_League#Results
+Premier League,2020/21,2021-01-30,empty,Southampton,Aston Villa,0-1,Southampton,Aston Villa,0-1,True,https://en.wikipedia.org/wiki/2020%E2%80%9321_Premier_League#Results
+Premier League,2023/24,2023-11-25,return,Burnley,West Ham,1-2,Burnley,West Ham United,1-2,True,https://en.wikipedia.org/wiki/2023%E2%80%9324_Premier_League#Results
+Premier League,2023/24,2024-04-27,return,Fulham,Crystal Palace,1-1,Fulham,Crystal Palace,1-1,True,https://en.wikipedia.org/wiki/2023%E2%80%9324_Premier_League#Results
+Premier League,2018/19,2018-09-29,pre,Newcastle,Leicester,0-2,Newcastle United,Leicester City,0-2,True,https://en.wikipedia.org/wiki/2018%E2%80%9319_Premier_League#Results
+Premier League,2020/21,2020-11-08,empty,West Brom,Tottenham,0-1,West Bromwich Albion,Tottenham Hotspur,0-1,True,https://en.wikipedia.org/wiki/2020%E2%80%9321_Premier_League#Results
+Premier League,2023/24,2024-01-20,return,Arsenal,Crystal Palace,5-0,Arsenal,Crystal Palace,5-0,True,https://en.wikipedia.org/wiki/2023%E2%80%9324_Premier_League#Results
+Premier League,2022/23,2023-04-30,return,Newcastle,Southampton,3-1,Newcastle United,Southampton,3-1,True,https://en.wikipedia.org/wiki/2022%E2%80%9323_Premier_League#Results
+Premier League,2018/19,2019-01-12,pre,Crystal Palace,Watford,1-2,Crystal Palace,Watford,1-2,True,https://en.wikipedia.org/wiki/2018%E2%80%9319_Premier_League#Results
+Premier League,2021/22,2021-11-21,return,Man City,Everton,3-0,Manchester City,Everton,3-0,True,https://en.wikipedia.org/wiki/2021%E2%80%9322_Premier_League#Results
+Serie A,2020/21,2021-03-21,empty,Juventus,Benevento,0-1,Juventus,Benevento,0-1,True,https://en.wikipedia.org/wiki/2020%E2%80%9321_Serie_A#Results
+Serie A,2018/19,2018-11-24,pre,Juventus,Spal,2-0,Juventus,SPAL,2-0,True,https://en.wikipedia.org/wiki/2018%E2%80%9319_Serie_A#Results
+Serie A,2021/22,2021-09-17,return,Sassuolo,Torino,0-1,Sassuolo,Torino,0-1,True,https://en.wikipedia.org/wiki/2021%E2%80%9322_Serie_A#Results
+Serie A,2017/18,2018-04-08,pre,Milan,Sassuolo,1-1,Milan,Sassuolo,1-1,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_Serie_A#Results
+Serie A,2018/19,2019-04-03,pre,Frosinone,Parma,3-2,Frosinone,Parma,3-2,True,https://en.wikipedia.org/wiki/2018%E2%80%9319_Serie_A#Results
+Serie A,2023/24,2023-12-16,return,Torino,Empoli,1-0,Torino,Empoli,1-0,True,https://en.wikipedia.org/wiki/2023%E2%80%9324_Serie_A#Results
+Serie A,2021/22,2021-12-10,return,Genoa,Sampdoria,1-3,Genoa,Sampdoria,1-3,True,https://en.wikipedia.org/wiki/2021%E2%80%9322_Serie_A#Results
+Serie A,2018/19,2019-05-18,pre,Sassuolo,Roma,0-0,Sassuolo,Roma,0-0,True,https://en.wikipedia.org/wiki/2018%E2%80%9319_Serie_A#Results
+Serie A,2023/24,2024-02-24,return,Genoa,Udinese,2-0,Genoa,Udinese,2-0,True,https://en.wikipedia.org/wiki/2023%E2%80%9324_Serie_A#Results
+Serie A,2017/18,2018-05-12,pre,Benevento,Genoa,1-0,Benevento,Genoa,1-0,True,https://en.wikipedia.org/wiki/2017%E2%80%9318_Serie_A#Results

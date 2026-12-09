@@ -1,0 +1,1434 @@
+{{Short description|87th season of La Liga}}
+{{Use dmy dates|date=February 2016}}
+{{Infobox football league season
+| competition                = [[La Liga]]
+| winners                    = [[FC Barcelona|Barcelona]]<br><small>25th title</small>
+| relegated                  = [[Deportivo de La Coruña|Deportivo La Coruña]]<br/>[[UD Las Palmas|Las Palmas]]<br/>[[Málaga CF|Málaga]]
+| continentalcup1            = [[2018–19 UEFA Champions League|Champions League]]
+| continentalcup1 qualifiers = Barcelona<br>[[Atlético Madrid]]<br>[[Real Madrid CF|Real Madrid]]<br/>[[Valencia CF|Valencia]]
+| continentalcup2            = [[2018–19 UEFA Europa League|Europa League]]
+| continentalcup2 qualifiers = [[Villarreal CF|Villarreal]]<br>[[Real Betis]]<br>[[Sevilla FC|Sevilla]]
+| matches                    = 380
+| total goals                = 1024
+| league topscorer           = [[Lionel Messi]] <br/>(34 goals)
+| best goalkeeper            = [[Jan Oblak]]<br>(0.59 goals/match)
+| biggest home win           = {{nowrap|[[Girona FC|Girona]] 6–0 Las Palmas<br/>(13 January 2018)<br/>Real Madrid 7–1 Deportivo La Coruña<br/>(21 January 2018)<br/>Real Madrid 6–0 [[RC Celta de Vigo|Celta Vigo]]<br>(12 May 2018)}}
+| biggest away win           = {{nowrap|[[Levante UD|Levante]] 0–5 Atlético Madrid<br>(25 November 2017)<br>Real Betis 0–5 Barcelona<br/>(21 January 2018)}}
+| highest scoring            = {{nowrap|Real Betis 3–6 Valencia<br>(15 October 2017)<br>Real Madrid 6–3 Girona<br/>(18 March 2018)<br/>Levante 5–4 Barcelona<br/>(13 May 2018)}}
+| longest wins               = 8 matches<ref name="ESPN" /><br>Valencia
+| longest unbeaten           = 36 matches<ref name="ESPN" /><br>Barcelona
+| longest winless            = 16 matches<ref name="ESPN" /><br>Las Palmas
+| longest losses             = 8 matches<ref name="ESPN" /><br>Las Palmas
+| highest attendance         = 97,939<br>{{Nowrap|Barcelona 2–2 Real Madrid}}<br>(6 May 2018)<ref name="ESPN">{{cite web |url=http://www.espnfc.com/spanish-primera-division/15/statistics/performance?season=2017 |title=La Liga Statistics – 2017–18 |work=ESPN FC |access-date=6 May 2018}}</ref>
+| lowest attendance          = 0<br>{{Nowrap|Barcelona 3–0 Las Palmas}}<br>(1 October 2017)<ref>{{cite web|first=Roger|last=Gonzalez|url=https://www.cbssports.com/soccer/news/why-barcelona-vs-las-palmas-was-played-in-an-empty-stadium-with-no-fans-sunday/|title=Why Barcelona vs. Las Palmas was played in an empty stadium with no fans Sunday|work=[[CBS Sports]]|date=2 October 2017|access-date=28 February 2018}}</ref>
+| attendance                 = 10,221,182<ref name="ESPN" />
+| average attendance         = 26,968<ref name="ESPN" />
+| prevseason                 = [[2016–17 La Liga|2016–17]]
+| nextseason                 = [[2018–19 La Liga|2018–19]]
+| season                     = [[2017–18 in Spanish football|2017–18]]
+| dates                      = 18 August 2017 – 20 May 2018
+}}
+The '''2017–18 La Liga''' season, also known as '''LaLiga [[Banco Santander|Santander]]''' for sponsorship reasons,<ref>{{cite web|url=http://www.laliga.es/en/news/laliga-and-santander-strike-title-sponsorship-deal|publisher=La Liga|date=21 July 2016|access-date=21 July 2016|title=LaLiga and Santander strike title sponsorship deal|archive-url=https://web.archive.org/web/20160725161336/http://www.laliga.es/en/news/laliga-and-santander-strike-title-sponsorship-deal|archive-date=25 July 2016|url-status=dead}}</ref> was the 87th since its establishment. The season began on 18 August 2017 and concluded on 20 May 2018.<ref>{{cite web|title=Calendario LaLiga Santander Temporada 2017/18|url=http://www.laliga.es/calendario-2017-2018|website=laliga.es|access-date=21 July 2017|date=21 July 2017|archive-url=https://web.archive.org/web/20170721224912/http://www.laliga.es/calendario-2017-2018|archive-date=21 July 2017|url-status=dead}}</ref> The fixtures were released on 21 July 2017.<ref>{{cite web|title=LaLiga Santander 2017 - 2018: Calendario, horarios y resultados|url=https://www.eurosport.es/futbol/la-liga/2020-2021/calendario-la-liga-santander-2021-2022-horarios-de-los-partidos_sto5570241/story.shtml|website=eurosport.com|access-date=20 July 2017|language=es|date=19 July 2017}}</ref>
+
+[[Real Madrid CF|Real Madrid]] were the defending champions. [[FC Barcelona|Barcelona]], under new manager [[Ernesto Valverde]], won the league title on 29 April 2018 with four matches to spare.<ref>{{cite web|url= https://www.theguardian.com/football/2018/apr/29/deportivo-la-coruna-barcelona-la-liga-match-report|title =Lionel Messi hat-trick gives Barcelona La Liga title after win over Deportivo|date=29 April 2018|work=The Guardian|access-date=1 May 2018}}</ref> It was the second part of a [[Double (association football)|double]]-winning [[2017–18 FC Barcelona season|season for Barcelona]], who also won the [[2018 Copa del Rey final]].<ref>{{cite web|url= https://www.theguardian.com/football/2018/apr/21/sevilla-barcelona-copa-del-rey-match-report|title =Departing Andrés Iniesta the star as Barcelona cruise to Copa del Rey|date=21 April 2018|work=The Guardian|access-date=1 May 2018}}</ref>	
+
+[[Levante UD|Levante]], [[Girona FC|Girona]], and [[Getafe CF|Getafe]] were the newly promoted clubs competing in the season, with Girona entering La Liga for the first time in its history. At the end of the season, [[Málaga CF|Málaga]], [[UD Las Palmas|Las Palmas]], and [[Deportivo de La Coruña|Deportivo La Coruña]] were all relegated to the [[Segunda División]].<ref name=malaga/><ref name=palmas/><ref name=deportivo/>
+
+==Summary==
+Prior to the season, several teams hired new managers, among them the previous season's runners-up [[FC Barcelona|Barcelona]], who enlisted the services of [[Ernesto Valverde]] from [[Athletic Bilbao]] after the exit of [[Luis Enrique]].<ref>{{cite news|title=Barcelona: Ernesto Valverde replaces Luis Enrique as manager|url=https://www.bbc.co.uk/sport/football/40058078|access-date=20 April 2018|publisher=BBC Sport|date=29 May 2017}}</ref> Meanwhile, [[Valencia CF|Valencia]], who had struggled in the previous campaign, hired [[Marcelino García Toral|Marcelino]].<ref>{{cite news|last1=Garcia|first1=Adriana|title=Marcelino to take charge of Valencia ahead of 2017-18 season|url=http://www.espn.co.uk/football/valencia/story/3123983/marcelino-to-take-charge-of-valencia-ahead-of-2017-18-season|access-date=20 April 2018|work=ESPN FC|date=11 May 2017}}</ref>
+
+In the transfer window, Barcelona were involved in the [[List of most expensive association football transfers|new world record transfer]], selling Brazilian forward [[Neymar]] to French club [[Paris Saint-Germain F.C.|Paris Saint-Germain]] for €222&nbsp;million.<ref>{{cite news|last1=Laurens|first1=Julien|title=Neymar: how the record-breaking €222m move to PSG unfolded|url=https://www.theguardian.com/football/2017/aug/04/neymar-how-record-breaking-move-to-psg-unfolded|access-date=20 April 2018|work=The Guardian|date=4 August 2017}}</ref> They replaced him with young Frenchman [[Ousmane Dembélé]], who signed for an initial €105&nbsp;million fee that could rise to €150&nbsp;million.<ref>{{cite news|title=Ousmane Dembele: Barcelona agree £135.5m deal for Dortmund forward|url=https://www.bbc.co.uk/sport/football/41044659|access-date=20 April 2018|publisher=BBC Sport|date=25 August 2017}}</ref> Defending champions Real Madrid sold striker [[Álvaro Morata]] to Chelsea for €80&nbsp;million and lost veteran defender [[Pepe (footballer, born 1983)|Pepe]] to Turkey's [[Beşiktaş J.K.|Beşiktaş]] on a free transfer,<ref>{{cite news|title=Morata transferred to Chelsea for 80 million euros|url=http://www.chicagotribune.com/90minutes/ct-hoy-morata-transferred-to-chelsea-for-80-million-euros-20170719-story.html|access-date=20 April 2018|work=Chicago Tribune|agency=EFE|date=19 July 2017}}</ref><ref>{{cite news|title=Pepe: Portugal defender joins Besiktas from Real Madrid|url=https://www.bbc.co.uk/sport/football/40501854|access-date=20 April 2018|publisher=BBC Sport|date=4 July 2017}}</ref> while its largest fee paid during the window was €24&nbsp;million for young defender [[Théo Hernandez]] from city rivals [[Atlético Madrid]].<ref>{{cite news|last1=Butler|first1=Michael|title=Theo Hernández's move to Real clouds gentleman's agreement with Atlético|url=https://www.theguardian.com/football/2017/jul/11/real-atletico-madrid-theo-hernandez-gentlemans-agreement|access-date=20 April 2018|work=The Guardian|date=11 July 2017}}</ref>
+
+Barcelona first topped the table on 16 September after winning 5–0 in its third match of the season against neighbours [[RCD Espanyol|Espanyol]],<ref>{{cite news|last1=Emons|first1=Michael|title=Barcelona 5&ndash;0 Espanyol|url=https://www.bbc.co.uk/sport/football/41212266|access-date=20 April 2018|publisher=BBC Sport|date=16 September 2017}}</ref> eventually making a run of seven wins from the start of the season that ended with a 1–1 draw at Atlético Madrid.<ref>{{cite news|title=Atlético Madrid 1&ndash;1 Barcelona|url=https://www.bbc.co.uk/sport/football/41614112|access-date=20 April 2018|publisher=BBC Sport|date=14 October 2017}}</ref> Valencia improved on its previous campaign and began its new season well, with Marcelino getting the best out of players such as Italian striker [[Simone Zaza]] and on-loan Portuguese winger [[Gonçalo Guedes]].<ref>{{cite news|last1=Lowe|first1=Sid|title=Marcelino's starvation treatment steering Valencia out of their lean years|url=https://www.theguardian.com/football/blog/2017/oct/23/marcelino-valencia-la-liga-spanish-football-sid-lowe|access-date=20 April 2018|work=The Guardian|date=23 October 2017}}</ref> Real Madrid struggled in the first half of the season, with problems including a smaller squad, injuries and the comparatively poorer goalscoring form of [[Cristiano Ronaldo]] relative to recent seasons.<ref>{{cite news|last1=Haugstad|first1=Thore|title=5 reasons why Real Madrid are struggling this season|url=https://www.fourfourtwo.com/features/5-reasons-why-real-madrid-are-struggling-season|access-date=20 April 2018|work=FourFourTwo|date=1 November 2017}}</ref><ref>{{cite news|last1=Fisher|first1=Jon|title=Zidane insists struggling Real and Ronaldo are 'not that bad'|url=http://www.goal.com/en/news/zidane-insists-struggling-real-and-ronaldo-are-not-that-bad/1cg9rt7h58fes1uc8x7nkn0xse|access-date=20 April 2018|publisher=Goal.com|date=18 January 2018}}</ref>
+
+In January 2018, Barcelona added to its attack by spending €160&nbsp;million on Brazilian [[Philippe Coutinho]] from [[Liverpool F.C.|Liverpool]], while the end of a transfer ban allowed Atlético to register [[Diego Costa]] and [[Vitolo (footballer, born 1989)|Vitolo]] for action. Real Madrid manager [[Zinedine Zidane]] made no signings.<ref>{{cite news|title=January transfer window report cards: How did each LaLiga team do?|url=http://www.marca.com/en/football/spanish-football/2018/02/01/5a72faa3e2704e6e408b467b.html|access-date=20 April 2018|work=Marca|date=1 February 2018}}</ref> [[Málaga CF|Málaga]] were the first team to be relegated, ending its ten-season stay in La Liga with its descent confirmed after a 0–1 loss against [[Levante UD|Levante]] on 19 April.<ref name=malaga>{{cite news|last1=Mayo|first1=Marc|title=Malaga relegated after late loss at Levante|url=http://www.marca.com/en/football/spanish-football/2018/04/19/5ad90bf6ca4741e8338b456e.html|access-date=20 April 2018|work=Marca|date=19 April 2018}}</ref> Three days later, [[UD Las Palmas|Las Palmas]]' relegation was also confirmed after the Canarian team lost 0–4 at home to [[Deportivo Alavés|Alavés]] to end its three-year top flight status.<ref name=palmas>{{cite news|last1=McTear|first1=Euan|title=Las Palmas' relegation is confirmed with Alaves thrashing|url=http://www.marca.com/en/football/spanish-football/2018/04/22/5adcdd01468aebe2148b45fa.html|access-date=22 April 2018|work=Marca|date=22 April 2018}}</ref>
+
+On 29 April, Barcelona sealed its 25th league title with a 4–2 win at [[Deportivo de La Coruña|Deportivo La Coruña]], with [[Lionel Messi]] scoring a [[hat-trick]]. Barcelona still had four matches to play, and it was the second part of its [[Double (association football)|double]], having earlier won the [[2018 Copa del Rey Final]]. The result also made Deportivo the final of the three relegated teams, sending them back to [[Segunda División]] for the first time in four years.<ref name=deportivo>{{cite news|last1=Abrahams|first1=Timothy|title=Deportivo La Coruna 2&ndash;4 Barcelona|url=https://www.bbc.co.uk/sport/football/43928594|access-date=29 April 2018|publisher=BBC Sport|date=29 April 2018}}</ref>
+
+A day later, [[Real Betis]], under new manager [[Quique Setién]], booked its entry to the UEFA Europa League following a 2–1 win over Málaga.<ref>{{cite news|title=Betis qualify for the Europa League with win over Malaga|url=http://www.marca.com/en/football/spanish-football/2018/04/30/5ae783dc46163f17368b464f.html|access-date=6 May 2018|work=Marca|date=30 April 2018}}</ref> Betis had a chance of occupying Spain's fourth UEFA Champions League spot after Barcelona, Atlético Madrid and Real Madrid, but that was soon taken by Valencia, which returned to the competition for the first time in three years.<ref>{{cite news|last1=Rodríguez|first1=M. Á|title=Valencia return to the Champions League|url=http://www.marca.com/en/football/spanish-football/2018/05/05/5aede4a7e2704e055e8b45de.html|access-date=6 May 2018|work=Marca|date=5 May 2018}}</ref> In its second-last match of the season, [[Sevilla FC|Sevilla]] drew 2–2 with city rivals Betis to confirm seventh place and qualification for the UEFA Europa League at the expense of [[Getafe CF|Getafe]].<ref>{{cite news|last1=Mayo|first1=Marc|title=Honours even in vibrant Gran Derbi|url=http://www.marca.com/en/football/spanish-football/2018/05/12/5af7320322601da0638b45ee.html|access-date=13 May 2018|work=Marca|date=12 May 2018}}</ref> Barcelona were on track to complete the first unbeaten La Liga season since the Spanish Civil War (and first in a 38-match season), but surprisingly lost its 37th match 4–5 at Levante, having only conceded 24 goals all season to that point.<ref>{{cite news|last1=Begley|first1=Emlyn|title=Levante 5&ndash;4 Barcelona|url=https://www.bbc.co.uk/sport/football/44103357|access-date=13 May 2018|publisher=BBC Sport|date=13 May 2018}}</ref>
+
+==Teams==
+===Promotion and relegation (pre-season)===
+A total of 20 teams competed in the league: the 17 sides from the [[2016–17 La Liga|2016–17 season]] and the three promoted from the [[2016–17 Segunda División]]. This latter three included the two top teams from the Segunda División and the winners of the [[2017 Segunda División play-offs|play-offs]].
+
+[[Levante UD|Levante]] was the first team from Segunda División to achieve promotion, after a one-year absence from La Liga, on 29 April 2017 after winning 1–0 against [[Real Oviedo|Oviedo]].<ref>{{cite web|url=http://www.laliga.es/noticias/el-levante-regresa-a-laliga-santander|title=El Levante regresa a LaLiga Santander|publisher=La Liga|date=29 April 2017|access-date=29 April 2017}}</ref> [[Girona FC|Girona]] were promoted as the runners-up after drawing 0–0 against [[Real Zaragoza|Zaragoza]] on 4 June 2017; this was its first promotion to the top division.<ref>{{cite web|url=http://www.laliga.es/noticias/el-girona-hace-historia-y-asciende-a-laliga-santander|title=El Girona hace historia y asciende a LaLiga Santander|publisher=La Liga|date=4 June 2017|access-date=4 June 2017}}</ref> It became the 62nd team to participate in the Spanish top level league. [[Getafe CF|Getafe]] was the last to be promoted after defeating [[SD Huesca|Huesca]] and [[CD Tenerife|Tenerife]] in the play-offs, one year after its relegation.<ref>{{cite web|url=http://www.laliga.es/noticias/el-getafe-regresa-a-laliga-santander|archive-url=https://web.archive.org/web/20170628150217/http://www.laliga.es/noticias/el-getafe-regresa-a-laliga-santander|url-status=dead|archive-date=28 June 2017|title=El Getafe regresa a LaLiga Santander|publisher=La Liga|date=24 June 2017|access-date=24 June 2017}}</ref>
+
+The three promoted clubs replaced [[Sporting de Gijón|Sporting Gijón]], [[CA Osasuna|Osasuna]] and [[Granada CF|Granada]], which were relegated at the end of the previous season, ending their top flight spells of two, one and six years respectively.
+
+===Stadia and locations===
+{{Location map+ |Spain |width=500 |float=right |caption=Location of teams in '''2017–18 La Liga''' |places=
+{{location map~ |Spain |lat=40.4168|long= -3.7038|label= [[Community of Madrid]]|mark=Blue pog.svg|position=bottom}}
+{{Location map~ |Spain |lat=42.837072 |long=-2.688243 |label=[[Deportivo Alavés|Alavés]] |position=left}}
+{{Location map~ |Spain |lat=43.2641327 |long=-2.949438 |label={{nowrap|[[Athletic Bilbao]]}} |position=left}}
+{{Location map~ |Spain |lat=41.380896 |long=2.1206311 |label=[[FC Barcelona|Barcelona]] |position=right}}
+{{Location map~ |Spain |lat=42.211854 |long=-8.73972 |label=[[RC Celta de Vigo|Celta Vigo]] |position=right}}
+{{Location map~ |Spain |lat=43.368717 |long=-8.417514 |label=[[Deportivo de La Coruña|Deportivo]] |position=top}}
+{{Location map~ |Spain |lat=43.181733 |long=-2.476253 |label=[[SD Eibar|Eibar]] |position=top}}
+{{Location map~ |Spain |lat=41.347973 |long=2.074765 |label=[[RCD Espanyol|Espanyol]] |position=left}}
+{{Location map~ |Spain |lat=41.961197 |long=2.8284917 |label=[[Girona FC|Girona]] |position=left}}
+{{Location map~ |Spain |lat=39.494703 |long=-0.363842 |label=[[Levante UD|Levante]] |position=left}}
+{{Location map~ |Spain |lat=36.734217 |long=-4.426603 |label=[[Málaga CF|Málaga]] |position=left}}
+{{Location map~ |Spain |lat=37.356419 |long=-5.981750 |label=[[Real Betis|Betis]] |position=left}}
+{{Location map~ |Spain |lat=43.301393 |long=-1.973682 |label={{nowrap|[[Real Sociedad]]}} |position=right}}
+{{Location map~ |Spain |lat=37.384066 |long=-5.97069 |label=[[Sevilla FC|Sevilla]] |position=right}}
+{{Location map~ |Spain |lat=39.474604 |long=-0.358225 |label=[[Valencia CF|Valencia]] |position=right}}
+{{Location map~ |Spain |lat=39.944101 |long=-0.103533 |label=[[Villarreal CF|Villarreal]] |position=right}}
+{{Location map~ |Spain |lat=35.0 |long=-9.75 |mark=Arrows 12x12 sw.svg |marksize=18|label=''{{Nowrap|[[Canary Islands]] (see below)}}''}}
+<!--DISPLAY OF COMMUNITY OF MADRID TEAMS IN BOTTOM RIGHT CORNER-->
+{{Location map~ |Spain |mark=TransparentPlaceholder.png |marksize=1 |lat=36.6 |long=2.2 |label=<div style="font-size:80%;">'''[[Football in Madrid|Community of Madrid]]&nbsp;teams:'''<br>
+[[Atlético Madrid]]<br>
+[[Getafe CF|Getafe]]<br>
+[[CD Leganés|Leganés]]<br>
+[[Real Madrid CF|Real Madrid]]
+</div>|position=right}}
+}}
+{{Location map+ |Spain Community of Madrid|width=250|float=right| caption=Location of Community of Madrid teams in '''2017–18 La Liga''' |places=
+{{Location map~ |Spain Community of Madrid |lat=40.436227 |long=-3.6000022 |label={{nowrap|[[Atlético Madrid]]}} |position=right}}
+{{Location map~ |Spain Community of Madrid |lat=40.325728 |long=-3.714950 |label=[[Getafe CF|Getafe]] |position=right}}
+{{Location map~ |Spain Community of Madrid |lat=40.330000 |long=-3.764444 |label=[[CD Leganés|Leganés]] |position=left}}
+{{Location map~ |Spain Community of Madrid |lat=40.453054 |long=-3.688344 |label=[[Real Madrid CF|Real Madrid]] |position=top}}
+}}
+{{Location map+ |Spain Canary Islands |width=350 |float=right |caption=Location of teams in '''2017–18 La Liga''' (Canary Islands) |places=
+{{Location map~ |Spain Canary Islands |lat=28.100367 |long=-15.456714 |label=[[UD Las Palmas|Las Palmas]] |position=right}}
+}}
+[[Atlético Madrid]] played for the first season at their new stadium, [[Metropolitano Stadium|Wanda Metropolitano]], replacing the [[Vicente Calderón Stadium]], where they played since its opening in 1966.<ref>{{cite news|last1=Lowe|first1=Sid|title=A stadium called Wanda: opening night at Atlético Madrid's new home|url=https://www.theguardian.com/football/blog/2017/sep/18/a-stadium-called-wanda-opening-night-at-atletico-madrids-new-home|access-date=29 April 2018|work=The Guardian|date=18 September 2017}}</ref>
+
+[[Deportivo de La Coruña|Deportivo La Coruña]] signed a sponsorship contract with [[Abanca]] for renaming their stadium as [[Estadio Riazor|Abanca-Riazor]].<ref>{{cite web|url=http://www.rcdeportivo.es/noticia/abanca-y-el-depor-llegan-a-un-acuerdo-de-refinanciacion-de-la-deuda-y-patrocinio-del-estadio|publisher=Deportivo de La Coruña|language=es|date=29 June 2017|access-date=29 June 2017|title=ABANCA y el Dépor llegan a un acuerdo de refinanciación de la deuda y patrocinio del estadio}}</ref>
+
+[[Real Betis]] completed their stadium renovation and it was grown to 60,720 seats, becoming the fourth biggest stadium in Spain.<ref name="RBB"/> Meanwhile, after their first promotion ever to La Liga, [[Girona FC|Girona]] expanded [[Estadi Montilivi]] temporarily for hosting 13,450 spectators.<ref name="Montilivi">{{cite web|publisher=Girona FC|language=ca|access-date=28 December 2017|url=http://www.gironafc.cat/club/entitat|title=Entitat {{!}} Girona}}</ref>
+
+{| class="wikitable sortable" style="text-align: left;"
+! Team !! Location !! Stadium !! Capacity
+|-
+| [[Deportivo Alavés|Alavés]] || [[Vitoria-Gasteiz]] || [[Mendizorrotza Stadium|Mendizorrotza]] || align="center" | {{Nts|19840}}<ref>{{cite web|url=http://www.deportivoalaves.com/club/instalaciones/|title=Instalaciones|language=es|publisher=Deportivo Alavés|access-date=29 May 2016}}</ref>
+|-
+| [[Athletic Bilbao]] || [[Bilbao]] || [[San Mamés Stadium (2013)|San Mamés]] || align="center" | {{Nts|53289}}<ref>{{cite web|title=Athletic Club - San Mamés (2013)|url=http://www.athletic-club.eus/cas/san-mames-2013.html|publisher=Athletic Club|access-date=10 April 2016|archive-url=https://web.archive.org/web/20180313201514/http://www.athletic-club.eus/cas/san-mames-2013.html|archive-date=13 March 2018|url-status=dead|df=dmy-all}}</ref>
+|-
+| [[Atlético Madrid]] || [[Madrid]] || [[Metropolitano Stadium|Wanda Metropolitano]] || align="center" | {{Nts|67703}}<ref>{{cite web |title=Wanda Metropolitano|url=http://stadiumdb.com/constructions/esp/estadio_la_peineta|publisher=StadiumDB|access-date=20 March 2016}}</ref>
+|-
+| [[FC Barcelona|Barcelona]] || [[Barcelona]] || [[Camp Nou]] || align="center" | {{Nts|99354}}<ref>{{cite web |title=Camp Nou - FC Barcelona|url=http://www.fcbarcelona.com/club/facilites-and-services/camp_nou|publisher=FC Barcelona|access-date=4 March 2016}}</ref>
+|-
+| [[RC Celta de Vigo|Celta Vigo]] || [[Vigo]] || [[Balaídos]] || align="center" | {{Nts|29000}}<ref>{{cite web|title=Instalaciones|url=http://www.rccelta.es/index.php/es/club/instalaciones|publisher=Real Club Celta de Vigo|access-date=28 December 2017|archive-date=29 December 2017|archive-url=https://web.archive.org/web/20171229052408/http://www.rccelta.es/index.php/es/club/instalaciones|url-status=dead}}</ref>
+|-
+| [[Deportivo de La Coruña|Deportivo La Coruña]] || [[A Coruña]] || [[Estadio Riazor|Abanca-Riazor]] || align="center" | {{Nts|32912}}<ref>{{cite web|url=http://www.rcdeportivo.es/anosacasa/riazor/|title=Riazor|publisher=Deportivo de La Coruña|access-date=18 May 2017}}</ref>
+|-
+| [[SD Eibar|Eibar]] || [[Eibar]] || [[Ipurua Municipal Stadium|Ipurua]] || align="center" | {{Nts|7083}}<ref>{{cite web|url=http://www.sdeibar.com/en/notice/capacity-of-ipurua-stands-at-7083|title=Capacity of Ipurua stands at 7,083|publisher=SD Eibar|date=3 February 2017}}</ref>
+|-
+| [[RCD Espanyol|Espanyol]] || [[Cornellà de Llobregat]] || [[RCDE Stadium]] || align="center" | {{Nts|40500}}<ref>{{cite web|url=http://www.rcdespanyol.com/es/ficha-tecnica/|title=RCDE Stadium - Ficha Técnica|publisher=RCD Espanyol|access-date=9 May 2016}}</ref>
+|-
+| [[Getafe CF|Getafe]] || [[Getafe]] || [[Coliseum Alfonso Pérez]] || align="center" | {{Nts|17000}}<ref>{{cite web|url=http://www.getafecf.com/Elclub/DatosGenerales.aspx|title=Datos Generales|publisher=Getafe CF|access-date=16 May 2016}}</ref>
+|-
+| [[Girona FC|Girona]] || [[Girona]] || [[Estadi Montilivi|Montilivi]] || style="text-align:center;"| {{Nts|13450}}<ref name="Montilivi" />
+|-
+| [[UD Las Palmas|Las Palmas]] || [[Las Palmas]] || [[Estadio Gran Canaria|Gran Canaria]] || align="center" | {{Nts|32400}}<ref>{{cite web |title=Estadio de Gran Canaria |url=http://www.udlaspalmas.es/en/club/gran-canaria-stadium |publisher=UD Las Palmas |access-date=23 August 2017 |archive-date=10 September 2017 |archive-url=https://web.archive.org/web/20170910043932/http://www.udlaspalmas.es/en/club/gran-canaria-stadium |url-status=dead }}</ref>
+|-
+| [[CD Leganés|Leganés]] || [[Leganés]] || [[Estadio Municipal de Butarque|Butarque]] || align="center"| {{Nts|11454}}<ref>{{cite web|url=http://www.deportivoleganes.com/noticia/comienza-la-instalacion-de-la-fila-11-en-el-lateral-y-los-fondos-en-total-532-butacas-mas-para-butarque|publisher=CD Leganés|date=23 August 2017|access-date=24 August 2017|title=Comienza la instalación de la fila 11 en el lateral y los fondos, en total 532 butacas más para Butarque}}</ref>
+|-
+| [[Levante UD|Levante]] || [[Valencia]] || [[Estadi Ciutat de València|Ciutat de València]] || align="center" | {{Nts|26354}}<ref>{{Cite web|url=http://www.superdeporte.es/levante/2012/09/19/ciutat-valencia-estrena-lavado-cara-europa/173571.html|title=El Ciutat de Valencia estrena lavado de cara para Europa - Superdeporte|last=Superdeporte|website=www.superdeporte.es|date=19 September 2012 |access-date=2017-06-30}}</ref>
+|-
+| [[Málaga CF|Málaga]] || [[Málaga]] || [[La Rosaleda Stadium|La Rosaleda]] || align="center" | {{Nts|30044}}<ref>{{cite web|title=ESTADIO LA ROSALEDA|url=http://www.malagacf.com/club/la-rosaleda|publisher=Málaga CF|access-date=25 April 2016}}</ref>
+|-
+| [[Real Betis]] || [[Seville]] || [[Estadio Benito Villamarín|Benito Villamarín]] || align="center" | {{Nts|60720}}<ref name="RBB">{{Cite web|url=http://www.realbetisbalompie.es/en/noticias/last-news/9366/ramon-alarcon-va-a-quedar-un-estadio-benito-villamarin-del-siglo-XXI|title=New features for Benito Villamarín Stadium|website=www.realbetisbalompie.es|language=en|access-date=2017-06-29|archive-url=https://web.archive.org/web/20170804174056/http://www.realbetisbalompie.es/en/noticias/last-news/9366/ramon-alarcon-va-a-quedar-un-estadio-benito-villamarin-del-siglo-XXI|archive-date=4 August 2017|url-status=dead|df=dmy-all}}</ref>
+|-
+| [[Real Madrid C.F.|Real Madrid]] || Madrid || [[Santiago Bernabéu Stadium|Santiago Bernabéu]] || align="center" | {{Nts|81044}}<ref>{{cite web |title=Santiago Bernabéu Stadium|url=http://www.realmadrid.com/en/santiago-bernabeu-stadium|publisher=Real Madrid C.F.|access-date=7 March 2016}}</ref>
+|-
+| [[Real Sociedad]] || [[San Sebastián]] || [[Anoeta Stadium|Anoeta]] || align="center" | {{Nts|32000}}<ref>{{cite web|title= El estadio - Real Sociedad de Fútbol|url=http://www.realsociedad.com/document/view/spa/181/135328/el-estadio|publisher=Real Sociedad|access-date=25 April 2016}}</ref>
+|-
+| [[Sevilla FC|Sevilla]] || Seville || [[Ramón Sánchez Pizjuán Stadium|Ramón Sánchez Pizjuán]] || align="center" | {{Nts|42714}}<ref>{{cite web |title=Sevilla Fútbol Club - La entidad|url=http://www.sevillafc.es/es/el-club/la-entidad/sevilla-fc|publisher=Sevilla FC|access-date=10 April 2016}}</ref>
+|-
+| [[Valencia CF|Valencia]] || Valencia || [[Mestalla Stadium|Mestalla]] || align="center" | {{Nts|49500}}<ref>{{cite web|title=Camp de Mestalla|url=http://www.valenciacf.com/ver/39220/estadio-mestalla.html|language=es|access-date=30 June 2017|archive-date=30 August 2015|archive-url=https://web.archive.org/web/20150830040005/http://www.valenciacf.com/ver/39220/estadio-mestalla.html|url-status=dead}}</ref>
+|-
+| [[Villarreal CF|Villarreal]] || [[Villarreal]] || [[Estadio de la Cerámica]] || align="center" | {{Nts|24890}}<ref>{{cite web|url=https://www.uefa.com/MultimediaFiles/Download/StatDoc/competitions/UCL/01/67/63/79/1676379_DOWNLOAD.pdf|archive-url=https://web.archive.org/web/20120524173850/http://www.uefa.com/MultimediaFiles/Download/StatDoc/competitions/UCL/01/67/63/79/1676379_DOWNLOAD.pdf|url-status=dead|archive-date=24 May 2012|title=2011/12 UEFA Champions League statistics handbook - Clubs continued|publisher=UEFA}}</ref>
+|}
+
+===Personnel and sponsorship===
+{| class="wikitable sortable" style="text-align: left;"
+! Team
+! Manager<ref>{{cite news|title=Todos los entrenadores de la Liga Santander clasificados por su reputación: ninguno tiene página web|url=https://www.businessinsider.es/entrenadores-liga-santander-clasificados-segun-su-reputacion-190786|access-date=30 April 2018|publisher=Business Insider|date=20 February 2018|language=es|archive-date=1 May 2018|archive-url=https://web.archive.org/web/20180501160507/https://www.businessinsider.es/entrenadores-liga-santander-clasificados-segun-su-reputacion-190786|url-status=dead}}</ref>
+! Captain<ref>{{cite news|title=Estos son todos los capitanes de LaLiga 2017-18|url=https://es.besoccer.com/noticia/estos-son-todos-los-capitanes-de-laliga-2017-18|access-date=30 April 2018|publisher=Be Soccer|date=23 August 2017|language=es|archive-date=30 April 2018|archive-url=https://web.archive.org/web/20180430121531/https://es.besoccer.com/noticia/estos-son-todos-los-capitanes-de-laliga-2017-18|url-status=dead}}</ref>
+! Kit manufacturer<ref>{{cite news|title=Las nuevas camisetas para LaLiga 2017-18|url=http://www.marca.com/futbol/primera-division/album/2017/06/22/594bac9322601d9a708b4580.html|access-date=30 April 2018|work=Marca|date=18 August 2017|language=es}}</ref>
+! Shirt sponsor
+|-
+|{{nowrap|Alavés}}
+|{{nowrap|{{flagicon|Spain}} [[Abelardo Fernández]]}}
+|{{nowrap|{{flagicon|Spain}} [[Manu García (footballer, born 1986)|Manu García]]}}
+|{{nowrap|[[Kelme (company)|Kelme]]}}
+|{{nowrap|LEA, [[Álava|Araba-Álava]],{{ref|n1|1}} Qubo,{{ref|n2|2}} [[Euskaltel]],{{ref|n3|3}} Integra Energía{{ref|n3|3}}}}
+|-
+|{{nowrap|Athletic Bilbao}}
+|{{nowrap|{{flagicon|Spain}} [[José Ángel Ziganda]]}}
+|{{nowrap|{{flagicon|Spain}} [[Markel Susaeta]]}}
+|{{nowrap|[[New Balance]]}}
+|{{nowrap|[[Kutxabank]]}}
+|-
+|{{nowrap|Atlético Madrid}}
+|{{nowrap|{{flagicon|Argentina}} [[Diego Simeone]]}}
+|{{nowrap|{{flagicon|Spain}} [[Gabi (footballer, born 1983)|Gabi]]}}
+|{{nowrap|[[Nike, Inc.|Nike]]}}
+|{{nowrap|[[Plus500]]}}
+|-
+|{{nowrap|Barcelona}}
+|{{nowrap|{{flagicon|Spain}} [[Ernesto Valverde]]}}
+|{{nowrap|{{flagicon|Spain}} [[Andrés Iniesta]]}}
+|{{nowrap|Nike}}
+|{{nowrap|[[Rakuten]], [[UNICEF]],{{ref|n1|1}} [[Beko]]{{ref|n2|2}}}}
+|-
+|{{nowrap|Celta Vigo}}
+|{{nowrap|{{flagicon|Spain}} [[Juan Carlos Unzué]]}}
+|{{nowrap|{{flagicon|Spain}} [[Hugo Mallo]]}}
+|{{nowrap|[[Adidas]]}}
+|{{nowrap|[[Estrella Galicia|Estrella Galicia 0,0]], Luckia,{{ref|n1|1}} [[Abanca]]{{ref|n3|3}}}}
+|-
+|{{nowrap|Deportivo La Coruña}}
+|{{nowrap|{{flagicon|Netherlands}} [[Clarence Seedorf]]}}
+|{{nowrap|{{flagicon|Spain}} [[Pedro Mosquera]]}}
+|{{nowrap|[[Macron (sportswear)|Macron]]}}
+|{{nowrap|Estrella Galicia 0,0, Abanca,{{ref|n1|1}} Luckia{{ref|n2|2}}}}
+|-
+|{{nowrap|Eibar}}
+|{{nowrap|{{flagicon|Spain}} [[José Luis Mendilibar]]}}
+|{{nowrap|{{flagicon|Spain}} [[Dani García (footballer, born 1990)|Dani García]]}}
+|{{nowrap|[[Puma SE|Puma]]}}
+|{{nowrap|AVIA, [[Wiko]]{{ref|n1|1}}}}
+|-
+|{{nowrap|Espanyol}}
+|{{nowrap|{{flagicon|Spain}} [[David Gallego]]}} (caretaker)
+|{{nowrap|{{flagicon|Spain}} [[Javi López (footballer, born 1986)|Javi López]]}}
+|{{nowrap|[[Joma]]}}
+|{{nowrap|[[Riviera Maya]], InnJoo,{{ref|n1|1}}{{ref|n3|3}} SportyCo{{ref|n2|2}}}}
+|-
+|{{nowrap|Getafe}}
+|{{nowrap|{{flagicon|Spain}} [[José Bordalás]]}}
+|{{nowrap|{{flagicon|Spain}} [[Jorge Molina Vidal|Jorge Molina]]}}
+|{{nowrap|Joma}}
+|{{nowrap|Tecnocasa Group}}, Granitos Buenavista{{ref|n3|3}}
+|-
+|{{nowrap|Girona}}
+|{{nowrap|{{flagicon|Spain}} [[Pablo Machín]]}}
+|{{nowrap|{{flagicon|Spain}} [[Eloi Amagat]]}}
+|{{nowrap|[[Umbro]]}}
+|{{nowrap|''Orgull Gironí'', Costa Brava{{ref|n2|2}}}}
+|-
+|{{nowrap|Las Palmas}}
+|{{flagicon|Spain}} {{sort|name|[[Paco Jémez]]}} 
+| {{flagicon|Spain}} [[David García Santana|David García]]
+| [[Acerbis]]
+| [[Gran Canaria]], Grupo DISA,{{ref|n1|1}} IOC,{{ref|n1|1}} [[Kalise Menorquina]],{{ref|n2|2}} beCordial Sports{{ref|n3|3}}, [[Binter Canarias]],{{ref|n3|3}} [[Volkswagen]] Domingo Alonso{{ref|n3|3}}
+|-
+|{{nowrap|Leganés}}
+|{{nowrap|{{flagicon|Spain}} [[Asier Garitano]]}}
+|{{nowrap|{{flagicon|Argentina}} [[Martín Mantovani]]}}
+|{{nowrap|Joma}}
+|{{nowrap|GoldenPark,{{ref|n1|1}} Sambil Outlet Madrid,{{ref|n2|2}} BeSoccer,{{ref|n3|3}} Elephone{{ref|n3|3}}}}
+|-
+|{{nowrap|Levante}}
+|{{nowrap|{{flagicon|Spain}} [[Francisco José López Fernández|Paco López]]}}
+|{{nowrap|{{flagicon|Spain}} [[Pedro López Muñoz|Pedro López]]}}
+|{{nowrap|Macron}}
+|{{nowrap|Jawwy, [[València]],{{ref|n1|1}} [[Baleària]]{{ref|n1|1}}}}
+|-
+|{{nowrap|Málaga}}
+|{{nowrap|{{flagicon|Spain}} [[José Manuel González López|José González]]}}
+|{{nowrap|{{flagicon|Spain}} [[Recio (footballer)|Recio]]}}
+|{{nowrap|Nike}}
+|{{nowrap|[[Marathonbet]], [[Benahavís]],{{ref|n1|1}} BeSoccer{{ref|n2|2}}}}
+|-
+|{{nowrap|Real Betis}}
+|{{nowrap|{{flagicon|Spain}} [[Quique Setién]]}}
+|{{nowrap|{{flagicon|Spain}} [[Joaquín (footballer, born 1981)|Joaquín]]}}
+|{{nowrap|Adidas}}
+|Greenearth, [[Estadio Benito Villamarín]],{{ref|n1|1}} Wiko,{{ref|n1|1}} Reale Seguros,{{ref|n2|2}} BeSoccer{{ref|n3|3}}
+|-
+|{{nowrap|Real Madrid}}
+|{{nowrap|{{flagicon|France|1974}} [[Zinedine Zidane]]}}
+|{{nowrap|{{flagicon|Spain}} [[Sergio Ramos]]}}
+|{{nowrap|Adidas}}
+|{{nowrap|[[Emirates (airline)|Emirates]]}}
+|-
+|{{nowrap|Real Sociedad}}
+|{{nowrap|{{flagicon|Spain}} [[Imanol Alguacil]]}}
+|{{nowrap|{{flagicon|Spain}} [[Xabi Prieto]]}}
+|{{nowrap|Adidas}}
+|{{nowrap|[[Euskaltel]], Kutxabank,{{ref|n1|1}} Reale Seguros{{ref|n2|2}}}}
+|-
+|{{nowrap|Sevilla}}
+|{{nowrap|{{flagicon|Spain}} [[Joaquín Caparrós]]}} (caretaker)
+|{{nowrap|{{flagicon|Argentina}} [[Nicolás Pareja]]}}
+|{{nowrap|New Balance}}
+|{{nowrap|[[Playtika]], PlayWSOP.com, ''#Cordiality''{{ref|n2|2}}}}
+|-
+|{{nowrap|Valencia}}
+|{{nowrap|{{flagicon|Spain}} [[Marcelino García Toral|Marcelino]]}}
+|{{nowrap|{{flagicon|ESP}} [[Dani Parejo]]}}
+|{{nowrap|Adidas}}
+|{{nowrap|[[BLU Products|BLU]], [[beIN Sports]],{{ref|n1|1}} Sesderma,{{ref|n2|2}} [[Alfa Romeo]]{{ref|n3|3}}}}
+|-
+|{{nowrap|Villarreal}}
+|{{nowrap|{{flagicon|Spain}} [[Javier Calleja]]}}
+|{{nowrap|{{flagicon|Spain}} [[Bruno Soriano|Bruno]]}}
+|{{nowrap|Joma}}
+|{{nowrap|Pamesa Cerámica}}, Jawwy{{ref|n2|2}}
+|}
+:1. {{note|n1}}On the back of shirt.
+:2. {{note|n2}}On the sleeves.
+:3. {{note|n3}}On the shorts.
+
+===Managerial changes===
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing manager
+!Manner of<br />departure
+!Date of vacancy
+!Position in table
+!Incoming manager
+!Date of<br />appointment
+|-
+|[[Athletic Bilbao]]
+|{{flagicon|Spain}} [[Ernesto Valverde]]
+|Resigned
+|23 May 2017<ref>{{cite news|url=http://www.athletic-club.eus/en/news/17933/ernesto-valverde-will-not-continue-as-premier-team-coach.html|title=Ernesto Valverde will not continue as premier team coach|publisher=[[Athletic Bilbao]]|date=23 May 2017|access-date=23 May 2017}}</ref>
+|rowspan=8|Pre-season
+|{{flagicon|Spain}} [[José Ángel Ziganda]]
+|24 May 2017<ref>{{cite news|url=http://www.athletic-club.eus/en/news/17937/jose-angel-ziganda-new-athletic-clubs-manager.html|title=José Ángel Ziganda, new Athletic Club's manager|publisher=[[Athletic Bilbao]]|date=24 May 2017|access-date=24 May 2017}}</ref>
+|-
+|[[FC Barcelona|Barcelona]]
+|{{flagicon|Spain}} [[Luis Enrique]]
+|rowspan=2|End of contract
+|29 May 2017
+|{{flagicon|Spain}} [[Ernesto Valverde]]
+|29 May 2017<ref>{{cite news|url=https://www.theguardian.com/football/2017/may/29/barcelona-ernesto-valverde-new-manager|title=Barcelona confirm Ernesto Valverde as new manager at Camp Nou|work=The Guardian|date=29 May 2017|access-date=30 May 2017}}</ref>
+|-
+|[[UD Las Palmas|Las Palmas]]
+|{{flagicon|Spain}} [[Quique Setién]]
+|30 June 2017
+|{{flagicon|Spain}} [[Manuel Márquez Roca|Manolo Márquez]]
+|3 July 2017<ref>{{cite web|url=http://www.udlaspalmas.es/noticias/noticia/manolo-marquez-firma-una-temporada-como-nuevo-entrenador-del-primer-equipo-de-la-ud-las-palmas|language=es|publisher=UD Las Palmas|date=3 July 2017|access-date=3 July 2017|title=Manolo Márquez firma una temporada como nuevo entrenador del primer equipo de la UD Las Palmas}}</ref>
+|-
+|[[Valencia CF|Valencia]]
+|{{flagicon|Spain}} [[Voro (footballer)|Voro]]
+|rowspan=2|End of interim spell
+| 11 May 2017
+|{{nowrap|{{flagicon|Spain}} [[Marcelino García Toral|Marcelino]]}}
+| 11 May 2017<ref>{{cite web|publisher=Valencia CF|date=11 May 2017|access-date=11 May 2017|title=Comunicado Oficial|language=es|url=http://www.valenciacf.com/ver/70971/comunicado-oficial.html}}</ref>
+|-
+|[[Real Betis]]
+|{{flagicon|Spain}} [[Alexis Trujillo]]
+|26 May 2017
+|{{flagicon|Spain}} [[Quique Setién]]
+|26 May 2017<ref>{{cite news|url=http://www.skysports.com/football/news/12040/10893897/real-betis-appoint-quique-setien-as-their-new-manager-on-three-year-deal|title=Real Betis appoint Quique Setien as their new manager on three-year deal|publisher=skysports.com|date=26 May 2017|access-date=30 May 2017}}</ref>
+|-
+|[[RC Celta de Vigo|Celta Vigo]]
+|{{flagicon|Argentina}} [[Eduardo Berizzo]]
+|End of contract
+|30 June 2017<ref>{{cite web|publisher=[[ESPN]]|date=20 May 2017|access-date=20 May 2017|title=Comunicado Oficial|language=en|url=http://www.espnfcasia.com/celta-vigo/story/3129899/eduardo-berizzo-to-leave-celta-vigo-as-coach-after-real-sociedad-clash}}</ref>
+|{{flagicon|Spain}} [[Juan Carlos Unzué]]
+|28 May 2017<ref>{{cite news|url=http://www.espnfc.com/celta-vigo/story/3135421/celta-vigo-hire-barcelona-assistant-juan-carlos-unzue-as-coach|title=Celta hire Barcelona assistant Juan Carlos Unzue as coach|publisher=espnfc.com|date=29 May 2017|access-date=30 May 2017}}</ref>
+|-
+|[[Sevilla FC|Sevilla]]
+|{{flagicon|Argentina}} [[Jorge Sampaoli]]
+|Signed by [[Argentina national football team|Argentina]]
+|20 May 2017<ref>{{cite web|url=http://futbol.as.com/futbol/2017/04/21/internacional/1492798205_460690.html|title= Sampaoli será presentado con Argentina el 22 de mayo.|date= 4 April 2017|work=Diario AS|access-date= 20 May 2017}}</ref>
+|{{flagicon|Argentina}} [[Eduardo Berizzo]]
+|1 June 2017<ref>{{cite news|url=http://en.as.com/en/2017/05/27/football/1495920906_835396.html|title=Eduardo Berizzo will be next coach of Sevilla|publisher=as.com|date=27 May 2017|access-date=30 May 2017|archive-date=21 February 2019|archive-url=https://web.archive.org/web/20190221040904/https://en.as.com/en/2017/05/27/football/1495920906_835396.html|url-status=dead}}</ref>
+|-
+|[[Deportivo Alavés|Alavés]]
+|{{flagicon|Argentina}} [[Mauricio Pellegrino]]
+|Resigned
+|29 May 2017<ref>{{cite news|url=http://www.skysports.com/football/news/11827/10897565/mauricio-pellegrino-steps-down-as-alaves-coach|title=Mauricio Pellegrino steps down as Alaves coach|publisher=skysports.com|date=29 May 2017|access-date=30 May 2017}}</ref>
+|{{flagicon|Argentina}} [[Luis Zubeldía]]
+|17 June 2017<ref>{{cite web|url=http://www.deportivoalaves.com/noticia/el-deportivo-alaves-ficha-a-luis-zubeldia-como-entrenador-1?platform=hootsuite|publisher=Deportivo Alavés|date=17 June 2017|access-date=17 June 2017|title=El Deportivo Alavés ficha a Luis Zubeldía como entrenador|language=es}}</ref>
+|-
+|[[Deportivo Alavés|Alavés]]
+|{{flagicon|Argentina}} [[Luis Zubeldía]]
+|rowspan=2|Sacked
+|17 September 2017<ref>{{cite web|url=http://www.goal.com/en/news/alaves-sack-zubeldia-woeful-start-laliga/1uatvayqpox0q1b71dpk8xu2uf|publisher=Goal|access-date=18 September 2017|title=Alavés sack Zubeldía after woeful start|archive-date=12 March 2019|archive-url=https://web.archive.org/web/20190312064525/https://www.goal.com/en/news/alaves-sack-zubeldia-woeful-start-laliga/1uatvayqpox0q1b71dpk8xu2uf|url-status=dead}}</ref>
+|20th
+|{{flagicon|Italy}} [[Gianni De Biasi]]
+|22 September 2017<ref>{{Cite web|url=https://www.football-italia.net/110261/official-de-biasi-moves-spain|title=Official: De Biasi moves to Spain|publisher=Football Italia|date=22 September 2017}}</ref>
+|-
+|[[Villarreal CF|Villarreal]]
+|{{flagicon|Spain}} [[Fran Escribá]]
+|25 September 2017<ref>{{cite web|url=http://www.laliga.es/en/news/villarreal-cf-part-ways-with-fran-escriba|publisher=La Liga|date=25 September 2017|access-date=25 September 2017|title=Villarreal CF part ways with Fran Escriba|archive-url=https://web.archive.org/web/20170925181458/http://www.laliga.es/en/news/villarreal-cf-part-ways-with-fran-escriba|archive-date=25 September 2017|url-status=dead}}</ref>
+|14th
+|{{flagicon|Spain}} [[Javier Calleja]]
+|25 September 2017<ref>{{cite news|title=Villarreal appoints Javier Calleja as new coach|url=https://www.efe.com/efe/english/sports/villarreal-appoints-javier-calleja-as-new-coach/50000266-3389768|access-date=29 April 2018|publisher=EFE|date=25 September 2017}}</ref>
+|-
+|[[UD Las Palmas|Las Palmas]]
+| {{flagicon|Spain}} [[Manuel Márquez Roca|Manolo Márquez]]
+|Resigned
+|26 September 2017<ref>{{cite web|url=http://www.laliga.es/en/news/manolo-marquez-resigns-as-las-palmas-coach|publisher=La Liga|date=26 September 2017|access-date=26 September 2017|title=Manolo Marquez resigns as Las Palmas coach|archive-url=https://web.archive.org/web/20170926144047/http://www.laliga.es/en/news/manolo-marquez-resigns-as-las-palmas-coach|archive-date=26 September 2017|url-status=dead}}</ref>
+|15th
+|{{flagicon|Spain}} [[Pako Ayestarán]]
+|27 September 2017<ref>{{cite news|title=Spanish club Las Palmas hires coach Pako Ayestaran|url=https://www.usatoday.com/story/sports/soccer/2017/09/27/spanish-club-las-palmas-hires-coach-pako-ayestaran/106062780/|access-date=30 April 2018|work=USA Today|date=27 September 2017}}</ref>
+|-
+|[[Deportivo de La Coruña|Deportivo La Coruña]]
+| {{flagicon|Spain}} [[Pepe Mel]]
+|rowspan=10|Sacked
+|24 October 2017<ref name="Mel">{{cite web|url=https://www.rcdeportivo.es/noticia/el-real-club-deportivo-rescinde-el-contrato-de-pepe-mel|publisher=[[Deportivo La Coruña]]|date=24 October 2017|access-date=24 October 2017|title=El Real Club Deportivo rescinde el contrato de Pepe Mel|language=es}}</ref>
+|17th
+|{{flagicon|Spain}} [[Cristóbal Parralo]]
+|24 October 2017<ref name="Mel" />
+|-
+|[[Deportivo Alavés|Alavés]]
+|{{flagicon|Italy}} [[Gianni De Biasi]]
+|27 November 2017<ref>{{cite web|url=https://www.deportivoalaves.com/noticia/gianni-de-biasi-deja-de-ser-entrenador-del-deportivo-alaves |publisher=Goal|access-date=27 November 2017 |title=Gianni de Biasi deja de ser entrenador del Deportivo Alavés |trans-title=Gianni de Biasi is no longer the coach of Deportivo Alavés}}</ref>
+|20th
+|{{flagicon|Spain}} [[Abelardo Fernández]]
+|1 December 2017<ref>{{cite news|title=Alaves appoint Abelardo Fernandez as third manager of season|url=http://www.espn.co.uk/football/alaves/story/3292255/alaves-appoint-abelardo-fernandez-as-third-manager-of-season|access-date=29 April 2018|publisher=ESPN|date=1 December 2017}}</ref>
+|-
+|[[UD Las Palmas|Las Palmas]]
+|{{flagicon|Spain}} [[Pako Ayestarán]]
+|30 November 2017<ref>{{cite news|title=Las Palmas sack Pako Ayestaran after two months as coach|url=http://www.skysports.com/football/news/32837/11150014/las-palmas-sack-pako-ayestaran-after-two-months-as-coach|access-date=29 April 2018|publisher=Sky Sports|date=30 November 2017}}</ref>
+|19th
+|{{flagicon|Spain}} {{sort|name|[[Paco Jémez]]}}
+|21 December 2017<ref>{{cite news|title=Las Palmas appoint Paco Jemez as coach until the end of the season|url=http://www.skysports.com/football/news/32837/11179756/las-palmas-appoint-paco-jemez-as-coach-until-the-end-of-the-season|access-date=29 April 2018|publisher=Sky Sports|date=21 December 2017}}</ref>
+|-
+|[[Sevilla FC|Sevilla]]
+|{{flagicon|Argentina}} [[Eduardo Berizzo]]
+|22 December 2017<ref>{{cite news|title=Sevilla sack head coach Eduardo Berizzo a week after return from cancer surgery|url=https://www.bbc.co.uk/sport/football/42462210|access-date=29 April 2018|publisher=BBC Sport|date=22 December 2017}}</ref>
+|5th
+|{{flagicon|Italy}} {{sort|name|[[Vincenzo Montella]]}}
+|28 December 2017<ref>{{cite news|title=Sevilla to appoint former AC Milan coach Montella|url=http://www.goal.com/en-gb/news/sevilla-to-appoint-vincenzo-montella-as-coach-laliga/bfo7r1fy3hrs15712iy4y40vr|access-date=29 April 2018|publisher=Goal.com|date=28 December 2017|archive-date=25 June 2018|archive-url=https://web.archive.org/web/20180625104145/http://www.goal.com/en-gb/news/sevilla-to-appoint-vincenzo-montella-as-coach-laliga/bfo7r1fy3hrs15712iy4y40vr|url-status=dead}}</ref>
+|-
+|[[Málaga CF|Málaga]]
+|{{flagicon|Spain}} [[Míchel (footballer, born 1963)|Míchel]]
+|13 January 2018<ref>{{cite web|url=https://www.malagacf.com/noticia/el-tecnico-michel-gonzalez-no-continua-al-frente-del-equipo|publisher=Málaga CF|access-date=13 January 2018|title=El técnico Míchel Gónzalez no continúa al frente del equipo|trans-title=Coach Míchel does not continue in charge of the team}}</ref>
+|19th
+|{{flagicon|Spain}} {{sort|name|[[José Manuel González López|José González]]}}
+|13 January 2018<ref>{{cite web|url=https://www.malagacf.com/noticia/el-tecnico-michel-gonzalez-no-continua-al-frente-del-equipo|publisher=Málaga CF|title=Coach José González to take charge of the first team|date=13 January 2018}}</ref>
+|-
+|[[Deportivo de La Coruña|Deportivo La Coruña]]
+|{{flagicon|Spain}} [[Cristóbal Parralo]]
+|4 February 2018<ref>{{Cite news|url=https://www.fourfourtwo.com/my/news/deportivo-sack-cristobal-after-real-sociedad-thrashing#9ZxMZQQPKwuwvWqF.99|title=Deportivo sack Cristobal after Real Sociedad thrashing|publisher=[[FourFourTwo]]|date=4 February 2018|access-date=4 February 2018|archive-url=https://web.archive.org/web/20180813112020/https://www.fourfourtwo.com/my/news/deportivo-sack-cristobal-after-real-sociedad-thrashing#9ZxMZQQPKwuwvWqF.99|archive-date=13 August 2018|url-status=dead}}</ref>
+|18th
+|{{flagicon|Netherlands}} {{sort|name|[[Clarence Seedorf]]}}
+|5 February 2018<ref>{{cite news|title=Seedorf named Deportivo La Coruña boss until end of season|url=https://en.as.com/en/2018/02/05/football/1517852501_563873.html|access-date=29 April 2018|work=Diario AS|date=5 February 2018|archive-date=25 June 2018|archive-url=https://web.archive.org/web/20180625075830/https://en.as.com/en/2018/02/05/football/1517852501_563873.html|url-status=dead}}</ref>
+|-
+|[[Levante UD|Levante]]
+|{{flagicon|Spain}} [[Juan Ramón López Muñiz|Juan Muñiz]]
+|4 March 2018<ref name=munizlopez>{{cite news|title=Levante sack Muniz with Paco Lopez set to take control|url=http://www.marca.com/en/football/spanish-football/2018/03/04/5a9c3db0ca47410c6c8b4638.html|access-date=29 April 2018|work=Marca|date=4 March 2018}}</ref>
+|17th
+|{{flagicon|Spain}} [[Francisco José López Fernández|Paco López]]
+|4 March 2018<ref name=munizlopez/>
+|-
+|[[Real Sociedad]]
+|{{flagicon|Spain}} [[Eusebio Sacristán]]
+|18 March 2018<ref name="Imanol">{{cite web|url=http://www.laliga.es/noticias/imanol-alguacil-nuevo-entrenador-de-la-real-sociedad|publisher=La Liga|language=es|title=Imanol Alguacil, nuevo entrenador de la Real Sociedad|trans-title=Imanol Alguacil, new coach of Real Sociedad|date=18 March 2018|access-date=19 March 2018}}</ref>
+|15th
+|{{flagicon|Spain}} [[Imanol Alguacil]]
+|18 March 2018<ref name="Imanol" />
+|-
+|[[RCD Espanyol|Espanyol]]
+|{{flagicon|Spain}} [[Quique Sánchez Flores]]
+|20 April 2018<ref>{{cite news|url=http://www.espn.com/soccer/espanyol/story/3464453/espanyol-sack-manager-quique-sanchez-flores-after-bad-run?src=com|title=Espanyol sack manager Quique Sanchez Flores after bad run|work=ESPN FC|date=20 April 2018}}</ref>
+|16th
+|{{flagicon|Spain}} [[David Gallego]] (caretaker)
+|20 April 2018<ref>{{cite news|url=http://www.mundodeportivo.com/futbol/rcd-espanyol/20180420/442795560086/david-gallego-toma-las-riendas-del-primer-equipo.html|title=David Gallego toma las riendas del primer equipo|publisher=Mundo Deportivo|language=es|date=20 April 2018}}</ref>
+|-
+|[[Sevilla FC|Sevilla]]
+|{{flagicon|Italy}} [[Vincenzo Montella]]
+|28 April 2018<ref name="Montella">{{cite web|title=Vincenzo Montella sacked by struggling Sevilla|url=http://www.goal.com/en-au/amp/news/vincenzo-montella-sacked-by-struggling-sevilla/1x3kdv9tuq04w1uhb330cijtfb|website=[[Goal (website)|Goal]]|access-date=28 April 2018|date=28 April 2018|archive-date=13 October 2018|archive-url=https://web.archive.org/web/20181013023545/http://www.goal.com/en-au/amp/news/vincenzo-montella-sacked-by-struggling-sevilla/1x3kdv9tuq04w1uhb330cijtfb|url-status=dead}}</ref>
+|7th
+|{{flagicon|Spain}} [[Joaquín Caparrós]] (caretaker)
+|28 April 2018<ref name="Montella" />
+|}
+
+==League table==
+===Standings===
+<onlyinclude>{{#invoke:Sports table|main|style=WDL
+|source=[https://www.laliga.es/en/statistics-historical/standings/primera/2017-18/ La Liga], [https://www.soccerway.com/spain/laliga-2017-2018/results/ Soccerway]
+
+<!--Update team positions here-->
+|team1=BAR |team2=ATM |team3=RMA |team4=VAL |team5=VIL |team6=BET |team7=SEV |team8=GET |team9=EIB |team10=GIR |team11=ESP |team12=RSO |team13=CEL |team14=ALA |team15=LEV |team16=ATH |team17=LEG |team18=DEP |team19=LPA |team20=MGA
+
+<!--Update team qualifications here (defined below)-->
+|result1=CLGS |result2=CLGS |result3=CLGS |result4=CLGS |result5=ELGS |result6=ELGS |result7=EL2Q |result18=REL |result19=REL |result20=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter)-->
+|update=complete
+|win_ALA=15|draw_ALA=2 |loss_ALA=21|gf_ALA=40|ga_ALA=50<!-- Alavés -->
+|win_ATH=10|draw_ATH=13|loss_ATH=15|gf_ATH=41|ga_ATH=49<!-- Athletic Bilbao -->
+|win_ATM=23|draw_ATM=10|loss_ATM=5 |gf_ATM=58|ga_ATM=22<!-- Atlético Madrid -->
+|win_BAR=28|draw_BAR=9 |loss_BAR=1 |gf_BAR=99|ga_BAR=29<!-- Barcelona -->
+|win_CEL=13|draw_CEL=10|loss_CEL=15|gf_CEL=59|ga_CEL=60<!-- Celta Vigo -->
+|win_DEP=6 |draw_DEP=11|loss_DEP=21|gf_DEP=38|ga_DEP=76<!-- Deportivo La Coruña -->
+|win_EIB=14|draw_EIB=9 |loss_EIB=15|gf_EIB=44|ga_EIB=50<!-- Eibar -->
+|win_ESP=12|draw_ESP=13|loss_ESP=13|gf_ESP=36|ga_ESP=42<!-- Espanyol -->
+|win_GET=15|draw_GET=10|loss_GET=13|gf_GET=42|ga_GET=33<!-- Getafe -->
+|win_GIR=14|draw_GIR=9 |loss_GIR=15|gf_GIR=50|ga_GIR=59<!-- Girona -->
+|win_LPA=5 |draw_LPA=7 |loss_LPA=26|gf_LPA=24|ga_LPA=74<!-- Las Palmas -->
+|win_LEG=12|draw_LEG=7 |loss_LEG=19|gf_LEG=34|ga_LEG=51<!-- Leganés -->
+|win_LEV=11|draw_LEV=13|loss_LEV=14|gf_LEV=44|ga_LEV=58<!-- Levante -->
+|win_MGA=5 |draw_MGA=5 |loss_MGA=28|gf_MGA=24|ga_MGA=61<!-- Málaga -->
+|win_BET=18|draw_BET=6 |loss_BET=14|gf_BET=60|ga_BET=61<!-- Real Betis -->
+|win_RMA=22|draw_RMA=10|loss_RMA=6 |gf_RMA=94|ga_RMA=44<!-- Real Madrid -->
+|win_RSO=14|draw_RSO=7 |loss_RSO=17|gf_RSO=66|ga_RSO=59<!-- Real Sociedad-->
+|win_SEV=17|draw_SEV=7 |loss_SEV=14|gf_SEV=49|ga_SEV=58<!-- Sevilla -->
+|win_VAL=22|draw_VAL=7 |loss_VAL=9 |gf_VAL=65|ga_VAL=38<!-- Valencia -->
+|win_VIL=18|draw_VIL=7 |loss_VIL=13|gf_VIL=57|ga_VIL=50<!-- Villarreal -->
+
+<!--Team definitions (wikilinks in table)-->
+|name_ALA=[[Deportivo Alavés|Alavés]]
+|name_ATH=[[Athletic Bilbao]]
+|name_ATM=[[Atlético Madrid]]
+|name_BAR=[[FC Barcelona|Barcelona]]
+|name_CEL=[[RC Celta de Vigo|Celta Vigo]]
+|name_DEP=[[Deportivo de La Coruña|Deportivo La Coruña]]
+|name_EIB=[[SD Eibar|Eibar]]
+|name_ESP=[[RCD Espanyol|Espanyol]]
+|name_GET=[[Getafe CF|Getafe]]
+|name_GIR=[[Girona FC|Girona]]
+|name_LPA=[[UD Las Palmas|Las Palmas]]
+|name_LEG=[[CD Leganés|Leganés]]
+|name_LEV=[[Levante UD|Levante]]
+|name_MGA=[[Málaga CF|Málaga]]
+|name_BET=[[Real Betis]]
+|name_RMA=[[Real Madrid CF|Real Madrid]]
+|name_RSO=[[Real Sociedad]]
+|name_SEV=[[Sevilla FC|Sevilla]]
+|name_VAL=[[Valencia CF|Valencia]]
+|name_VIL=[[Villarreal CF|Villarreal]]
+
+<!--Head-to-head-->
+|hth_EIB=Eibar finished ahead of Girona on head-to-head points: Eibar 4–1 Girona, Girona 1–4 Eibar.
+|hth_GIR=EIB
+|hth_ESP=Head-to-head points: Espanyol 8, Real Sociedad 4, Celta Vigo 4 (Espanyol 2–1 Real Sociedad, Real Sociedad 1–1 Espanyol, Espanyol 2–1 Celta Vigo, Celta Vigo 2–2 Espanyol, Real Sociedad 1–2 Celta Vigo, Celta Vigo 2–3 Real Sociedad).
+|hth_RSO=ESP
+|hth_CEL=ESP
+|hth_ATH=Athletic Bilbao finished ahead of Leganés on head-to-head goal difference: Athletic Bilbao 2–0 Leganés, Leganés 1–0 Athletic Bilbao.
+|hth_LEG=ATH
+
+|status_BAR=C
+|status_MGA=R
+|status_LPA=R
+|status_DEP=R
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules = 1) Points; 2) Head-to-head points; 3) Head-to-head goal difference; 4) Goal difference; 5) Goals scored; 6) Fair-play points (Note: Head-to-head record is used only after all the matches between the teams in question have been played)<ref>{{cite web|url=http://cdn1.sefutbol.com/sites/default/files/pdf/reglamento_general_febrero_2018_web.pdf|title=Reglamento General - Art. 201|publisher=Royal Spanish Football Federation|language=es|access-date=16 May 2018|archive-date=20 November 2020|archive-url=https://web.archive.org/web/20201120151014/http://cdn1.sefutbol.com/sites/default/files/pdf/reglamento_general_febrero_2018_web.pdf|url-status=dead}}</ref>
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CLGS=green1 |text_CLGS=Qualification for the [[2018–19 UEFA Champions League#Group stage|Champions League group stage]]
+|col_ELGS=blue1  |text_ELGS=Qualification for the [[2018–19 UEFA Europa League#Group stage|Europa League group stage]]
+|col_EL2Q=blue2  |text_EL2Q=Qualification for the [[2018–19 UEFA Europa League#Second qualifying round|Europa League second qualifying round]]
+|col_REL=red1    |text_REL=Relegation to [[2018–19 Segunda División|Segunda División]]
+
+|note_res_ELGS=Since the winners of the [[2017–18 Copa del Rey]], Barcelona, qualified for European competition based on league position, the spot awarded to the cup winners (Europa League group stage) was passed to the sixth-placed team and the spot awarded to the sixth-placed team (Europa League second qualifying round) was passed to the seventh-placed team.
+|note_res_EL2Q=ELGS
+}}</onlyinclude>
+
+=== Results ===
+{{#invoke:sports results|main
+| source = [http://www.bdfutbol.com/en/t/t2017-18.html BDFutbol]
+| update = complete
+| matches_style=FBR
+| team1= ALA | team2= ATH | team3= ATM | team4= BAR | team5= CEL | team6= DEP | team7= EIB | team8= ESP | team9= GET | team10= GIR | team11= LPA | team12= LEG | team13= LEV | team14= MGA | team15= BET | team16= RMA | team17= RSO | team18= SEV | team19= VAL | team20= VIL
+
+| name_ALA = [[Deportivo Alavés|Alavés]]
+| name_ATH = [[Athletic Bilbao]]
+| name_ATM = [[Atlético Madrid]]
+| name_BAR = [[FC Barcelona|Barcelona]]
+| name_CEL = [[RC Celta de Vigo|Celta Vigo]]
+| name_DEP = {{nowrap|[[Deportivo de La Coruña|Deportivo La Coruña]]}}
+| name_EIB = [[SD Eibar|Eibar]]
+| name_ESP = [[RCD Espanyol|Espanyol]]
+| name_GET = [[Getafe CF|Getafe]]
+| name_GIR = [[Girona FC|Girona]]
+| name_LPA = [[UD Las Palmas|Las Palmas]]
+| name_LEG = [[CD Leganés|Leganés]]
+| name_LEV = [[Levante UD|Levante]]
+| name_MGA = [[Málaga CF|Málaga]]
+| name_BET = [[Real Betis]]
+| name_RMA = [[Real Madrid C.F.|Real Madrid]]
+| name_RSO = [[Real Sociedad]]
+| name_SEV = [[Sevilla FC|Sevilla]]
+| name_VAL = [[Valencia CF|Valencia]]
+| name_VIL = [[Villarreal CF|Villarreal]]
+
+| match_ALA_ATH = 3–1
+| match_ALA_ATM = 0–1
+| match_ALA_BAR = 0–2
+| match_ALA_CEL = 2–1
+| match_ALA_DEP = 1–0
+| match_ALA_EIB = 1–2
+| match_ALA_ESP = 1–0
+| match_ALA_GET = 2–0
+| match_ALA_GIR = 1–2
+| match_ALA_LPA = 2–0
+| match_ALA_LEG = 2–2
+| match_ALA_LEV = 1–0
+| match_ALA_MGA = 1–0
+| match_ALA_BET = 1–3
+| match_ALA_RMA = 1–2
+| match_ALA_RSO = 0–2
+| match_ALA_SEV = 1–0
+| match_ALA_VAL = 1–2
+| match_ALA_VIL = 0–3
+
+| match_ATH_ALA = 2–0
+| match_ATH_ATM = 1–2
+| match_ATH_BAR = [[Athletic–Barcelona clásico|0–2]]
+| match_ATH_CEL = 1–1
+| match_ATH_DEP = 2–3
+| match_ATH_EIB = 1–1
+| match_ATH_ESP = 0–1
+| match_ATH_GET = 0–0
+| match_ATH_GIR = 2–0
+| match_ATH_LPA = 0–0
+| match_ATH_LEG = 2–0
+| match_ATH_LEV = 1–3
+| match_ATH_MGA = 2–1
+| match_ATH_BET = 2–0
+| match_ATH_RMA = [[El Viejo Clásico|0–0]]
+| match_ATH_RSO = [[Basque derby|0–0]]
+| match_ATH_SEV = 1–0
+| match_ATH_VAL = 1–1
+| match_ATH_VIL = 1–1
+
+| match_ATM_ALA = 1–0
+| match_ATM_ATH = 2–0
+| match_ATM_BAR = 1–1
+| match_ATM_CEL = 3–0
+| match_ATM_DEP = 1–0
+| match_ATM_EIB = 2–2
+| match_ATM_ESP = 0–2
+| match_ATM_GET = 2–0
+| match_ATM_GIR = 1–1
+| match_ATM_LPA = 3–0
+| match_ATM_LEG = 4–0
+| match_ATM_LEV = 3–0
+| match_ATM_MGA = 1–0
+| match_ATM_BET = 0–0
+| match_ATM_RMA = [[Madrid derby|0–0]]
+| match_ATM_RSO = 2–1
+| match_ATM_SEV = 2–0
+| match_ATM_VAL = 1–0
+| match_ATM_VIL = 1–1
+
+| match_BAR_ALA = 2–1
+| match_BAR_ATH = [[Athletic–Barcelona clásico|2–0]]
+| match_BAR_ATM = 1–0
+| match_BAR_CEL = 2–2
+| match_BAR_DEP = 4–0
+| match_BAR_EIB = 6–1
+| match_BAR_ESP = [[Derbi barceloní|5–0]]
+| match_BAR_GET = 0–0
+| match_BAR_GIR = 6–1
+| match_BAR_LPA = 3–0
+| match_BAR_LEG = 3–1
+| match_BAR_LEV = 3–0
+| match_BAR_MGA = 2–0
+| match_BAR_BET = 2–0
+| match_BAR_RMA = [[El Clásico|2–2]]
+| match_BAR_RSO = 1–0
+| match_BAR_SEV = 2–1
+| match_BAR_VAL = 2–1
+| match_BAR_VIL = 5–1
+
+| match_CEL_ALA = 1–0
+| match_CEL_ATH = 3–1
+| match_CEL_ATM = 0–1
+| match_CEL_BAR = 2–2
+| match_CEL_DEP = [[Galician derby|1–1]]
+| match_CEL_EIB = 2–0
+| match_CEL_ESP = 2–2
+| match_CEL_GET = 1–1
+| match_CEL_GIR = 3–3
+| match_CEL_LPA = 2–1
+| match_CEL_LEG = 1–0
+| match_CEL_LEV = 4–2
+| match_CEL_MGA = 0–0
+| match_CEL_BET = 3–2
+| match_CEL_RMA = 2–2
+| match_CEL_RSO = 2–3
+| match_CEL_SEV = 4–0
+| match_CEL_VAL = 1–1
+| match_CEL_VIL = 0–1
+
+| match_DEP_ALA = 1–0
+| match_DEP_ATH = 2–2
+| match_DEP_ATM = 0–1
+| match_DEP_BAR = 2–4
+| match_DEP_CEL = [[Galician derby|1–3]]
+| match_DEP_EIB = 1–1
+| match_DEP_ESP = 0–0
+| match_DEP_GET = 2–1
+| match_DEP_GIR = 1–2
+| match_DEP_LPA = 1–1
+| match_DEP_LEG = 1–0
+| match_DEP_LEV = 2–2
+| match_DEP_MGA = 3–2
+| match_DEP_BET = 0–1
+| match_DEP_RMA = 0–3
+| match_DEP_RSO = 2–4
+| match_DEP_SEV = 0–0
+| match_DEP_VAL = 1–2
+| match_DEP_VIL = 2–4
+
+| match_EIB_ALA = 0–1
+| match_EIB_ATH = 0–1
+| match_EIB_ATM = 0–1
+| match_EIB_BAR = 0–2
+| match_EIB_CEL = 0–4
+| match_EIB_DEP = 0–0
+| match_EIB_ESP = 3–1
+| match_EIB_GET = 0–1
+| match_EIB_GIR = 4–1
+| match_EIB_LPA = 1–0
+| match_EIB_LEG = 1–0
+| match_EIB_LEV = 2–2
+| match_EIB_MGA = 1–1
+| match_EIB_BET = 5–0
+| match_EIB_RMA = 1–2
+| match_EIB_RSO = 0–0
+| match_EIB_SEV = 5–1
+| match_EIB_VAL = 2–1
+| match_EIB_VIL = 1–0
+
+| match_ESP_ALA = 0–0
+| match_ESP_ATH = 1–1
+| match_ESP_ATM = 1–0
+| match_ESP_BAR = [[Derbi barceloní|1–1]]
+| match_ESP_CEL = 2–1
+| match_ESP_DEP = 4–1
+| match_ESP_EIB = 0–1
+| match_ESP_GET = 1–0
+| match_ESP_GIR = 0–1
+| match_ESP_LPA = 1–1
+| match_ESP_LEG = 0–1
+| match_ESP_LEV = 0–0
+| match_ESP_MGA = 4–1
+| match_ESP_BET = 1–0
+| match_ESP_RMA = 1–0
+| match_ESP_RSO = 2–1
+| match_ESP_SEV = 0–3
+| match_ESP_VAL = 0–2
+| match_ESP_VIL = 1–1
+
+| match_GET_ALA = 4–1
+| match_GET_ATH = 2–2
+| match_GET_ATM = 0–1
+| match_GET_BAR = 1–2
+| match_GET_CEL = 3–0
+| match_GET_DEP = 3–0
+| match_GET_EIB = 0–0
+| match_GET_ESP = 1–0
+| match_GET_GIR = 1–1
+| match_GET_LPA = 2–0
+| match_GET_LEG = [[South Madrid derby|0–0]]
+| match_GET_LEV = 0–1
+| match_GET_MGA = 1–0
+| match_GET_BET = 0–1
+| match_GET_RMA = 1–2
+| match_GET_RSO = 2–1
+| match_GET_SEV = 0–1
+| match_GET_VAL = 1–0
+| match_GET_VIL = 4–0
+
+| match_GIR_ALA = 2–3
+| match_GIR_ATH = 2–0
+| match_GIR_ATM = 2–2
+| match_GIR_BAR = 0–3
+| match_GIR_CEL = 1–0
+| match_GIR_DEP = 2–0
+| match_GIR_EIB = 1–4
+| match_GIR_ESP = 0–2
+| match_GIR_GET = 1–0
+| match_GIR_LPA = 6–0
+| match_GIR_LEG = 3–0
+| match_GIR_LEV = 1–1
+| match_GIR_MGA = 1–0
+| match_GIR_BET = 0–1
+| match_GIR_RMA = 2–1
+| match_GIR_RSO = 1–1
+| match_GIR_SEV = 0–1
+| match_GIR_VAL = 0–1
+| match_GIR_VIL = 1–2
+
+| match_LPA_ALA = 0–4
+| match_LPA_ATH = 1–0
+| match_LPA_ATM = 1–5
+| match_LPA_BAR = 1–1
+| match_LPA_CEL = 2–5
+| match_LPA_DEP = 1–3
+| match_LPA_EIB = 1–2
+| match_LPA_ESP = 2–2
+| match_LPA_GET = 0–1
+| match_LPA_GIR = 1–2
+| match_LPA_LEG = 0–2
+| match_LPA_LEV = 0–2
+| match_LPA_MGA = 1–0
+| match_LPA_BET = 1–0
+| match_LPA_RMA = 0–3
+| match_LPA_RSO = 0–1
+| match_LPA_SEV = 1–2
+| match_LPA_VAL = 2–1
+| match_LPA_VIL = 0–2
+
+| match_LEG_ALA = 1–0
+| match_LEG_ATH = 1–0
+| match_LEG_ATM = 0–0
+| match_LEG_BAR = 0–3
+| match_LEG_CEL = 1–0
+| match_LEG_DEP = 0–0
+| match_LEG_EIB = 0–1
+| match_LEG_ESP = 3–2
+| match_LEG_GET = [[South Madrid derby|1–2]]
+| match_LEG_GIR = 0–0
+| match_LEG_LPA = 0–0
+| match_LEG_LEV = 0–3
+| match_LEG_MGA = 2–0
+| match_LEG_BET = 3–2
+| match_LEG_RMA = 1–3
+| match_LEG_RSO = 1–0
+| match_LEG_SEV = 2–1
+| match_LEG_VAL = 0–1
+| match_LEG_VIL = 3–1
+
+| match_LEV_ALA = 0–2
+| match_LEV_ATH = 1–2
+| match_LEV_ATM = 0–5
+| match_LEV_BAR = 5–4
+| match_LEV_CEL = 0–1
+| match_LEV_DEP = 2–2
+| match_LEV_EIB = 2–1
+| match_LEV_ESP = 1–1
+| match_LEV_GET = 1–1
+| match_LEV_GIR = 1–2
+| match_LEV_LPA = 2–1
+| match_LEV_LEG = 0–0
+| match_LEV_MGA = 1–0
+| match_LEV_BET = 0–2
+| match_LEV_RMA = 2–2
+| match_LEV_RSO = 3–0
+| match_LEV_SEV = 2–1
+| match_LEV_VAL = [[Valencia derby|1–1]]
+| match_LEV_VIL = 1–0
+
+| match_MGA_ALA = 0–3
+| match_MGA_ATH = 3–3
+| match_MGA_ATM = 0–1
+| match_MGA_BAR = 0–2
+| match_MGA_CEL = 2–1
+| match_MGA_DEP = 3–2
+| match_MGA_EIB = 0–1
+| match_MGA_ESP = 0–1
+| match_MGA_GET = 0–1
+| match_MGA_GIR = 0–0
+| match_MGA_LPA = 1–3
+| match_MGA_LEG = 0–2
+| match_MGA_LEV = 0–0
+| match_MGA_BET = 0–2
+| match_MGA_RMA = 1–2
+| match_MGA_RSO = 2–0
+| match_MGA_SEV = 0–1
+| match_MGA_VAL = 1–2
+| match_MGA_VIL = 1–0
+
+| match_BET_ALA = 2–0
+| match_BET_ATH = 0–2
+| match_BET_ATM = 0–1
+| match_BET_BAR = 0–5
+| match_BET_CEL = 2–1
+| match_BET_DEP = 2–1
+| match_BET_EIB = 2–0
+| match_BET_ESP = 3–0
+| match_BET_GET = 2–2
+| match_BET_GIR = 2–2
+| match_BET_LPA = 1–0
+| match_BET_LEG = 3–2
+| match_BET_LEV = 4–0
+| match_BET_MGA = 2–1
+| match_BET_RMA = 3–5
+| match_BET_RSO = 0–0
+| match_BET_SEV = [[Seville derby|2–2]]
+| match_BET_VAL = 3–6
+| match_BET_VIL = 2–1
+
+| match_RMA_ALA = 4–0
+| match_RMA_ATH = [[El Viejo Clásico|1–1]]
+| match_RMA_ATM = [[Madrid derby|1–1]]
+| match_RMA_BAR = [[El Clásico|0–3]]
+| match_RMA_CEL = 6–0
+| match_RMA_DEP = 7–1
+| match_RMA_EIB = 3–0
+| match_RMA_ESP = 2–0
+| match_RMA_GET = 3–1
+| match_RMA_GIR = 6–3
+| match_RMA_LPA = 3–0
+| match_RMA_LEG = 2–1
+| match_RMA_LEV = 1–1
+| match_RMA_MGA = 3–2
+| match_RMA_BET = 0–1
+| match_RMA_RSO = 5–2
+| match_RMA_SEV = 5–0
+| match_RMA_VAL = 2–2
+| match_RMA_VIL = 0–1
+
+| match_RSO_ALA = 2–1
+| match_RSO_ATH = [[Basque derby|3–1]]
+| match_RSO_ATM = 3–0
+| match_RSO_BAR = 2–4
+| match_RSO_CEL = 1–2
+| match_RSO_DEP = 5–0
+| match_RSO_EIB = 3–1
+| match_RSO_ESP = 1–1
+| match_RSO_GET = 1–2
+| match_RSO_GIR = 5–0
+| match_RSO_LPA = 2–2
+| match_RSO_LEG = 3–2
+| match_RSO_LEV = 3–0
+| match_RSO_MGA = 0–2
+| match_RSO_BET = 4–4
+| match_RSO_RMA = 1–3
+| match_RSO_SEV = 3–1
+| match_RSO_VAL = 2–3
+| match_RSO_VIL = 3–0
+
+| match_SEV_ALA = 1–0
+| match_SEV_ATH = 2–0
+| match_SEV_ATM = 2–5
+| match_SEV_BAR = 2–2
+| match_SEV_CEL = 2–1
+| match_SEV_DEP = 2–0
+| match_SEV_EIB = 3–0
+| match_SEV_ESP = 1–1
+| match_SEV_GET = 1–1
+| match_SEV_GIR = 1–0
+| match_SEV_LPA = 1–0
+| match_SEV_LEG = 2–1
+| match_SEV_LEV = 0–0
+| match_SEV_MGA = 2–0
+| match_SEV_BET = [[Seville derby|3–5]]
+| match_SEV_RMA = 3–2
+| match_SEV_RSO = 1–0
+| match_SEV_VAL = 0–2
+| match_SEV_VIL = 2–2
+
+| match_VAL_ALA = 3–1
+| match_VAL_ATH = 3–2
+| match_VAL_ATM = 0–0
+| match_VAL_BAR = 1–1
+| match_VAL_CEL = 2–1
+| match_VAL_DEP = 2–1
+| match_VAL_EIB = 0–0
+| match_VAL_ESP = 1–0
+| match_VAL_GET = 1–2
+| match_VAL_GIR = 2–1
+| match_VAL_LPA = 1–0
+| match_VAL_LEG = 3–0
+| match_VAL_LEV = [[Valencia derby|3–1]]
+| match_VAL_MGA = 5–0
+| match_VAL_BET = 2–0
+| match_VAL_RMA = 1–4
+| match_VAL_RSO = 2–1
+| match_VAL_SEV = 4–0
+| match_VAL_VIL = [[Derbi de la Comunitat|0–1]]
+
+| match_VIL_ALA = 1–2
+| match_VIL_ATH = 1–3
+| match_VIL_ATM = 2–1
+| match_VIL_BAR = 0–2
+| match_VIL_CEL = 4–1
+| match_VIL_DEP = 1–1
+| match_VIL_EIB = 3–0
+| match_VIL_ESP = 0–0
+| match_VIL_GET = 1–0
+| match_VIL_GIR = 0–2
+| match_VIL_LPA = 4–0
+| match_VIL_LEG = 2–1
+| match_VIL_LEV = 2–1
+| match_VIL_MGA = 2–0
+| match_VIL_BET = 3–1
+| match_VIL_RMA = 2–2
+| match_VIL_RSO = 4–2
+| match_VIL_SEV = 2–3
+| match_VIL_VAL = [[Derbi de la Comunitat|1–0]]
+}}
+
+==Season statistics==
+
+===Scoring===
+*'''First goal of the season''': <br> {{flagicon|BRA}} [[Gabriel Pires|Gabriel]] for Leganés against Alavés (18 August 2017)<ref>{{cite web|url=http://www.laliga.es/en/live/temporada-2017-2018/laliga-santander/1/leganes_alaves|title=CD Leganés vs D. Alavés Live|date=18 August 2017|access-date=18 August 2017|website=laliga.es}}</ref>
+*'''Last goal of the season''': <br> {{flagicon|BRA}} [[Philippe Coutinho]] for Barcelona against Real Sociedad (20 May 2018)<ref>{{cite web|url=http://www.laliga.es/en/live/temporada-2017-2018/laliga-santander/38/barcelona_real-sociedad|title=FC Barcelona vs R. Sociedad Live|date=20 May 2018|access-date=20 May 2018|website=laliga.es}}</ref>
+
+===Top goalscorers===
+{| class="wikitable" style="text-align:center"
+! Rank
+! Player
+! Club
+! Goals<ref>{{cite web |url=http://www.espnfc.com/spanish-primera-division/15/statistics/scorers |title=2017–18 La Liga {{!}} Statistics {{!}} Top Scorers |work=ESPN FC |access-date=4 June 2018}}</ref>
+|-
+|1
+|align=left|{{flagicon|ARG}} [[Lionel Messi]]
+|align=left|Barcelona
+|34
+|-
+|2
+|align=left|{{flagicon|POR}} [[Cristiano Ronaldo]]
+|align=left|Real Madrid
+|26
+|-
+|3
+|align=left|{{flagicon|URU}} [[Luis Suárez (Uruguayan footballer)|Luis Suárez]]
+|align=left|Barcelona
+|25
+|-
+|4
+|align=left|{{flagicon|ESP}} [[Iago Aspas]]
+|align=left|Celta Vigo
+|22
+|-
+|5
+|align=left|{{flagicon|URU}} [[Cristhian Stuani]]
+|align=left|Girona
+|21
+|-
+|6
+|align=left|{{flagicon|FRA|1974}} [[Antoine Griezmann]]
+|align=left|Atlético Madrid
+|19
+|-
+|7
+|align=left|{{flagicon|URU}} [[Maxi Gómez]]
+|align=left|Celta Vigo
+|17
+|-
+|rowspan=3|8
+|align=left|{{flagicon|WAL}} [[Gareth Bale]]
+|align=left|Real Madrid
+|rowspan=3|16
+|-
+|align=left|{{flagicon|ESP}} [[Gerard Moreno]]
+|align=left|Espanyol
+|-
+|align=left|{{flagicon|ESP}} [[Rodrigo (footballer, born 1991)|Rodrigo]]
+|align=left|Valencia
+|}
+
+===Top assists===
+{|class="wikitable" style="text-align:center"
+! Rank
+! Player
+! Club
+! Assists<ref>{{cite web |url=http://www.espnfc.com/spanish-primera-division/15/statistics/assists |title=2017–18 La Liga {{!}} Statistics {{!}} Top Assists |work=ESPN FC |access-date=4 June 2018}}</ref>
+|-
+|rowspan=3|1
+|align="left"|{{flagicon|ESP}} [[Pablo Fornals]]
+|align="left"|Villarreal
+|rowspan=3|12
+|-
+|align="left"|{{flagicon|ARG}} [[Lionel Messi]]
+|align="left"|Barcelona
+|-
+|align="left"|{{flagicon|URU}} [[Luis Suárez (Uruguayan footballer)|Luis Suárez]]
+|align="left"|Barcelona
+|-
+|4
+|align="left"|{{flagicon|FRA}} [[Karim Benzema]]
+|align="left"|Real Madrid
+|10
+|-
+|rowspan=4|5
+|align="left"|{{flagicon|FRA}} [[Antoine Griezmann]]
+|align="left"|Atlético Madrid
+|rowspan=4|9
+|-
+|align="left"|{{flagicon|POR}} [[Gonçalo Guedes]]
+|align="left"|Valencia
+|-
+|align="left"|{{flagicon|DEN}} [[Pione Sisto]]
+|align="left"|Celta Vigo
+|-
+|align="left"|{{flagicon|DEN}} [[Daniel Wass]]
+|align="left"|Celta Vigo
+|-
+|rowspan=4|9
+|align="left"|{{flagicon|ESP}} [[Jordi Alba]]
+|align="left"|Barcelona
+|rowspan=4|8
+|-
+|align="left"|{{flagicon|ESP}} [[José Ángel (footballer, born September 1989)|José Ángel]]
+|align="left"|Eibar
+|-
+|align="left"|{{flagicon|MEX}} [[Andrés Guardado]]
+|align="left"|Real Betis
+|-
+|align="left"|{{flagicon|ESP}} [[José Luis Morales (footballer, born 1987)|José Luis Morales]]
+|align="left"|Levante
+|}
+
+===Zamora Trophy===
+The [[Ricardo Zamora Trophy]] was awarded by newspaper ''[[Marca (newspaper)|Marca]]'' to the goalkeeper with the lowest ratio of goals conceded to matches played. A goalkeeper had to play at least 28 matches of 60 or more minutes to be eligible for the trophy.<ref>{{cite web|url=http://www.marca.com/deporte/futbol/primera-division/zamora.html|title=Trofeo Zamora La Liga Santander|work=Marca|date=21 February 2023 }}</ref>
+
+{|class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Goals<br>against
+!Matches
+!Average
+|-
+|1
+|align="left" |{{flagicon|SVN}} [[Jan Oblak]]
+|align="left" |Atlético Madrid
+|22
+|37
+|0.59
+|-
+|2
+|align="left" |{{flagicon|GER}} [[Marc-André ter Stegen]]
+|align="left" |Barcelona
+|28
+|37
+|0.76
+|-
+|3
+|align="left" |{{flagicon|ESP}} [[Vicente Guaita]]
+|align="left" |Getafe
+|26
+|33
+|0.79
+|-
+|4
+|align="left" |{{flagicon|BRA}} [[Neto (footballer, born 1989)|Neto]]
+|align="left" |Valencia
+|33
+|33
+|1.00
+|-
+|5
+|align="left" |{{flagicon|ESP}} [[Pau López]]
+|align="left" |Espanyol
+|31
+|28
+|1.11
+|}
+
+===Hat-tricks===
+<!--WIN TALLYS ARE LISTED FIRST-->
+{{main|List of La Liga hat-tricks}}
+{| class="wikitable sortable"
+|-
+! Player !! For !! Against !! Result !! Date !! Round
+|-
+|data-sort-value="Messi, Lionel"|{{flagicon|ARG}} [[Lionel Messi]]
+|Barcelona
+|Espanyol
+|align=center|[http://www.laliga.es/en/live/temporada-2017-2018/laliga-santander/3/barcelona_espanyol 5–0 (H)]
+|9 September 2017
+|align=center|3
+|-
+|data-sort-value="Zaza, Simone"|{{flagicon|ITA}} [[Simone Zaza]]
+|Valencia
+|Málaga
+|align=center|[http://www.laliga.es/en/live/temporada-2017-2018/laliga-santander/5/valencia_malaga 5–0 (H)]
+|19 September 2017
+|align=center|5
+|-
+|data-sort-value="Messi, Lionel"|{{flagicon|ARG}} [[Lionel Messi]]<sup>4</sup>
+|Barcelona
+|Eibar
+|align=center|[http://www.laliga.es/en/live/temporada-2017-2018/laliga-santander/5/barcelona_eibar 6–1 (H)]
+|19 September 2017
+|align=center|5
+|-
+|data-sort-value="Bakambu, Cédric"|{{flagicon|COD}} [[Cédric Bakambu]]
+|Villarreal
+|Eibar
+|align=center|[http://www.laliga.es/en/live/temporada-2017-2018/laliga-santander/7/villarreal_eibar 3–0 (H)]
+|1 October 2017
+|align=center|7
+|-
+|data-sort-value="Aspas, Iago"|{{flagicon|ESP}} [[Iago Aspas]]
+|Celta Vigo
+|Las Palmas
+|align=center|[http://www.laliga.es/en/live/temporada-2017-2018/laliga-santander/8/las-palmas_celta 5–2 (A)]
+|16 October 2017
+|align=center|8
+|-
+|data-sort-value="Ibai"|{{flagicon|ESP}} [[Ibai Gómez]]
+|Alavés
+|Girona
+|align=center|[http://www.laliga.es/en/live/temporada-2017-2018/laliga-santander/14/girona_alaves 3–2 (A)]
+|4 December 2017
+|align=center|14
+|-
+|data-sort-value="Olunga, Michael"|{{flagicon|KEN}} [[Michael Olunga]]
+|Girona
+|Las Palmas
+|align=center|[http://www.laliga.es/en/live/temporada-2017-2018/laliga-santander/19/girona_las-palmas 6–0 (H)]
+|13 January 2018
+|align=center|19
+|-
+|data-sort-value="Ronaldo, Cristiano"|{{flagicon|POR}} [[Cristiano Ronaldo]]
+|Real Madrid
+|Real Sociedad
+|align=center|[http://www.laliga.es/en/live/temporada-2017-2018/laliga-santander/23/real-madrid_real-sociedad 5–2 (H)]
+|10 February 2018
+|align=center|23
+|-
+|data-sort-value="Suárez, Luis"|{{flagicon|URU}} [[Luis Suárez (Uruguayan footballer)|Luis Suárez]]
+|Barcelona
+|Girona
+|align=center|[http://www.laliga.es/en/live/temporada-2017-2018/laliga-santander/25/barcelona_girona 6–1 (H)]
+|24 February 2018
+|align=center|25
+|-
+|data-sort-value="Griezmann, Antoine"|{{flagicon|FRA|1974}} [[Antoine Griezmann]]
+|Atlético Madrid
+|Sevilla
+|align=center|[http://www.laliga.es/en/live/temporada-2017-2018/laliga-santander/25/atletico-madrid_sevilla 5–2 (A)]{{Dead link|date=April 2019 |bot=InternetArchiveBot |fix-attempted=yes }}
+|25 February 2018
+|align=center|25
+|-
+|data-sort-value="Griezmann, Antoine"|{{flagicon|FRA|1974}} [[Antoine Griezmann]]<sup>4</sup>
+|Atlético Madrid
+|Leganés
+|align=center|[http://www.laliga.es/en/live/temporada-2017-2018/laliga-santander/26/atletico_leganes 4–0 (H)]
+|28 February 2018
+|align=center|26
+|-
+|data-sort-value="Ronaldo, Cristiano"|{{flagicon|POR}} [[Cristiano Ronaldo]]<sup>4</sup>
+|Real Madrid
+|Girona
+|align=center|[https://web.archive.org/web/20180322082459/http://www.laliga.es/en/live/temporada-2017-2018/laliga-santander/29/real-madrid_girona 6–3 (H)]
+|18 March 2018
+|align=center|29
+|-
+|data-sort-value="Aspas, Iago"|{{flagicon|ESP}} [[Iago Aspas]]
+|Celta Vigo
+|Sevilla
+|align=center|[http://www.laliga.es/en/live/temporada-2017-2018/laliga-santander/31/celta_sevilla 4–0 (H)]
+|7 April 2018
+|align=center|31
+|-
+|data-sort-value="Messi, Lionel"|{{flagicon|ARG}} [[Lionel Messi]]
+|Barcelona
+|Leganés
+|align=center|[http://www.laliga.es/en/live/temporada-2017-2018/laliga-santander/31/barcelona_leganes 3–1 (H)]
+|7 April 2018
+|align=center|31
+|-
+|data-sort-value="Bacca, Carlos"|{{flagicon|COL}} [[Carlos Bacca]]
+|Villarreal
+|Celta Vigo
+|align=center|[http://www.laliga.es/en/live/temporada-2017-2018/laliga-santander/35/villarreal_celta 4–1 (H)]
+|28 April 2018
+|align=center|35
+|-
+|data-sort-value="Messi, Lionel"|{{flagicon|ARG}} [[Lionel Messi]]
+|Barcelona
+|Deportivo La Coruña
+|align=center|[http://www.laliga.es/en/live/temporada-2017-2018/laliga-santander/35/deportivo_barcelona 4–2 (A)]
+|29 April 2018
+|align=center|35
+|-
+|data-sort-value="Boateng, Emmanuel"|{{flagicon|GHA}} [[Emmanuel Boateng (footballer, born 1996)|Emmanuel Boateng]]
+|Levante
+|Barcelona
+|align=center|[http://www.laliga.es/en/live/temporada-2017-2018/laliga-santander/37/levante_barcelona 5–4 (H)]
+|13 May 2018
+|align=center|37
+|-
+|data-sort-value="Coutinho, Philippe"|{{flagicon|BRA}} [[Philippe Coutinho]]
+|Barcelona
+|Levante
+|align=center|[http://www.laliga.es/en/live/temporada-2017-2018/laliga-santander/37/levante_barcelona 4–5 (A)]
+|13 May 2018
+|align=center|37
+|}
+
+;Note
+<sup>4</sup> Player scored 4 goals; (H) – Home; (A) – Away
+
+===Discipline===
+<ref>{{cite web|url=https://www.foxsports.com/soccer/stats?competition=2&season=20170&category=DISCIPLINE|archive-url=https://web.archive.org/web/20170915165653/http://www.foxsports.com/soccer/stats?competition=2&season=20170&category=DISCIPLINE|url-status=dead|archive-date=15 September 2017|title=2017-18 La Liga Player Discipline Stats {{!}} Yellow Cards|website=Fox Sports|access-date=3 December 2017}}</ref><ref>{{cite web|url=https://www.foxsports.com/soccer/team-stats?competition=2&season=20170&category=standard&sort=7|archive-url=https://web.archive.org/web/20171204061223/https://www.foxsports.com/soccer/team-stats?competition=2&season=20170&category=standard&sort=7|url-status=dead|archive-date=4 December 2017|title=2017-18 La Liga Team Standard Stats|website=Fox Sports|access-date=3 December 2017}}</ref><ref>{{cite web|url=https://www.foxsports.com/soccer/stats?competition=2&season=20170&category=DISCIPLINE&pos=0&team=0&sort=6&sortOrder=0|archive-url=https://web.archive.org/web/20171204061237/https://www.foxsports.com/soccer/stats?competition=2&season=20170&category=DISCIPLINE&pos=0&team=0&sort=6&sortOrder=0|url-status=dead|archive-date=4 December 2017|title=2017-18 La Liga Player Discipline Stats {{!}} Red Cards|website=Fox Sports|access-date=3 December 2017}}</ref><ref>{{cite web|url=https://www.foxsports.com/soccer/team-stats?competition=2&season=20170&category=standard&sort=8|archive-url=https://web.archive.org/web/20180713204913/https://www.foxsports.com/soccer/team-stats?competition=2&season=20170&category=standard&sort=8|url-status=dead|archive-date=13 July 2018|title=2017-18 La Liga Team Standard Stats|website=Fox Sports|access-date=3 December 2017}}</ref>
+
+* Most yellow cards (club): '''134'''
+** Getafe
+* Fewest yellow cards (club): '''62'''
+** Real Sociedad
+* Most yellow cards (player): '''16'''
+** {{flagicon|COL}} [[Jefferson Lerma]] (Levante)
+* Most red cards (club): '''8'''
+** Málaga
+* Fewest red cards (club): '''0'''
+** Athletic Bilbao
+** Girona
+* Most red cards (player): '''2'''
+** {{flagicon|ESP}} [[Jordi Amat (footballer)|Jordi Amat]] (Real Betis)
+** {{flagicon|SRB}} [[Zdravko Kuzmanović]] (Málaga)
+** {{flagicon|ESP}} [[Sergio Ramos]] (Real Madrid)
+** {{flagicon|ESP}} [[Sergi Roberto]] (Barcelona)
+
+===Overall===
+*Most wins - [[FC Barcelona|Barcelona]] (28)
+*Fewest wins - [[UD Las Palmas|Las Palmas]] and [[Málaga CF|Malaga]] (5)
+*Most draws - [[RCD Espanyol|Espanyol]], [[Levante UD|Levante]] and [[Athletic Bilbao|Bilbao]] (13)
+*Fewest draws - [[Deportivo Alavés|Alavés]] (2)
+*Most losses - [[Málaga CF|Malaga]] (28)
+*Fewest losses - [[FC Barcelona|Barcelona]] (1)
+*Most goals scored - [[FC Barcelona|Barcelona]] (99)
+*Fewest goals scored - [[UD Las Palmas|Las Palmas]] and [[Málaga CF|Malaga]] (24)
+*Most goals conceded - [[Deportivo de La Coruña|Deportivo La Coruña]] (76)
+*Fewest goals conceded - [[Atlético Madrid]] (22)
+
+== Average attendances ==
+A match played [[Behind closed doors (sport)|behind closed doors]] is not included.
+{{fb a header}}
+{{fb a2 team|p=1 |s=1248657|h=97939|l=49693|a=69370|pr=77034|nt=3|t=[[FC Barcelona|Barcelona]]}}
+{{fb a2 team|p=2 |s=1247398|h=80737|l=55143|a=65653|pr=68028|t=[[Real Madrid C.F.|Real&nbsp;Madrid]]}}
+{{fb a2 team|p=3 |s=1054190|h=66591|l=35033|a=55484|pr=44671|nt=2|t=[[Atlético Madrid|Atlético&nbsp;Madrid]]}}
+{{fb a2 team|p=4 |s=881198 |h=55453|l=31311|a=46379|pr=32807|t=[[Real Betis]]}}
+{{fb a2 team|p=5 |s=735187 |h=47794|l=27930|a=38694|pr=33949|t=[[Valencia CF|Valencia]]}}
+{{fb a2 team|p=6 |s=710148 |h=45761|l=24587|a=37376|pr=41120|t=[[Athletic Bilbao|Athletic&nbsp;Bilbao]]|}}
+{{fb a2 team|p=7 |s=628281 |h=40385|l=22643|a=33067|pr=32840|t=[[Sevilla FC|Sevilla]]}}
+{{fb a2 team|p=8 |s=392058 |h=27877|l=12904|a=20635|pr=22372|t=[[Deportivo de La Coruña|Deportivo&nbsp;La&nbsp;Coruña]]}}
+{{fb a2 team|p=9 |s=387224 |h=27117|l=10098|a=20380|pr=22138|t=[[Málaga CF|Málaga]]}}
+{{fb a2 team|p=10|s=374299 |h=24675|l=15562|a=19700|pr=21412|t=[[Real Sociedad|Real&nbsp;Sociedad]]}}
+{{fb a2 team|p=11|s=335939 |h=23542|l=12942|a=17681|pr=12115|nt=1|t=[[Levante UD|Levante]]}}
+{{fb a2 team|p=12|s=335309 |h=24836|l=11659|a=17648|pr=20075|t=[[RCD Espanyol|Espanyol]]}}
+{{fb a2 team|p=13|s=317267 |h=21087|l=12398|a=16698|pr=17366|t=[[Villarreal CF|Villarreal]]}}
+{{fb a2 team|p=14|s=309098 |h=20895|l=10840|a=16298|pr=16462|t=[[RC Celta de Vigo|Celta Vigo]]}}
+{{fb a2 team|p=15|s=306535 |h=26163|l=4624 |a=16133|pr=20390|t=[[UD Las Palmas|Las Palmas]]}}
+{{fb a2 team|p=16|s=296123 |h=19840|l=12594|a=15585|pr=15174|t=[[Deportivo Alavés|Alavés]]}}
+{{fb a2 team|p=17|s=194626 |h=13305|l=6392 |a=10243|pr=5481|nt=1|t=[[Girona FC|Girona]]}}
+{{fb a2 team|p=18|s=194375 |h=15350|l=5097 |a=10230|pr=7148|nt=1|t=[[Getafe CF|Getafe]]}}
+{{fb a2 team|p=19|s=177382 |h=11454|l=5970 |a=9336 |pr=9317|t=[[CD Leganés|Leganés]]}}
+{{fb a2 team|p=20|s=101160 |h=6725 |l=4056 |a=5324 |pr=5312|t=[[SD Eibar|Eibar]]}}
+{{fb a footer    |s=10226454|h=97939|l=4056 |a=26983|pr=27641|source=[https://www.worldfootball.net/competition/co97/se23902/attendance/ World Football]|notes=1: Team played last season in Segunda División.<br/>2: Atlético Madrid played the previous season at [[Vicente Calderón Stadium]].<br/>3: [[FC Barcelona|Barcelona]] played its match against [[UD Las Palmas|Las Palmas]] behind closed doors.|date=August 2016}}
+
+== Awards ==
+===Seasonal===
+La Liga's governing body, the [[Liga de Fútbol Profesional]], honoured the competition's best players and coach with the [[La Liga Awards]].<ref>{{cite web |title=Barcelona and Messi win at Marca Awards |website=La Liga News.co.uk |date=19 December 2017 |url=http://www.laliganews.co.uk/8969/spanish-papers-barcelona-messi-win-marca-awards/ |access-date=23 May 2018 |archive-date=24 May 2018 |archive-url=https://web.archive.org/web/20180524073909/http://www.laliganews.co.uk/8969/spanish-papers-barcelona-messi-win-marca-awards/ |url-status=dead }}</ref>
+
+{| class="wikitable"
+|-
+! width="150" | Award
+! Recipient
+|-
+! Best Player
+| {{nowrap|{{flagicon|Argentina}} [[Lionel Messi]]}} ([[FC Barcelona|Barcelona]])
+|-
+! Best Goalkeeper
+| {{flagicon|Slovenia}} [[Jan Oblak]] ([[Atlético Madrid]])
+|-
+! Best Coach
+| {{flagicon|Spain}} [[Marcelino García Toral]] ([[Valencia CF|Valencia]])
+|}
+====Team of the Year====
+{| role="presentation" class="floatright" style="width:180px;"
+|style="text-align:center;"|
+{{Image label begin|image=Soccer Field Transparant.svg|width=175|font-size=80%}}
+{{Image label|x=0.40|y=1.35|scale=175|text={{font color|Red|Oblak}}}}
+{{Image label|x=0.11|y=1.00|scale=175|text={{font color|#004D98|Sergi Roberto}}}}
+{{Image label|x=0.39|y=1.13|scale=175|text={{font color|#004D98|Umtiti}}}}
+{{Image label|x=0.61|y=1.13|scale=175|text={{font color|Green|Bartra}}}}
+{{Image label|x=0.89|y=1.00|scale=175|text={{font color|#004D98|Alba}}}}
+{{Image label|x=0.25|y=0.70|scale=175|text={{font color|Orange|Parejo}}}}
+{{Image label|x=0.50|y=0.70|scale=175|text={{font color|#004D98|Rakitić}}}}
+{{Image label|x=0.75|y=0.70|scale=175|text={{font color|White|Isco}}}}
+{{Image label|x=0.25|y=0.31|scale=175|text={{font color|SkyBlue|Aspas}}}}
+{{Image label|x=0.50|y=0.31|scale=175|text={{font color|White|Ronaldo}}}}
+{{Image label|x=0.75|y=0.31|scale=175|text={{font color|#004D98|Messi}}}}
+{{Image label end}}
+|}
+{| class="wikitable" style="text-align:center"
+|-
+! colspan="12" |Team of the Year<ref>{{cite web |title=Equipo de la Liga 2017/18 |url=https://es.uefa.com/news-media/news/0239-0f8e52c9f028-f9dcf6e41e61-1000--equipo-de-la-liga-2017-18/ |publisher=UEFA.com |date=21 May 2018 |access-date=22 August 2026}}</ref>
+|-
+! Goalkeeper
+| colspan="12" | {{flagicon|Slovenia}} [[Jan Oblak]] (Atlético Madrid)
+|-
+! Defenders
+| colspan="3" | {{flagicon|Spain}} [[Sergi Roberto]] (Barcelona)
+| colspan="3" | {{flagicon|France}} [[Samuel Umtiti]] (Barcelona)
+| colspan="3" | {{flagicon|Spain}} [[Marc Bartra]] (Real Betis)
+| colspan="3" | {{flagicon|Spain}} [[Jordi Alba]] (Barcelona)
+|-
+! Midfielders
+| colspan="4" | {{flagicon|Spain}} [[Dani Parejo]] (Valencia)
+| colspan="4" | {{flagicon|Croatia}} [[Ivan Rakitić]] (Barcelona)
+| colspan="4" | {{flagicon|Spain}} [[Isco]] (Real Madrid)
+|-
+! Forwards
+| colspan="4" | {{flagicon|Spain}} [[Iago Aspas]] (Celta Vigo)
+| colspan="4" | {{flagicon|Portugal}} [[Cristiano Ronaldo]] (Real Madrid)
+| colspan="4" | {{flagicon|Argentina}} [[Lionel Messi]] (Barcelona)
+|}
+
+=== Monthly ===
+
+{| class="wikitable"
+|-
+!rowspan="2"|Month
+!colspan="2"|[[La Liga Player of the Month|Player of the Month]]
+!rowspan="2"|Reference
+|-
+!Player
+!Club
+|-
+|September
+|{{flagicon|ITA}} [[Simone Zaza]]
+|Valencia
+|align=center|<ref>{{Cite news|url=http://www.laliga.es/en/news/simone-zaza-named-laliga-santander-player-of-the-month-for-september|title=Simone Zaza named LaLiga Santander Player of the Month for September|last=España|first=Madrid|work=Liga de Fútbol Profesional|access-date=21 October 2017|language=en|archive-url=https://web.archive.org/web/20180713202300/http://www.laliga.es/en/news/simone-zaza-named-laliga-santander-player-of-the-month-for-september|archive-date=13 July 2018|url-status=dead}}</ref>
+|-
+|October
+|{{flagicon|COD}} [[Cédric Bakambu]]
+|Villarreal
+|align=center|<ref>{{Cite news|url=http://www.laliga.es/en/news/cedric-bakambu-named-laliga-santander-player-of-the-month-for-october|title=Cedric Bakambu named LaLiga Santander Player of the Month for October|work=Liga de Fútbol Profesional|access-date=22 November 2017|date=22 November 2017|language=en|archive-url=https://web.archive.org/web/20180713202203/http://www.laliga.es/en/news/cedric-bakambu-named-laliga-santander-player-of-the-month-for-october|archive-date=13 July 2018|url-status=dead}}</ref>
+|-
+|November
+|{{flagicon|ESP}} [[Iago Aspas]]
+|Celta Vigo
+|align=center|<ref>{{Cite news|url=http://www.laliga.es/en/news/iago-aspas-named-laliga-santander-player-of-the-month-for-november|title=Iago Aspas named LaLiga Santander Player of the Month for November|work=Liga de Fútbol Profesional|access-date=15 December 2017|date=15 December 2017|language=en|archive-url=https://web.archive.org/web/20180713204751/http://www.laliga.es/en/news/iago-aspas-named-laliga-santander-player-of-the-month-for-november|archive-date=13 July 2018|url-status=dead}}</ref>
+|-
+|December
+|{{flagicon|URU}} [[Luis Suárez (Uruguayan footballer)|Luis Suárez]]
+|Barcelona
+|align=center|<ref>{{Cite news|url=http://www.laliga.es/en/news/luis-suarez-named-laliga-santander-player-of-the-month-for-december|title=Luis Suárez named LaLiga Santander Player of the Month for December|work=Liga de Fútbol Profesional|access-date=24 January 2018|date=24 January 2018|language=en|archive-url=https://web.archive.org/web/20180621170711/http://www.laliga.es/en/news/luis-suarez-named-laliga-santander-player-of-the-month-for-december|archive-date=21 June 2018|url-status=dead}}</ref>
+|-
+|January
+|{{flagicon|ESP}} [[Aritz Aduriz]]
+|Athletic Bilbao
+|align=center|<ref>{{Cite news|url=http://www.laliga.es/en/news/aritz-aduriz-named-laliga-santander-player-of-the-month-for-january|title=Aritz Aduriz named LaLiga Santander Player of the Month for January|work=Liga de Fútbol Profesional|access-date=9 February 2018|date=7 February 2018|language=en|archive-url=https://web.archive.org/web/20180713204837/http://www.laliga.es/en/news/aritz-aduriz-named-laliga-santander-player-of-the-month-for-january|archive-date=13 July 2018|url-status=dead}}</ref>
+|-
+|February
+|{{flagicon|FRA|1974}} [[Antoine Griezmann]]
+|Atlético Madrid
+|align=center|<ref>{{cite web|url=http://www.laliga.es/en/news/antoine-griezmann-named-laliga-santander-player-of-the-month-for-february|publisher=La Liga|date=8 March 2018|title=Antoine Griezmann named LaLiga Santander Player of the Month for February|access-date=5 May 2018|archive-url=https://web.archive.org/web/20180502182357/http://www.laliga.es/en/news/antoine-griezmann-named-laliga-santander-player-of-the-month-for-february|archive-date=2 May 2018|url-status=dead}}</ref>
+|-
+|March
+|{{flagicon|ESP}} [[Rodrigo (footballer, born 1991)|Rodrigo]]
+|Valencia
+|align=center|<ref>{{cite web|url=http://www.laliga.es/en/news/rodrigo-named-laliga-santander-player-of-the-month-for-march|publisher=La Liga|access-date=19 April 2018|title=Rodrigo named LaLiga Santander Player of the Month for March|date=16 April 2018|archive-url=https://web.archive.org/web/20180418161941/http://www.laliga.es/en/news/rodrigo-named-laliga-santander-player-of-the-month-for-march|archive-date=18 April 2018|url-status=dead}}</ref>
+|-
+|April
+|{{flagicon|ARG}} [[Lionel Messi]]
+|Barcelona
+|align=center|<ref>{{Cite web|url=http://www.laliga.es/en/news/lionel-messi-named-laliga-santander-player-of-the-month-for-april-1|title=Lionel Messi named LaLiga Santander Player of the Month for April {{!}} News {{!}} Liga de Fútbol Profesional 2018|last=España|first=Madrid|website=www.laliga.es|language=en|access-date=2018-05-17|archive-url=https://web.archive.org/web/20180525190848/http://www.laliga.es/en/news/lionel-messi-named-laliga-santander-player-of-the-month-for-april-1|archive-date=25 May 2018|url-status=dead}}</ref>
+|}
+
+== Notes ==
+{{reflist|group=note}}
+
+==References==
+{{Reflist}}
+
+==External links==
+*{{Official website|http://www.laliga.es/en}}
+*[http://www.futbolclubeuropa.com/Laliga-2017-2018 LaLiga 2017-2018] {{Webarchive|url=https://web.archive.org/web/20210120073550/http://www.futbolclubeuropa.com/Laliga-2017-2018 |date=20 January 2021 }} Estadísticas, noticias, informaciones sobre el fútbol en España
+
+{{La Liga seasons}}
+{{2017–18 in Spanish football}}
+{{2017–18 in European football (UEFA)}}
+
+{{DEFAULTSORT:La Liga}}
+[[Category:2017–18 La Liga| ]]
+[[Category:La Liga seasons|2017–18]]
+[[Category:2017–18 in Spanish men's football leagues|1]]
+[[Category:2017–18 in European men's top-tier association football leagues|Spain]]

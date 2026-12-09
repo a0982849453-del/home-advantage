@@ -1,0 +1,49 @@
+# 02 沒有觀眾，主場優勢還在嗎？
+
+資料來源：[football-data.co.uk](https://www.football-data.co.uk/)（五大聯賽，2017/18–2023/24）
+
+線上總結網頁：https://a0982849453-del.github.io/home-advantage/
+
+## 執行順序
+
+```powershell
+python scripts/download.py       # 下載並合併 CSV（有快取：data/raw 已有的檔案不會重抓）
+python scripts/analyze.py        # 依 config/periods.csv 分期，輸出表格與圖
+python scripts/verify_sample.py  # 每個聯賽抽 10 場，與維基百科比對比分
+python scripts/regression.py     # 延伸挑戰：控制球隊強弱的迴歸
+python scripts/build_page.py     # 把結果做成一頁網頁 output/summary.html
+python scripts/make_pdf.py       # 用 Edge 產生兩份 PDF：A4 一頁版、A4 彩色版
+python scripts/check_counts.py   # 筆數檢查（Hook 會自動執行）
+```
+
+## 檔案
+
+| 檔案 | 內容 |
+|---|---|
+| `config/periods.csv` | 各聯賽疫情前、空場、部分觀眾、觀眾回歸的起訖日、出處連結；`human_checked` 欄位留給你逐一查證後填寫 |
+| `output/home_advantage_table.csv` | 分期、分聯賽的指標表（n、主場勝率與 Wilson 95% CI、進球差、黃牌差、犯規差、射門差與 95% CI） |
+| `output/fig_*.png` | 主場勝率、進球差、黃牌差、犯規差圖 |
+| `output/verification_sample.csv` | 50 場抽查結果，附可點擊的維基百科連結 |
+| `output/regression.csv` | 控制球隊每季實力後的空場效果 |
+| `output/summary.md` | 給球迷團體的一頁摘要 |
+| `output/summary.html` | 同一份摘要的網頁版，圖表與數字由 `build_page.py` 從結果檔產生 |
+| `output/summary.pdf` | A4 一頁版（白底黑字、精簡說明），適合列印或繳交 |
+| `output/summary_A4_color.pdf` | A4 彩色版（和網頁一樣的配色與完整內容，3 頁） |
+| `output/簡報_橫式.pdf` | 上台報告用的 6 頁橫式簡報（16:9） |
+| `output/口頭報告逐字稿.md` | 配合 6 頁簡報的逐字稿：完整版、三分鐘重點版、問答準備 |
+
+## 還需要你親自做的事（AI 不能代勞）
+
+1. **逐一點開 `config/periods.csv` 的出處連結**，確認日期和頁面內容相符，再在 `human_checked` 欄填上你的名字和日期。AI 已在 2026-12-09 用網路搜尋核對過每一列，但出處要由你負責。
+2. **自己抽幾場看黃牌數**：比分已和維基百科比對過，但黃牌、犯規沒有獨立來源核對。建議到聯盟官網的比賽頁抽 5 場核對。
+3. 改了 `periods.csv` 之後，依序重跑 `analyze.py` 和 `regression.py`，再更新 `summary.md` 裡的數字。
+
+## Hook（CH6）
+
+`.claude/settings.json` 設定了 PostToolUse Hook：Claude Code 每跑完一個指令，就自動執行 `scripts/check_counts.py`，檢查以下三件事：
+
+- 每個聯賽每一季的場數是否等於隊數 ×（隊數 − 1）（2019/20 法甲停賽，只有 279 場，例外處理）
+- 資料中沒有重複的比賽
+- 結果表中的 n 加總，是否等於分期後的資料筆數
+
+不符時 exit 2，Claude 會收到錯誤訊息。在這個資料夾開啟 Claude Code，Hook 就會生效。

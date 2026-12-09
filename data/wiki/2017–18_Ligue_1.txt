@@ -1,0 +1,1225 @@
+{{Short description|80th season of top-tier French football}}
+{{about|French football|other countries|2017–18 Ligue 1 (Ivory Coast)|and|2017–18 Ligue 1 (Niger)}}
+{{Infobox football league season
+|season             = [[2017–18 in French football|2017–18]]
+|dates              = 4 August 2017 – 19 May 2018
+|competition        = [[Ligue 1]]
+|winners            = [[Paris Saint-Germain F.C.|Paris Saint-Germain]]<br>7th Ligue 1 title<br>7th [[List of French football champions|French title]]
+|relegated          = [[Troyes AC|Troyes]]<br>[[FC Metz|Metz]]
+|continentalcup1    = [[2018–19 UEFA Champions League|Champions League]]
+|continentalcup1 qualifiers = [[Paris Saint-Germain F.C.|Paris Saint-Germain]]<br>[[AS Monaco FC|Monaco]]<br>[[Olympique Lyonnais|Lyon]]
+|continentalcup2    = [[2018–19 UEFA Europa League|Europa League]]
+|continentalcup2 qualifiers = [[Olympique de Marseille|Marseille]]<br>[[Stade Rennais F.C.|Rennes]]<br>[[FC Girondins de Bordeaux|Bordeaux]]
+|matches            = 380
+|total goals        = 1033
+|league topscorer   = [[Edinson Cavani]]<br><small>(28 goals)</small><ref name = "goalscorers">{{cite web |url=https://www.ligue1.com/ranking/scorers?seasonId=2016-2017&StatsActiveTab=0 |title=French Ligue 1 Statistics |publisher=Ligue1.com |access-date=26 December 2022}}</ref>
+|biggest home win   = {{nowrap|[[Paris Saint-Germain F.C.|Paris Saint-Germain]] 8–0 [[Dijon FCO|Dijon]]}}<br>(<small>17 January 2018</small>)
+|biggest away win   = [[Troyes AC|Troyes]] 0–5 [[Olympique Lyonnais|Lyon]]<br>(<small>22 October 2017</small>)<br>[[Angers SCO|Angers]] 0–5 [[Paris Saint-Germain F.C.|Paris Saint-Germain]]<br>(<small>4 November 2017</small>)<br>[[AS Saint-Étienne|Saint-Étienne]] 0–5 [[Olympique Lyonnais|Lyon]]<br>(<small>5 November 2017</small>)<br>[[OGC Nice|Nice]] 0–5 [[Olympique Lyonnais|Lyon]]<br>(<small>26 November 2017</small>)<br>[[FC Metz|Metz]] 0–5 [[Olympique Lyonnais|Lyon]]<br>(<small>8 April 2018</small>)
+|highest scoring    = [[Olympique de Marseille|Marseille]] 6–3 [[FC Metz|Metz]]<br>(<small>2 February 2018</small>)
+|longest wins       = 9 matches<ref name = "espnfc">{{cite web |url=http://www.espnfc.com/french-ligue-1/9/statistics/performance?season=2017&seasonType=1 |title=French Ligue 1 Statistics – ESPN FC |publisher=espnfc.com |access-date=4 August 2017}}</ref><br>[[Paris Saint-Germain F.C.|Paris Saint-Germain]]
+|longest unbeaten   = 17 matches<ref name ="espnfc"/><br>[[AS Monaco FC|Monaco]]
+|longest winless    = 11 matches<ref name ="espnfc"/><br>[[Lille OSC|Lille]]<br>[[FC Metz|Metz]]<br>[[RC Strasbourg Alsace|Strasbourg]]
+|longest losses     = 6 matches<ref name ="espnfc"/><br>[[FC Metz|Metz]]
+|highest attendance = 60,410<ref name="ligue1.com">{{cite web|url=http://www.ligue1.com/ligue1/affluences/journee#%3Cbr%3E|title=Ligue1.com - French Football League - Ligue 1 Conforama - Attendances|website=www.ligue1.com|access-date=7 August 2017|archive-url=https://web.archive.org/web/20190401093505/https://www.ligue1.com/ligue1/affluences/journee#%3Cbr%3E|archive-date=1 April 2019|url-status=dead}}</ref><br>[[Olympique de Marseille|Marseille]] 2–2 [[Paris Saint-Germain F.C.|Paris Saint-Germain]]<br>(<small>22 October 2017</small>)
+|lowest attendance  = 6,333<ref name="ligue1.com"/><br>[[AS Monaco FC|Monaco]] 3–1 [[FC Metz|Metz]]<br>(<small>21 January 2018</small>)
+|attendance         = 8,559,659<ref name="ReferenceA">{{cite web|url=http://www.ligue1.com/ligue1/affluences/journee|title=Ligue1.com - French Football League - Ligue 1 Conforama - Attendances|website=www.ligue1.com|access-date=7 August 2017|archive-url=https://web.archive.org/web/20190401093505/https://www.ligue1.com/ligue1/affluences/journee|archive-date=1 April 2019|url-status=dead}}</ref>
+|average attendance = 22,585<ref name="ReferenceA"/>
+|prevseason         = [[2016–17 Ligue 1|2016–17]]
+|nextseason         = [[2018–19 Ligue 1|2018–19]]
+}}
+The '''2017–18 Ligue 1''' season, also known as '''Ligue 1 [[Conforama]]''' for sponsorship reasons, was the 80th season since its establishment. The season started on 4 August 2017 and ended on 19 May 2018.<ref>{{cite web|url=http://www.lfp.fr/ligue1/calendrier_resultat|title=Calendrier/Résultats|website=lfp.fr|access-date=15 July 2017}}</ref> [[AS Monaco FC|Monaco]] were the defending champions.
+
+On 15 April, [[Paris Saint-Germain F.C.|Paris Saint-Germain]] won their seventh Ligue 1 title with five games to spare following a 7–1 victory over Monaco.<ref>{{cite web|url=https://www.bbc.com/sport/football/43776650|title = PSG 7 Monaco 1|date=15 April 2018|work=BBC Sport|access-date=16 April 2018}}</ref>
+
+==Teams==
+
+Twenty teams competed in the league, with three promoted teams from [[2016–17 Ligue 2|Ligue 2]]: [[Racing Club de Strasbourg Alsace|Strasbourg]] ([[2016–17 Ligue 2|Ligue 2]] champions, after a nine-year absence), [[Amiens SC|Amiens]] ([[2016–17 Ligue 2|Ligue 2]] runner-up, their first ever Ligue 1) and [[Troyes AC|Troyes]] (winner of the relegation play-off against [[FC Lorient|Lorient]], with immediate return), replacing the three relegated teams from the [[2016–17 Ligue 1]] season: [[SC Bastia|Bastia]] (finished 20th, after five years), [[AS Nancy|Nancy]] (finished 19th, with immediate return) and [[FC Lorient|Lorient]] (lost the relegation play-off against [[Troyes AC|Troyes]], after 11 years). This season was also the first since the [[2010–11 Ligue 1|2010-11 season]] to not feature a team from the island of [[Corsica]].
+
+=== Stadia and locations ===
+
+{{Location map+ |France |width=400|float=left |caption=Location of teams in '''2017–18 Ligue 1''' |places=
+{{Location map~ |France |lat=49.894    |long=2.263     |label=<small>[[Amiens SC|Amiens]]</small>|position=right}}
+{{Location map~ |France |lat=47.460427 |long=-0.530804 |label=<small>[[Angers SCO|Angers]]</small>|position=right}}
+{{Location map~ |France |lat=44.896944 |long=-0.563333 |label=<small>[[FC Girondins de Bordeaux|Bordeaux]]</small>|position=left}}
+{{Location map~ |France |lat=49.179461 |long=-0.396767 |label=<small>[[Stade Malherbe Caen|SMC]]</small>|position=top}}
+{{Location map~ |France |lat=47.2906   |long=5.0428    |label=<small>[[Dijon FCO|Dijon]]</small>|position=left}} 
+{{Location map~ |France |lat=48.566186 |long=-3.164706 |label=<small>[[En Avant de Guingamp|Guingamp]]</small>|position=top}}
+{{Location map~ |France |lat=50.621137 |long=3.157519  |label=<small>[[Lille OSC|Lille]]</small>|position=right}}
+{{Location map~ |France |lat=45.723778 |long=4.93225   |label=<small>[[Olympique Lyonnais|Lyon]]</small>|position=top}}
+{{Location map~ |France |lat=43.269806 |long=5.395922  |label=<small>[[Olympique de Marseille|Marseille]]</small>|position=bottom}}
+{{Location map~ |France |lat=49.0713   |long=6.1040    |label=<small>[[FC Metz|Metz]]</small> |position=left}}
+{{Location map~ |France |lat=43.727606 |long=7.415614  |label=<small>[[AS Monaco FC|Monaco]]</small> |position=right}}
+{{Location map~ |France |lat=43.61194  |long=3.97722   |label=<small>[[Montpellier HSC|Montpellier]]</small>|position=top}}
+{{Location map~ |France |lat=47.255631 |long=-1.525375 |label=<small>[[FC Nantes|Nantes]]</small>|position=bottom}}
+{{Location map~ |France |lat=43.673328 |long=7.258756  |label=<small>[[OGC Nice|Nice]]</small>|position=left}}
+{{Location map~ |France |lat=48.841422 |long=2.393053  |label=<small>[[Paris Saint-Germain F.C.|PSG]]</small>|position=left}}
+{{Location map~ |France |lat=48.1147   |long=-1.6794   |label=<small>[[Stade Rennais F.C.|Rennes]]</small>|position=right}}
+{{Location map~ |France |lat=45.460767 |long=4.490117  |label=<small>[[AS Saint-Étienne|St-Étienne]]</small>|position=left}}
+{{Location map~ |France |lat=48.58     |long=7.75      |label=<small>[[Racing Club de Strasbourg Alsace|Strasbourg]]</small>|position=bottom}}
+{{Location map~ |France |lat=43.583314 |long=1.434047  |label=<small>[[Toulouse FC|Toulouse]]</small>|position=bottom}}
+{{Location map~ |France |lat=48.307561 |long=4.098458  |label=<small>[[Troyes AC|Troyes]]</small>|position=bottom}}
+}}
+
+{| class="wikitable sortable"
+! Club
+! Location
+! Venue
+! Capacity
+|-
+|{{sort|Amiens|[[Amiens SC|Amiens]]}}
+|[[Amiens]]
+|[[Stade de la Licorne]]
+| align="center" | 12,097
+|-
+|{{sort|Angers|[[Angers SCO|Angers]]}}
+|[[Angers]]
+|[[Stade Raymond Kopa]]
+| align="center" | 17,835
+|-
+|{{sort|Bordeaux|[[FC Girondins de Bordeaux|Bordeaux]]}}
+|[[Bordeaux]]
+|[[Matmut Atlantique]]
+| align="center" | 42,115
+|-
+|{{sort|Caen|[[Stade Malherbe Caen|Caen]]}}
+|[[Caen]]
+|[[Stade Michel d'Ornano]]
+| align="center" | 20,453
+|-
+|{{sort|Dijon|[[Dijon FCO|Dijon]]}}
+|[[Dijon]]
+|[[Stade Gaston Gérard]]
+| align="center" | 18,376
+|-
+|{{sort|Guingamp|[[En Avant de Guingamp|Guingamp]]}}
+|[[Guingamp]]
+|[[Stade du Roudourou]]
+| align="center" | 18,378
+|-
+|{{sort|Lille|[[Lille OSC|Lille]]}}
+|[[Villeneuve-d'Ascq]] 
+|[[Stade Pierre-Mauroy]]
+| align="center" | 50,157
+|-
+|{{sort|Lyon|[[Olympique Lyonnais|Lyon]]}}
+|[[Décines-Charpieu]]
+|[[Parc Olympique Lyonnais|Groupama Stadium]]
+| align="center" | 59,186
+|-
+|{{sort|Marseille|[[Olympique de Marseille|Marseille]]}}
+|[[Marseille]]
+|[[Stade Vélodrome|Orange Vélodrome]]
+| align="center" | 67,394
+|-
+|{{sort|Metz|[[FC Metz|Metz]]}}
+|[[Metz]]
+|[[Stade Saint-Symphorien]]
+| align="center" | 25,636
+|-
+|{{sort|Monaco|[[AS Monaco FC|Monaco]]}}
+|{{flagicon|Monaco}} [[Monaco]]
+|[[Stade Louis II]]
+| align="center" | 18,523 
+|-
+|{{sort|Montpellier|[[Montpellier HSC|Montpellier]]}}
+|[[Montpellier]]
+|[[Stade de la Mosson]]
+| align="center" | 32,939
+|-
+|{{sort|Nantes|[[FC Nantes|Nantes]]}}
+|[[Nantes]]
+|[[Stade de la Beaujoire]]
+| align="center" | 37,473
+|-
+|{{sort|Nice|[[OGC Nice|Nice]]}}
+|[[Nice]]
+|[[Allianz Riviera]]
+| align="center" | 35,624
+|-
+|{{sort|Paris Saint-Germain|[[Paris Saint-Germain F.C.|Paris Saint-Germain]]}}
+|[[Paris]]
+|[[Parc des Princes]]
+| align="center" | 48,583
+|-
+|{{sort|Stade Rennais|[[Stade Rennais F.C.|Rennes]]}}
+|[[Rennes]]
+|[[Roazhon Park]]
+| align="center" | 29,778
+|-
+|{{sort|Saint-Étienne|[[AS Saint-Étienne|Saint-Étienne]]}}
+|[[Saint-Étienne]]
+|[[Stade Geoffroy-Guichard]]
+| align="center" | 41,965
+|-
+|{{sort|Strasbourg|[[Racing Club de Strasbourg Alsace|Strasbourg]]}}
+|[[Strasbourg]]
+|[[Stade de la Meinau]]
+| align="center" | 29,230
+|-
+|{{sort|Toulouse|[[Toulouse FC|Toulouse]]}}
+|[[Toulouse]]
+|[[Stadium Municipal]]
+| align="center" | 33,150
+|-
+|{{sort|Troyes|[[Troyes AC|Troyes]]}}
+|[[Troyes]]
+|[[Stade de l'Aube]]
+| align="center" | 20,420
+|}
+{{clear}}
+
+=== Personnel and kits ===
+{| class="wikitable sortable" style="text-align: left;"
+! Team
+! Manager
+! Captain
+! Kit manufacturer
+! Shirt sponsors (front)
+!Shirt sponsors (back)
+!Shirt sponsors (sleeve)
+!Shorts sponsors
+!Socks sponsors
+|-
+|[[SC Amiens|Amiens]]
+|{{flagicon|FRA}} [[:fr:Christophe Pélissier|Christophe Pélissier]]
+|{{flagicon|FRA}} {{sortname|Thomas|Monconduit}}   
+|[[Adidas]]
+|[[Intersport]], No Publik, CG2I
+|IGOL Lubrifiants
+|Teddy Smith
+|[[Communauté d'agglomération Amiens Métropole|Amiens Métropole]]
+|''None''
+|-
+| [[Angers SCO|Angers]]
+| {{flagicon|FRA}} {{sortname|Stéphane|Moulin}}
+| {{flagicon|CIV}} {{sortname|Ismaël|Traoré}}  
+| [[Kappa (company)|Kappa]]
+| [[Scania AB|Scania]] (H)/Le Gaulois (A), L'Atoll Angers, Brioche Pasquier, [[Système U]], [[Angers]]
+|La Boucherie
+|Algimouss
+|[[Winamax]]
+|''None''
+|-
+| [[FC Girondins de Bordeaux|Bordeaux]]
+| {{flagicon|URU}} {{sortname|Gus|Poyet}}
+| {{flagicon|CZE}} {{sortname|Jaroslav|Plašil}}  
+| [[Puma SE|Puma]]
+| Groupe Sweetcom (H)/Bistro Régent (A)/[[Winamax]] (3), Avenue de la Glisse/[[Intersport]]
+|Bistro Régent (H)/Groupe Sweetcom (A)
+|Wiśniowski
+|[[Winamax]], Pitaya Thai
+|''None''
+|-
+| [[SM Caen|Caen]]
+| {{flagicon|FRA}} {{sortname|Patrice|Garande}}
+| {{flagicon|FRA}} {{sortname|Julien|Féret}} 
+| [[Umbro]]
+| Campagne de France (H)/Maisons France Confort (A & 3), Künkel, Groupe IDEC 
+|SOS Malus
+|Alticap
+|Petit Forestier
+|''None''
+|-
+| [[Dijon FCO|Dijon]]
+| {{flagicon|FRA}} {{sortname|Olivier|Dall'Oglio}}
+| {{flagicon|FRA}} {{sortname|Cédric|Varrault}}   
+| [[Lotto Sport Italia|Lotto]]
+| Groupe Roger Martin (H)/[[Suez (company, 2015)|Suez]] (A & 3), Incendie Protection Sécurité, DVF Group, [[Dijon Métropole]] (H)/Groupe Roger Martin (A) 
+|DORAS
+|Leader Interim, Auteur des Williams, Coup d'Pouce
+|[[Engie]], [[Dalkia]]
+|[[Groupe Caisse d'Épargne|Caisse d'Épargne]]
+|-
+| [[En Avant de Guingamp|Guingamp]]
+| {{flagicon|New Caledonia|football}} [[Antoine Kombouaré]] 
+| {{flagicon|FRA}} {{sortname|Jimmy|Briand}} 
+| [[Patrick (shoe company)|Patrick]]
+| Servagroupe, Société ADS, [[Breizh Cola]]
+|Rapidoprêt
+|Union d'Experts
+|Cre'actuel
+|''None''
+|-
+| [[Lille OSC|Lille]]
+| {{flagicon|FRA}} {{sortname|Christophe|Galtier}}
+| {{flagicon|CMR}} {{sortname|Ibrahim|Amadou}}
+| [[New Balance]]
+| [[:fr:Groupe Partouche|Partouche]]
+|''None''
+|Boulanger
+|No Publik
+|''None''
+|-
+| [[Olympique Lyonnais|Lyon]]
+| {{flagicon|FRA}} {{sortname|Bruno|Génésio}}
+| {{flagicon|FRA}} {{sortname|Nabil|Fekir}}
+| Adidas
+| [[Hyundai Motor Company|Hyundai]]/[[Hyundai Kona]]/[[Veolia]] (in UEFA matches), [[Groupama]], MDA Electroménager
+|ALILA Promoteur
+|ALILA Promoteur/Sport dans la Ville
+|[[Intermarché]]
+|''None''
+|-
+| [[Olympique de Marseille|Marseille]]
+| {{flagicon|FRA}} {{sortname|Rudi|Garcia}}
+| {{flagicon|FRA}} {{sortname|Dimitri|Payet}}
+| Adidas
+| [[Orange S.A.|Orange]]
+|Boulanger
+|Mutuelles du Soleil
+|[[Winamax]]
+|''None''
+|-
+| [[FC Metz|Metz]]
+| {{flagicon|FRA}} {{sortname|Frédéric|Hantz}} 
+| {{flagicon|SRB}} {{sortname|Milan|Biševac}}
+| [[Nike, Inc.|Nike]]
+| Car Avenue, [[Moselle (department)|Moselle]], Société Parisienne pour l'Industrie Électrique, Inter-Conseil Intérim
+|[[Bigben Interactive]]
+|''None''
+|[[E.Leclerc|E.Leclerc Moselle]]
+|''None''
+|-
+| [[AS Monaco FC|Monaco]]
+| {{flagicon|POR}} {{sortname|Leonardo|Jardim}}
+| {{flagicon|COL}} {{sortname|Radamel|Falcao}}
+| Nike
+| Fedcom
+|''None''
+|Triangle Intérim
+|Orezza
+|''None''
+|-
+| [[Montpellier HSC|Montpellier]]
+| {{flagicon|ARM}} [[Michel Der Zakarian]]
+| {{flagicon|BRA}} {{sortname|Vitorino|Hilton}}
+| Nike
+| [[Sud de France]], Dyneff Gaz, [[Montpellier Méditerranée Métropole|Montpellier Métropole]], Mutuelles du Soleil
+|IDEC Sport
+|FAUN-Environnement
+|[[Système U]], Groupe Ilios
+|''None''
+|-
+| [[FC Nantes|Nantes]]
+| {{flagicon|ITA}} {{sortname|Claudio|Ranieri}}
+| {{flagicon|FRA}} [[Léo Dubois]]
+| Umbro
+| Synergie, Manitou, Proginov
+|Anvolia
+|LNA Santé
+|[[Winamax]], Flamino
+|''None''
+|-
+| [[OGC Nice|Nice]]
+| {{flagicon|SUI}} {{sortname|Lucien|Favre}} 
+| {{flagicon|BRA}} [[Dante (footballer)|Dante]]   
+| [[Macron (sportswear)|Macron]]
+| Mutuelles du Soleil/[[7 Days Inn|7天酒店]] (in UEFA matches), [[Nice|Ville de Nice]], [[Métropole Nice Côte d'Azur]]
+|Ubaldi.com
+|[[7 Days Inn|7天酒店]]
+|[[Winamax]]
+|''None''
+|-
+| [[Paris Saint-Germain F.C.|Paris Saint-Germain]]
+| {{flagicon|ESP}} {{sortname|Unai|Emery}}
+| {{flagicon|BRA}} {{sortname|Thiago|Silva}}
+| [[Nike, Inc.|Nike]]
+| [[Emirates (airline)|Fly Emirates]]
+|[[Ooredoo]]
+|[[QNB Group|QNB]]
+|''None''
+|''None''
+|-
+| [[Stade Rennais F.C.|Rennes]]
+| {{flagicon|FRA}} {{sortname|Sabri|Lamouchi}}  
+| {{flagicon|FRA}} {{sortname|Romain|Danzé}}
+| Puma
+| Samsic, Del Arte, Armor-Lux, Association ELA
+|Blot Immobilier
+|[[Rennes|rennes.fr]]
+|Convivio
+|''None''
+|-
+| [[AS Saint-Étienne|Saint-Étienne]]
+| {{flagicon|FRA}} {{sortname|Jean-Louis|Gasset}} 
+| {{flagicon|FRA}} {{sortname|Loïc|Perrin}} 
+| [[Le Coq Sportif]]
+| EoviMcd Mutuelle, [[Loire (department)|Loire]], NetBet
+|Groupe Sweetcom
+|MARKAL
+|Desjoyaux Piscines
+|''None''
+|-
+| [[Racing Club de Strasbourg Alsace|Strasbourg]]
+| {{flagicon|FRA}} {{sortname|Thierry|Laurey}}  
+| {{flagicon|FRA}} {{sortname|Ernest|Seka}}
+| [[Hummel International|Hummel]]
+| ÉS Énergies (H)/[[CroisiEurope]] (A & 3), Hager, Pierre Schmidt (H)/Stoeffler (A) 
+|[[CroisiEurope]] (H)/ÉS Énergies (A)
+|[[Würth]]
+|Severin France, [[Eurométropole de Strasbourg]]
+|''None''
+|-
+| [[Toulouse FC|Toulouse]]
+| {{flagicon|FRA}} {{sortname|Mickaël|Debève}}
+| {{flagicon|FRA}} {{sortname|Christopher|Jullien}}
+| [[Joma]]
+| Triangle Intérim, LP Promotion
+|Newrest
+|Prévoir Assurances
+|[[Toulouse Métropole|Mairie de Toulouse]], [[Haute-Garonne|Conseil départemental de la Haute-Garonne]]
+|''None''
+|-
+| [[Troyes AC|Troyes]]
+| {{flagicon|FRA}} {{sortname|Jean-Louis|Garcia}}
+| {{flagicon|FRA}} {{sortname|Benjamin|Nivet}}
+| Kappa
+| Babeau Seguin, norelem, [[Les Mousquetaires]], Festilight
+|Premium Automobiles Troyes
+|''None''
+|[[Troyes]], Piscines Dugain
+|PiLeJe
+|}
+
+===Managerial changes===
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing manager
+!Manner of departure
+!Date of vacancy
+!Position in table
+!Incoming manager
+!Date of appointment
+|-
+| [[AS Saint-Étienne|Saint-Étienne]]
+| {{flagicon|FRA}} {{sort|name|[[Christophe Galtier]]}}
+| rowspan=1 | Resigned
+| 20 May 2017<ref>{{cite news |title=Christophe Galtier va quitter Saint-Etienne à la fin de la saison |url=https://www.lequipe.fr/Football/Actualites/Christophe-galtier-va-quitter-saint-etienne-a-la-fin-de-la-saison/797740 |work=lequipe.fr |date=1 May 2017 |access-date=7 May 2017}}</ref>
+| rowspan=4 | ''Pre-season''
+| {{flagicon|ESP}} {{sort|name|[[Óscar García Junyent|Óscar García]]}}
+| 15 June 2017<ref>{{cite news |title=[OFFICIEL] Oscar Garcia nouvel entraîneur |url=http://www.asse.fr/fr/Actualites-du-club/Officiel-oscar-garcia-nouvel-entraineur-ac19792
+|date=15 June 2017 |access-date=15 June 2017}}</ref>
+|-
+| [[Lille OSC|Lille]]
+| {{flagicon|FRA}} {{sort|name|[[Franck Passi]]}}
+| rowspan=1 | End of interim
+| 20 May 2017<ref name = "Bielsa Lille">{{cite news |title=Marcelo Bielsa to manage Lille in 2017-18 season |url=https://www.bbc.co.uk/sport/football/39020489 |work=bbc.co.uk |date=19 February 2017 |access-date=7 May 2017}}</ref>
+| {{flagicon|ARG}} {{sort|name|[[Marcelo Bielsa]]}}
+| 30 June 2017<ref name = "Bielsa Lille"/>
+|-
+| [[Montpellier HSC|Montpellier]]
+| {{flagicon|FRA}} {{sort|name|[[Jean-Louis Gasset]]}}
+| rowspan=1 | End of contract
+| 20 May 2017<ref>{{cite news |title=Jean-Louis Gasset confirme son départ de Montpellier |url=https://www.lequipe.fr/Football/Actualites/Jean-louis-gasset-confirme-son-depart-de-montpellier/800588 |work=lequipe.fr |date=12 May 2017 |access-date=14 May 2017}}</ref>
+| {{flagicon|ARM}} {{sort|name|[[Michel Der Zakarian]]}}
+| 23 May 2017<ref>{{cite news |title=Montpellier : Michel Der Zakarian a signé comme prévu |url=https://www.lequipe.fr/Football/Actualites/Montpellier-michel-der-zakarian-a-signe-comme-prevu/803928 |work=lequipe.fr |date=23 May 2017 |access-date=25 May 2017}}</ref>
+|-[[FC Metz|Metz]]
+| [[FC Nantes|Nantes]]
+|  {{flagicon|POR}} {{sort|name|[[Sérgio Conceição]]}}
+| rowspan=1 | Resigned to join [[FC Porto|Porto]]
+| 6 June 2017<ref>{{cite news |title=Nantes coach Sérgio Conceição leaves the Ligue 1 soccer club after reaching agreement with Porto|url=http://www.eurosport.co.uk/football/nantes-coach-sergio-conceicao-leaves-the-ligue-1-soccer-club-after-reaching-agreement-with-porto_sto6203428/story.shtml|work=eurosport.co.uk |date=6 June 2017 |access-date=6 June 2017}}</ref>
+| {{flagicon|ITA}} {{sort|name|[[Claudio Ranieri]]}}
+| 13 June 2017<ref>{{cite news |title=Feu vert pour Claudio Ranieri, nouvel entraîneur du FC Nantes |url=https://www.lequipe.fr/Football/Actualites/Feu-vert-pour-claudio-ranieri-nouvel-entraineur-du-fc-nantes/810080 |work=lequipe.fr |date=13 June 2017 |access-date=13 June 2017}}
+</ref>
+|-
+| [[FC Metz|Metz]]
+|  {{flagicon|FRA}} {{sort|name|[[Philippe Hinschberger]]}}
+| rowspan=2 | Sacked
+| 22 October 2017<ref>{{cite news |title=Philippe Hinschberger dismissed by Metz after 'catastrophic' Ligue 1 run |url=http://www.espn.co.uk/football/metz/story/3239269/philippe-hinschberger-dismissed-by-metz-after-catastrophic-ligue-1-run|work=espn.com |date=22 October 2017 |access-date=30 October 2017}}</ref>
+| rowspan=1 | 20th
+| {{flagicon|FRA}} {{sort|name|[[Frédéric Hantz]]}}
+| 29 October 2017<ref>{{cite news |title=Le FC Metz nomme Frédéric Hantz au poste d'entraîneur|url=http://www.eurosport.fr/football/ligue-1/2017-2018/le-fc-metz-nomme-frederic-hantz-au-poste-d-entraineur_sto6385222/story.shtml|work=eurosport.fr |date=29 October 2017 |access-date=30 October 2017|language=fr}}</ref>
+|-
+| [[Stade Rennais F.C.|Rennes]]
+|  {{flagicon|FRA}} {{sort|name|[[Christian Gourcuff]]}}
+| 8 November 2017<ref>{{cite news |title=Rennes: À peine intronisé, Létang se sépare de Gourcuff |url=http://sport24.lefigaro.fr/football/ligue-1/actualites/rennes-a-peine-intronise-letang-se-separe-de-gourcuff-883748|work=Le Figaro |date=8 November 2017 |access-date=8 November 2017}}</ref>
+| rowspan=1 | 10th
+| {{flagicon|FRA}} {{sort|name|[[Sabri Lamouchi]]}}
+| 8 November 2017<ref>{{cite news |title=Rennes : Sabri Lamouchi va succéder à Christian Gourcuff|url=https://www.lequipe.fr/Football/Actualites/Sabri-lamouchi-pressenti-a-rennes/849036|work=L'Équipe.fr |date=8 November 2017 |access-date=8 November 2017|language=fr}}</ref>
+|-
+| [[AS Saint-Étienne|Saint-Étienne]]
+| {{flagicon|ESP}} {{sort|name|[[Óscar García Junyent|Óscar García]]}}
+| rowspan=1 | Resigned
+| 15 November 2017<ref>{{cite news |title=Saint-Etienne : Oscar Garcia quitte le club (officiel) |url=https://www.lequipe.fr/Football/Actualites/Saint-etienne-oscar-garcia-quitte-le-club-officiel/851018 |work=lequipe.fr |date=15 November 2017 |access-date=15 November 2017}}</ref>
+| rowspan=1 | 6th
+| {{flagicon|FRA}} {{sort|name|[[Julien Sablé]]}}
+| 15 November 2017
+|-
+| [[Lille OSC|Lille]]
+| {{flagicon|ARG}} {{sort|name|[[Marcelo Bielsa]]}}
+| rowspan=4 | Sacked
+| 15 December 2017<ref>{{cite web|url=https://www.losc.fr/content/contrat-rompu-entre-le-losc-et-marcelo-bielsa|title=Contrat rompu entre le LOSC et Marcelo Bielsa - Lille LOSC|website=www.losc.fr|access-date=2017-12-18|archive-date=2020-11-20|archive-url=https://web.archive.org/web/20201120041212/https://www.losc.fr/content/contrat-rompu-entre-le-losc-et-marcelo-bielsa|url-status=dead}}</ref>
+| rowspan=1 | 18th
+| {{flagicon|FRA}} {{sort|name|[[Christophe Galtier]]}}
+| 29 December 2017<ref>{{cite news |title=Galtier officiellement présenté à Lille : "Je suis très heureux de faire partie de ce club" |url=http://sport24.lefigaro.fr/football/ligue-1/galtier-je-suis-tres-heureux-de-faire-partie-de-ce-club-890548|work=Le Figaro |date=29 December 2017 |access-date=30 December 2017}}</ref>
+|-
+| [[AS Saint-Étienne|Saint-Étienne]]
+| {{flagicon|FRA}} {{sort|name|[[Julien Sablé]]}}
+| 20 December 2017<ref>{{cite news |title=Saint-Étienne : Jean-Louis Gasset nouvel entraîneur |url=https://www.lequipe.fr/Football/Actualites/Saint-etienne-jean-louis-gasset-nouvel-entraineur/861209 |work=[[L'Équipe]] |date=20 December 2017 |access-date=21 December 2017}}</ref>
+| rowspan=1 | 16th
+| {{flagicon|FRA}} {{sort|name|[[Jean-Louis Gasset]]}}
+| 20 December 2017
+|-
+| [[FC Girondins de Bordeaux|Bordeaux]]
+| {{flagicon|FRA}} {{sortname|Jocelyn|Gourvennec}}
+| 18 January 2018<ref>{{cite news |title=Bordeaux : c'est fini pour Jocelyn Gourvennec |url=https://www.lequipe.fr/Football/Actualites/Bordeaux-c-est-fini-pour-jocelyn-gourvennec/867990 |work=[[L'Équipe]] |date=18 January 2018 |access-date=18 January 2018}}</ref>
+| rowspan=1 | 13th
+| {{flagicon|URU}} {{sortname|Gus|Poyet}}
+| 20 January 2018<ref>{{cite news |title=Gustavo Poyet nommé entraîneur de Bordeaux |url=https://www.lequipe.fr/Football/Actualites/Gustavo-poyet-nomme-entraineur-de-bordeaux/868582 |work=[[L'Équipe]] |date=20 January 2018 |access-date=20 January 2018}}</ref>
+|-
+| [[Toulouse FC|Toulouse]]
+| {{flagicon|FRA}} {{sortname|Pascal|Dupraz}}
+| 22 January 2018<ref>{{cite news |title=Pascal Dupraz n'est plus l'entraîneur de Toulouse |url=https://www.lequipe.fr/Football/Actualites/Pascal-dupraz-n-est-plus-l-entraineur-de-toulouse/869106 |work=[[L'Équipe]] |date=22 January 2018 |access-date=22 January 2018}}</ref>
+| rowspan=1 | 19th
+| {{flagicon|FRA}} {{sortname|Mickaël|Debève}}
+| 22 January 2018
+|}
+
+==League table==
+{{2017–18 Ligue 1 table}}
+
+==Results==
+{{#invoke:sports results|main
+| source = [https://www.ligue1.com/fixtures-results?seasonId=2017-2018&matchDay=38 Ligue 1]
+| update = complete
+| a_note = yes
+| matches_style = FBR
+| team1=AMI | team2=ANG | team3=BOR | team4=SMC | team5=DIJ | team6=GUI | team7=LIL | team8=OL | team9=OM | team10=MET | team11=ASM | team12=MHS | team13=FCN | team14=NIC | team15=PSG | team16=REN | team17=STE | team18=STR | team19=TFC | team20=TRO
+
+| name_AMI = [[Amiens SC|Amiens]]
+| name_ANG = [[Angers SCO|Angers]]
+| name_BOR = [[FC Girondins de Bordeaux|Bordeaux]]
+| name_SMC = [[Stade Malherbe Caen|Caen]]
+| name_DIJ = [[Dijon FCO|Dijon]]
+| name_GUI = [[En Avant de Guingamp|Guingamp]]
+| name_LIL = [[Lille OSC|Lille]]
+| name_OL  = [[Olympique Lyonnais|Lyon]]
+| name_OM  = [[Olympique de Marseille|Marseille]]
+| name_MET = [[FC Metz|Metz]]
+| name_ASM = [[AS Monaco FC|Monaco]]
+| name_MHS = [[Montpellier HSC|Montpellier]]
+| name_FCN = [[FC Nantes|Nantes]]
+| name_NIC = [[OGC Nice|Nice]]
+| name_PSG = [[Paris Saint-Germain F.C.|Paris SG]]
+| name_REN = [[Stade Rennais F.C.|Rennes]]
+| name_STE = [[AS Saint-Étienne|Saint-Étienne]]
+| name_STR = [[Racing Club de Strasbourg Alsace|Strasbourg]]
+| name_TFC = [[Toulouse FC|Toulouse]]
+| name_TRO = [[Troyes AC|Troyes]]
+
+| match_AMI_ANG = 0–2
+| match_AMI_BOR = 1–0
+| match_AMI_SMC = 3-0
+| match_AMI_DIJ = 2–1
+| match_AMI_GUI = 3–1
+| match_AMI_LIL = 3–0
+| match_AMI_OL  = 1–2
+| match_AMI_OM  = 0–2
+| match_AMI_MET = 2-0
+| match_AMI_ASM = 1–1
+| match_AMI_MHS = 1–1
+| match_AMI_FCN = 0–1
+| match_AMI_NIC = 3–0
+| match_AMI_PSG = 2-2
+| match_AMI_REN = 0–2
+| match_AMI_STE = 0–2
+| match_AMI_STR = 3-1
+| match_AMI_TFC = 0–0
+| match_AMI_TRO = 1–1
+
+| match_ANG_AMI = 1–0
+| match_ANG_BOR = 2–2
+| match_ANG_SMC = 3–0
+| match_ANG_DIJ = 2–1
+| match_ANG_GUI = 3–0
+| match_ANG_LIL = 1–1
+| match_ANG_OL  = 3–3
+| match_ANG_OM  = 1–1
+| match_ANG_MET = 0–1
+| match_ANG_ASM = 0–4
+| match_ANG_MHS = 1–1
+| match_ANG_FCN = 0-2
+| match_ANG_NIC = 1-1
+| match_ANG_PSG = 0–5
+| match_ANG_REN = 1–2
+| match_ANG_STE = 0–1
+| match_ANG_STR = 1-1
+| match_ANG_TFC = 0–1
+| match_ANG_TRO = 3–1
+
+| match_BOR_AMI = 3–2
+| match_BOR_ANG = 0–0
+| match_BOR_SMC = 0–2
+| match_BOR_DIJ = 3-1
+| match_BOR_GUI = 3–1
+| match_BOR_LIL = 2-1
+| match_BOR_OL  = 3–1
+| match_BOR_OM  = 1–1
+| match_BOR_MET = 2–0
+| match_BOR_ASM = 0–2
+| match_BOR_MHS = 0–2
+| match_BOR_FCN = 1–1
+| match_BOR_NIC = 0–0
+| match_BOR_PSG = 0-1
+| match_BOR_REN = 0–2
+| match_BOR_STE = 3–0
+| match_BOR_STR = 0–3
+| match_BOR_TFC = [[Derby de la Garonne|4-2]]
+| match_BOR_TRO = 2–1
+
+| match_SMC_AMI = 1–0
+| match_SMC_ANG = 0–2
+| match_SMC_BOR = 1–0
+| match_SMC_DIJ = 2–1
+| match_SMC_GUI = 0–0
+| match_SMC_LIL = 0–1
+| match_SMC_OL  = 1–2
+| match_SMC_OM  = 0–2
+| match_SMC_MET = 1–0
+| match_SMC_ASM = 1-2
+| match_SMC_MHS = 1-3
+| match_SMC_FCN = 3–2
+| match_SMC_NIC = 1–1
+| match_SMC_PSG = 0-0
+| match_SMC_REN = 2–2
+| match_SMC_STE = 0–1
+| match_SMC_STR = 2–0
+| match_SMC_TFC = 0-0
+| match_SMC_TRO = 1–0
+
+| match_DIJ_AMI = 1–1
+| match_DIJ_ANG = 2-1
+| match_DIJ_BOR = 3–2
+| match_DIJ_SMC = 2–0
+| match_DIJ_GUI = 3-1
+| match_DIJ_LIL = 3–0
+| match_DIJ_OL  = 2-5
+| match_DIJ_OM  = 1-3
+| match_DIJ_MET = 1–1
+| match_DIJ_ASM = 1–4
+| match_DIJ_MHS = 2–1
+| match_DIJ_FCN = 1–0
+| match_DIJ_NIC = 3–2
+| match_DIJ_PSG = 1–2
+| match_DIJ_REN = 2–1
+| match_DIJ_STE = 0–1
+| match_DIJ_STR = 1–1
+| match_DIJ_TFC = 3–1
+| match_DIJ_TRO = 3–1
+
+| match_GUI_AMI = 1–1
+| match_GUI_ANG = 1–1
+| match_GUI_BOR = 2-1
+| match_GUI_SMC = 0–0
+| match_GUI_DIJ = 4–0
+| match_GUI_LIL = 1–0
+| match_GUI_OL  = 0-2
+| match_GUI_OM  = 3-3
+| match_GUI_MET = 2–2
+| match_GUI_ASM = 3-1
+| match_GUI_MHS = 0–0
+| match_GUI_FCN = 0–3
+| match_GUI_NIC = 2–5
+| match_GUI_PSG = 0–3
+| match_GUI_REN = 2–0
+| match_GUI_STE = 2–1
+| match_GUI_STR = 2–0
+| match_GUI_TFC = 1–1
+| match_GUI_TRO = 4-0
+
+| match_LIL_AMI = 0-1
+| match_LIL_ANG = 1–2
+| match_LIL_BOR = 0–0
+| match_LIL_SMC = 0–2
+| match_LIL_DIJ = 2-1
+| match_LIL_GUI = 2-2
+| match_LIL_OL  = 2–2
+| match_LIL_OM  = 0–1
+| match_LIL_MET = 3-1
+| match_LIL_ASM = 0–4
+| match_LIL_MHS = 1–1
+| match_LIL_FCN = 3–0
+| match_LIL_NIC = 1–1
+| match_LIL_PSG = 0–3
+| match_LIL_REN = 1–2
+| match_LIL_STE = 3–1
+| match_LIL_STR = 2–1
+| match_LIL_TFC = 1–0
+| match_LIL_TRO = 2–2
+
+| match_OL_AMI = 3-0
+| match_OL_ANG = 1–1
+| match_OL_BOR = 3–3
+| match_OL_SMC = 1–0
+| match_OL_DIJ = 3–3
+| match_OL_GUI = 2–1
+| match_OL_LIL = 1–2
+| match_OL_OM  = [[Choc des Olympiques|2–0]]
+| match_OL_MET = 2–0
+| match_OL_ASM = 3–2
+| match_OL_MHS = 0–0
+| match_OL_FCN = 2-0
+| match_OL_NIC = 3-2
+| match_OL_PSG = 2–1
+| match_OL_REN = 0–2
+| match_OL_STE = [[Olympique Lyonnais–AS Saint-Étienne rivalry|1–1]]
+| match_OL_STR = 4–0
+| match_OL_TFC = 2-0
+| match_OL_TRO = 3-0
+
+| match_OM_AMI = 2-1
+| match_OM_ANG = 1–1
+| match_OM_BOR = 1–0
+| match_OM_SMC = 5–0
+| match_OM_DIJ = 3–0
+| match_OM_GUI = 1–0
+| match_OM_LIL = 5-1
+| match_OM_OL  = [[Choc des Olympiques|2–3]]
+| match_OM_MET = 6–3
+| match_OM_ASM = 2–2
+| match_OM_MHS = 0-0
+| match_OM_FCN = 1–1
+| match_OM_NIC = 2-1
+| match_OM_PSG = [[Le Classique|2–2]]
+| match_OM_REN = 1–3
+| match_OM_STE = 3–0
+| match_OM_STR = 2–0
+| match_OM_TFC = 2–0
+| match_OM_TRO = 3–1
+
+| match_MET_AMI = 0–2
+| match_MET_ANG = 1-2
+| match_MET_BOR = 0-4
+| match_MET_SMC = 1-1
+| match_MET_DIJ = 1–2
+| match_MET_GUI = 1–3
+| match_MET_LIL = 0–3
+| match_MET_OL  = 0-5
+| match_MET_OM  = 0–3
+| match_MET_ASM = 0–1
+| match_MET_MHS = 0–1
+| match_MET_FCN = 1–1
+| match_MET_NIC = 2–1 
+| match_MET_PSG = 1–5
+| match_MET_REN = 1–1
+| match_MET_STE = 3–0
+| match_MET_STR = 3–0
+| match_MET_TFC = 1–1
+| match_MET_TRO = 0–1
+
+| match_ASM_AMI = 0-0
+| match_ASM_ANG = 1–0
+| match_ASM_BOR = 2–1
+| match_ASM_SMC = 2–0
+| match_ASM_DIJ = 4–0
+| match_ASM_GUI = 6–0
+| match_ASM_LIL = 2–1
+| match_ASM_OL  = 3–2
+| match_ASM_OM  = 6–1
+| match_ASM_MET = 3–1
+| match_ASM_MHS = 1–1
+| match_ASM_FCN = 2-1
+| match_ASM_NIC = [[Derby de la Côte d'Azur|2–2]]
+| match_ASM_PSG = 1–2
+| match_ASM_REN = 2–1
+| match_ASM_STE = 1-0
+| match_ASM_STR = 3–0
+| match_ASM_TFC = 3–2
+| match_ASM_TRO = 3–2
+
+| match_MHS_AMI = 1–1
+| match_MHS_ANG = 2–1
+| match_MHS_BOR = 1-3
+| match_MHS_SMC = 1–0
+| match_MHS_DIJ = 2–2
+| match_MHS_GUI = 1–1
+| match_MHS_LIL = 3–0
+| match_MHS_OL  = 1–1
+| match_MHS_OM  = 1–1
+| match_MHS_MET = 1–3
+| match_MHS_ASM = 0–0
+| match_MHS_FCN = 0–1
+| match_MHS_NIC = 2–0
+| match_MHS_PSG = 0–0
+| match_MHS_REN = 0–1
+| match_MHS_STE = 0–1
+| match_MHS_STR = 1–1
+| match_MHS_TFC = 2–1
+| match_MHS_TRO = 1-1
+
+| match_FCN_AMI = 0–1
+| match_FCN_ANG = 1–0
+| match_FCN_BOR = 0–1
+| match_FCN_SMC = 1–0
+| match_FCN_DIJ = 1-1
+| match_FCN_GUI = 2–1
+| match_FCN_LIL = 2–2
+| match_FCN_OL  = 0–0
+| match_FCN_OM  = 0–1
+| match_FCN_MET = 1–0
+| match_FCN_ASM = 1–0
+| match_FCN_MHS = 0-2
+| match_FCN_NIC = 1–2
+| match_FCN_PSG = 0–1
+| match_FCN_REN = [[Derby Breton|1-1]]
+| match_FCN_STE = 0-3
+| match_FCN_STR = 1-0
+| match_FCN_TFC = 2–1
+| match_FCN_TRO = 1–0
+
+| match_NIC_AMI = 1–0
+| match_NIC_ANG = 2–2
+| match_NIC_BOR = 1–0
+| match_NIC_SMC = 4-1
+| match_NIC_DIJ = 1–0
+| match_NIC_GUI = 2–0
+| match_NIC_LIL = 2–1
+| match_NIC_OL  = 0–5
+| match_NIC_OM  = 2–4
+| match_NIC_MET = 3–1
+| match_NIC_ASM = [[Derby de la Côte d'Azur|4–0]]
+| match_NIC_MHS = 1-0
+| match_NIC_FCN = 1–1
+| match_NIC_PSG = 1–2
+| match_NIC_REN = 1-1
+| match_NIC_STE = 1–0
+| match_NIC_STR = 1–2
+| match_NIC_TFC = 0–1
+| match_NIC_TRO = 1–2
+
+| match_PSG_AMI = 2–0
+| match_PSG_ANG = 2–1
+| match_PSG_BOR = 6–2
+| match_PSG_SMC = 3–1
+| match_PSG_DIJ = 8–0
+| match_PSG_GUI = 2-2
+| match_PSG_LIL = 3–1
+| match_PSG_OL  = 2–0
+| match_PSG_OM  = [[Le Classique|3–0]]
+| match_PSG_MET = 5–0
+| match_PSG_ASM = 7-1
+| match_PSG_MHS = 4–0
+| match_PSG_FCN = 4–1
+| match_PSG_NIC = 3–0
+| match_PSG_REN = 0-2
+| match_PSG_STE = 3–0
+| match_PSG_STR = 5–2
+| match_PSG_TFC = 6–2
+| match_PSG_TRO = 2–0
+
+| match_REN_AMI = 2–0
+| match_REN_ANG = 1–0
+| match_REN_BOR = 1–0
+| match_REN_SMC = 0–1
+| match_REN_DIJ = 2–2
+| match_REN_GUI = 0–1
+| match_REN_LIL = 1–0
+| match_REN_OL  = 1–2
+| match_REN_OM  = 0–3
+| match_REN_MET = 1-2
+| match_REN_ASM = 1-1
+| match_REN_MHS = 1-1
+| match_REN_FCN = [[Derby Breton|2–1]]
+| match_REN_NIC = 0–1
+| match_REN_PSG = 1–4
+| match_REN_STE = 1–1
+| match_REN_STR = 2-1
+| match_REN_TFC = 2-1
+| match_REN_TRO = 2–0
+
+| match_STE_AMI = 3–0
+| match_STE_ANG = 1–1
+| match_STE_BOR = 1-3
+| match_STE_SMC = 2–1
+| match_STE_DIJ = 2–2
+| match_STE_GUI = 2–0
+| match_STE_LIL = 5-0
+| match_STE_OL  = [[Olympique Lyonnais–AS Saint-Étienne rivalry|0–5]]
+| match_STE_OM  = 2–2
+| match_STE_MET = 3–1
+| match_STE_ASM = 0–4
+| match_STE_MHS = 0–1
+| match_STE_FCN = 1–1
+| match_STE_NIC = 1–0
+| match_STE_PSG = 1-1
+| match_STE_REN = 2–2
+| match_STE_STR = 2–2
+| match_STE_TFC = 2–0
+| match_STE_TRO = 2-1
+
+| match_STR_AMI = 0–1
+| match_STR_ANG = 2–2
+| match_STR_BOR = 0–2
+| match_STR_SMC = 0–0
+| match_STR_DIJ = 3–2
+| match_STR_GUI = 0–2
+| match_STR_LIL = 3–0
+| match_STR_OL  = 3-2
+| match_STR_OM  = 3–3
+| match_STR_MET = 2-2
+| match_STR_ASM = 1–3
+| match_STR_MHS = 0–0
+| match_STR_FCN = 1–2
+| match_STR_NIC = 1-1
+| match_STR_PSG = 2–1
+| match_STR_REN = 2–1
+| match_STR_STE = 0-1
+| match_STR_TFC = 2–1
+| match_STR_TRO = 2–1
+
+| match_TFC_AMI = 1–0
+| match_TFC_ANG = 2-0
+| match_TFC_BOR = [[Derby de la Garonne|0–1]]
+| match_TFC_SMC = 2–0
+| match_TFC_DIJ = 0-1
+| match_TFC_GUI = 2-1
+| match_TFC_LIL = 2-3
+| match_TFC_OL  = 1–2
+| match_TFC_OM  = 1–2
+| match_TFC_MET = 0–0
+| match_TFC_ASM = 3–3
+| match_TFC_MHS = 1–0
+| match_TFC_FCN = 1–1
+| match_TFC_NIC = 1–2
+| match_TFC_PSG = 0–1
+| match_TFC_REN = 3–2
+| match_TFC_STE = 0–0
+| match_TFC_STR = 2–2
+| match_TFC_TRO = 1–0
+
+| match_TRO_AMI = 1–0
+| match_TRO_ANG = 3–0
+| match_TRO_BOR = 0–1
+| match_TRO_SMC = 3-1
+| match_TRO_DIJ = 0–0
+| match_TRO_GUI = 0–1
+| match_TRO_LIL = 1–0
+| match_TRO_OL  = 0–5
+| match_TRO_OM  = 2-3
+| match_TRO_MET = 1–0
+| match_TRO_ASM = 0-3
+| match_TRO_MHS = 0–1
+| match_TRO_FCN = 0–1
+| match_TRO_NIC = 0-2
+| match_TRO_PSG = 0–2
+| match_TRO_REN = 1–1
+| match_TRO_STE = 2–1
+| match_TRO_STR = 3–0
+| match_TRO_TFC = 0–0
+}}
+
+==Relegation play-offs==
+The 2017–18 season ended with a relegation play-off between the 18th-placed Ligue 1 team, [[Toulouse FC|Toulouse]], and the winner of the semifinal of the [[2017–18 Ligue 2|Ligue 2]] play-off, [[AC Ajaccio|Ajaccio]], on a two-legged confrontation.
+
+The first match, which was supposed to be held in Ajaccio, took place behind closed doors in [[Montpellier]].<ref>{{cite web |title=Ajaccio forfeit home field against Toulouse in Ligue 1 promotion playoff |url=http://www.espn.com/soccer/ac-ajaccio/story/3507387/ajaccio-forfeit-home-field-to-toulouse-in-ligue-1-promotion-playoff |work=[[ESPN]] |date=23 May 2018 |access-date=23 May 2018}}</ref>
+
+{{football box
+|date       = {{Start date|2018|5|23|df=y}}
+|time       = 20:45 [[Central European Summer Time|CEST]]
+|team1      = [[AC Ajaccio|Ajaccio]]
+|score      = 0–3
+|report     = http://www.ligue1.com/ligue1/feuille_match/83839
+|team2      = [[Toulouse FC|Toulouse]]
+|goals1     = 
+|goals2     = 
+*[[Max Gradel|Gradel]] {{goal|45+3}}
+*[[Christopher Jullien|Jullien]] {{goal|51}}
+*[[Yaya Sanogo|Sanogo]] {{goal|65}}
+|stadium    = [[Stade de la Mosson]]
+|location   = [[Montpellier]]
+|attendance = 0<ref>Closed stadium's stands for spectators.</ref>
+|referee    = [[Ruddy Buquet]]
+}}
+
+----
+{{football box
+|date       = {{Start date|2018|5|27|df=y}}
+|time       = 21:00 [[Central European Summer Time|CEST]]
+|team1      = [[Toulouse FC|Toulouse]]
+|score      = 1–0
+|report     = http://www.ligue1.com/ligue1/feuille_match/83844
+|team2      = [[AC Ajaccio|Ajaccio]]
+|goals1     = 
+*[[Jimmy Durmaz|Durmaz]] {{goal|88}}
+|goals2     = 
+|stadium    = [[Stadium Municipal]]
+|location   = [[Toulouse]]
+|attendance = 16,519
+|referee    = [[Benoît Bastien]]
+}}
+''Toulouse won 4–0 on aggregate and therefore both clubs remained in their respective leagues.''
+
+==Season statistics==
+{{col-begin}}
+{{col-2}}
+
+===Top goalscorers===
+{| class="wikitable" style="text-align:center"
+|-
+! Rank
+! Player
+! Club
+! Goals<ref name="goalscorers" />
+|-
+|1
+|align="left"|{{flagicon|URU}} [[Edinson Cavani]]
+|align="left"|Paris Saint-Germain
+|28
+|-
+|2
+|align="left"|{{flagicon|FRA}} [[Florian Thauvin]]
+|align="left"|Marseille
+|22
+|-
+|rowspan="2"|3
+|align="left"|{{flagicon|NED}} [[Memphis Depay]]
+|align="left"|Lyon
+|rowspan="2"|19
+|-
+|align="left"|{{flagicon|BRA}} [[Neymar]]
+|align="left"|Paris Saint-Germain
+|-
+|rowspan="4"|5
+|align="left"|{{flagicon|ITA}} [[Mario Balotelli]]
+|align="left"|Nice
+|rowspan="4"|18
+|-
+|align="left"|{{flagicon|COL}} [[Radamel Falcao]]
+|align="left"|Monaco
+|-
+|align="left"|{{flagicon|FRA}} [[Nabil Fekir]]
+|align="left"|Lyon
+|-
+|align="left"|{{flagicon|DOM}} [[Mariano Díaz]]
+|align="left"|Lyon
+|-
+|9
+|align="left"|{{flagicon|CMR}} [[Karl Toko Ekambi]]
+|align="left"|Angers
+|17
+|-
+|10
+|align="left"|{{flagicon|FRA}} [[Alassane Pléa]]
+|align="left"|Nice
+|16
+|}
+{{col-2}}
+
+===Hat-tricks===
+{{main|List of Ligue 1 hat-tricks}}
+{| class="wikitable sortable"
+!Player
+!Club
+!Against
+!align="center"| Result
+!Date
+|-
+|{{flagicon|COL}} [[Radamel Falcao]]
+|[[AS Monaco FC|Monaco]] 
+|[[Dijon FCO|Dijon]]
+|align="center"| [https://web.archive.org/web/20180417023119/http://www.ligue1.com/ligue1/feuille_match/82830 4–1 (A)]
+|{{dts|format=dmy|2017|08|13}}
+|-
+|{{flagicon|NED}} [[Memphis Depay]]
+|[[Olympique Lyonnais|Lyon]] 
+|[[Troyes AC|Troyes]]
+|align="center"| [https://web.archive.org/web/20171026003043/http://www.ligue1.com/ligue1/feuille_match/82916 5–0 (A)]
+|{{dts|format=dmy|2017|10|22}}
+|-
+|{{flagicon|BRA}} [[Neymar]]<sup>4</sup>
+|[[Paris Saint-Germain F.C.|Paris Saint-Germain]] 
+|[[Dijon FCO|Dijon]]
+|align="center"| [https://web.archive.org/web/20180504024248/http://www.ligue1.com/ligue1/feuille_match/83025 8–0 (H)]
+|{{dts|format=dmy|2018|1|17}}
+|-
+|{{flagicon|FRA}} [[Florian Thauvin]]
+|[[Olympique de Marseille|Marseille]] 
+|[[FC Metz|Metz]]
+|align="center"| [https://web.archive.org/web/20180927204125/https://www.ligue1.com/ligue1/feuille_match/83050 6–3 (H)]
+|{{dts|format=dmy|2018|2|2}}
+|-
+|{{flagicon|FRA}} [[Alassane Pléa]]<sup>4</sup>
+|[[OGC Nice|Nice]]
+|[[En Avant de Guingamp|Guingamp]]
+|align="center"| [https://web.archive.org/web/20180315203122/http://www.ligue1.com/ligue1/feuille_match/83099 5–2 (A)]
+|{{dts|format=dmy|2018|3|11}}
+|-
+|{{flagicon|FRA}} [[Romain Hamouma]]
+|[[AS Saint-Étienne|Saint-Étienne]] 
+|[[Lille OSC|Lille]]
+|align="center"| [https://web.archive.org/web/20180928003306/https://www.ligue1.com/ligue1/feuille_match/83194 5–0 (H)]
+|{{dts|format=dmy|2018|5|19}}
+|-
+|{{flagicon|NED}} [[Memphis Depay]]
+|[[Olympique Lyonnais|Lyon]] 
+|[[OGC Nice|Nice]]
+|align="center"| [https://web.archive.org/web/20180927204214/https://www.ligue1.com/ligue1/feuille_match/83189 3–2 (H)]
+|{{dts|format=dmy|2018|5|19}}
+|}
+;Note
+<sup>4</sup> <small>Player scored 4 goals</small>
+
+===Clean sheets===
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Clean<br>sheets<ref name=cleansheets>{{cite web |url=http://www.foxsports.com/soccer/stats?competition=43&season=20170&category=GOALKEEPING&pos=Goalie&team=0&isOpp=0&sort=10&sortOrder=0|archive-url=https://web.archive.org/web/20170806141050/http://www.foxsports.com/soccer/stats?competition=43&season=20170&category=GOALKEEPING&pos=Goalie&team=0&isOpp=0&sort=10&sortOrder=0|url-status=dead|archive-date=August 6, 2017|title=Statistical Leaders – 2017–18 |work=FOX Sports|access-date=6 August 2017}}</ref>
+|-
+|1
+|align="left"|{{flagicon|FRA}} [[Alphonse Areola]]
+|align="left"|Paris Saint-Germain
+|17
+|-
+|rowspan="2"|2
+|align="left"|{{flagicon|FRA}} [[Benjamin Lecomte]]
+|align="left"|Montpellier
+|rowspan="2"|14
+|-
+|align="left"|{{flagicon|POR}} [[Anthony Lopes]]
+|align="left"|Lyon
+|-
+|rowspan="3"|4
+|align="left"|{{flagicon|FRA}} [[Alban Lafont]]
+|align="left"|Toulouse
+|rowspan="3"|12
+|-
+|align="left"|{{flagicon|FRA}} [[Stéphane Ruffier]]
+|align="left"|Saint-Étienne
+|-
+|align="left"|{{flagicon|ROM}} [[Ciprian Tătărușanu]]
+|align="left"|Nantes
+|-
+|rowspan="4"|7
+|align="left"|{{flagicon|FRA}} [[Régis Gurtner]]
+|align="left"|Amiens
+|rowspan="4"|11
+|-
+|align="left"|{{flagicon|SWE}} [[Karl-Johan Johnsson]]
+|align="left"|Guingamp
+|-
+|align="left"|{{flagicon|FRA}} [[Steve Mandanda]]
+|align="left"|Marseille
+|-
+|align="left"|{{flagicon|FRA}} [[Rémy Vercoutre]]
+|align="left"|Caen
+|}
+
+{{col-end}}
+==Awards ==
+{{see also|Trophées UNFP du football}}
+{| class="wikitable"
+|-
+! style="background-color: #eedd82"    |Award<ref>{{Cite web |last=Dev |first=Paul |title=Le palmarès complet des Trophées UNFP |url=https://www.francefootball.fr/news/Le-palmares-complet-des-trophees-unfp/900953 |access-date=2023-09-19 |website=France Football |language=fr}}</ref>
+! style="background-color: #eedd82"   | Winner
+! style="background-color: #eedd82"  |   Club
+|- 
+! Player of the Season
+| {{flagicon|BRA}} [[Neymar]]
+| Paris Saint-Germain
+|-
+! Young Player of the Season
+| {{flagicon|FRA}} [[Kylian Mbappé]]
+| Paris Saint-Germain
+|-
+! Goalkeeper of the Season
+| {{flagicon|FRA}} [[Steve Mandanda]]
+| Marseille
+|-
+! Goal of the Season
+| {{flagicon|BRA}} [[Malcom (footballer)|Malcom]]
+| Bordeaux 
+|- 
+! Manager of the Season
+| {{flagicon|ESP}} [[Unai Emery]]
+| Paris Saint-Germain 
+|}
+{| class="wikitable"
+|-
+! colspan="5" style="background-color: #eedd82" | Team of the Year<ref>{{Cite web |last=Dev |first=Paul |title=Le palmarès complet des Trophées UNFP |url=https://www.francefootball.fr/news/Le-palmares-complet-des-trophees-unfp/900953 |access-date=2023-09-19 |website=France Football |language=fr}}</ref>
+|-
+| '''Goalkeeper'''
+| colspan="4" align="center" | {{flagicon|FRA }} [[Steve Mandanda]] (Marseille)
+|-
+| '''Defenders'''
+| {{flagicon|BRA}} [[Dani Alves]] (Paris Saint-Germain)
+| {{flagicon|BRA}}[[Marquinhos]] 
+(Paris Saint-Germain)
+| align="center" | {{flagicon|BRA}} [[Thiago Silva]] (Paris Saint-Germain)
+| align="center" |{{flagicon|FRA}} [[Ferland Mendy]] (Lyon)
+|-
+| '''Midfielders'''
+| align="center" | {{flagicon|ITA}} [[Marco Verratti]] (Paris Saint-Germain)
+| colspan="2" |{{flagicon|BRA}} [[Luiz Gustavo]] (Marseille)
+|{{flagicon|FRA}} [[Nabil Fekir]] (Lyon)
+|-
+| '''Forwards'''
+| align="center" | {{flagicon|FRA}} [[Kylian Mbappé]] (Paris Saint-Germain)
+| colspan="2" | {{flagicon|URU}} [[Edinson Cavani]] (Paris Saint-Germain)
+|{{flagicon|BRA}} [[Neymar]] (Paris Saint-Germain)
+|}
+
+==Attendances==
+
+{{row counter|{| class{{=}}"wikitable sortable"
+!#!!Football club!!Home games!!Average attendance<ref>{{cite web | url=https://www.european-football-statistics.co.uk/attn/archive/fra/avefra18.htm | title=Attendances France average }}</ref>
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Paris Saint-Germain]] || 19 || 46,929
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Olympique de Marseille]] || 19 || 46,040
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Olympique Lyonnais|Olympique lyonnais]] || 19 || 46,005
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Lille OSC]] || 19 || 31,453
+|-
+| style{{=}}"text-align:center;"| _row_count || [[AS Saint-Étienne]] || 19 || 28,142
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Girondins de Bordeaux]] || 19 || 26,470
+|-
+| style{{=}}"text-align:center;"| _row_count || [[FC Nantes]] || 19 || 24,559
+|-
+| style{{=}}"text-align:center;"| _row_count || [[RC Strasbourg]] || 19 || 24,083
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Stade Rennais|Stade rennais]] || 19 || 23,111
+|-
+| style{{=}}"text-align:center;"| _row_count || [[OGC Nice]] || 19 || 22,876
+|-
+| style{{=}}"text-align:center;"| _row_count || [[SM Caen]] || 19 || 17,188
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Toulouse FC]] || 19 || 16,924
+|-
+| style{{=}}"text-align:center;"| _row_count || [[FC Metz]] || 19 || 14,839
+|-
+| style{{=}}"text-align:center;"| _row_count || [[EA Guingamp]] || 19 || 14,506
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Montpellier HSC]] || 19 || 13,458
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Dijon FCO]] || 19 || 12,228
+|-
+| style{{=}}"text-align:center;"| _row_count || [[ES Troyes AC|ESTAC]] || 19 || 12,196
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Angers SCO]] || 19 || 11,062
+|-
+| style{{=}}"text-align:center;"| _row_count || [[Amiens SC]] || 19 || 9,644
+|-
+| style{{=}}"text-align:center;"| _row_count || [[AS Monaco]] || 19 || 9,243
+|-
+|} }}
+
+==References==
+{{Reflist}}
+
+==External links==
+{{commons category}}
+* {{Official website|http://www.ligue1.com}}
+
+{{Ligue 1 seasons}}
+{{2017–18 in French football}}
+{{2017–18 in European football (UEFA)}}
+
+{{DEFAULTSORT:French Division 1}}
+[[Category:Ligue 1 seasons|2017–18]]
+[[Category:2017–18 in French men's football leagues|1]]
+[[Category:2017–18 in European men's top-tier association football leagues|France]]

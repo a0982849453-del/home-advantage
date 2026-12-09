@@ -1,0 +1,1365 @@
+{{Short description|Football season in England}}
+{{Use dmy dates|date=December 2018}}
+{{other uses}}
+{{Infobox football league season
+| season             = [[2018–19 in English football|2018–19]]
+| dates              = 10 August 2018 – 12 May 2019
+| winners            = [[Manchester City F.C.|Manchester City]]<br /> 4th Premier League title<br />6th [[List of English football champions|English title]]
+| relegated          = [[Cardiff City F.C.|Cardiff City]]<br>[[Fulham F.C.|Fulham]]<br>[[Huddersfield Town A.F.C.|Huddersfield Town]]
+| best goalkeeper    = [[Alisson Becker|Alisson]] (21 clean sheets)
+| competition        = [[Premier League]]
+| continentalcup1    = [[2019–20 UEFA Champions League|Champions League]]
+| continentalcup1 qualifiers = Manchester City<br>[[Liverpool F.C.|Liverpool]]<br>[[Chelsea F.C.|Chelsea]]<br>[[Tottenham Hotspur F.C.|Tottenham Hotspur]]
+| continentalcup2    = [[2019–20 UEFA Europa League|Europa League]]
+| continentalcup2 qualifiers = [[Arsenal F.C.|Arsenal]]<br>[[Manchester United F.C.|Manchester United]]<br>[[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]
+| matches            = 380
+| total goals        = 1072
+| league topscorer section = Top scorers
+| league topscorer   = [[Pierre-Emerick Aubameyang]]<br>[[Sadio Mané]]<br>[[Mohamed Salah]]<br>(22 goals each)
+| biggest home win   = {{nowrap|Manchester City 6–0 Chelsea}}<br>(10 February 2019)
+| biggest away win   = {{nowrap|Cardiff City 0–5 Manchester City<br>(22 September 2018)<br>[[Brighton & Hove Albion F.C.|Brighton & Hove Albion]] 0–5 [[AFC Bournemouth|Bournemouth]]<br>(13 April 2019)}}
+| highest scoring    = {{nowrap|[[Everton F.C.|Everton]] 2–6 Tottenham Hotspur<br>(23 December 2018)<br>[[Crystal Palace F.C.|Crystal Palace]] 5–3 Bournemouth<br>(12 May 2019)}}
+| longest wins       = 14 matches<ref name="ESPN"/><br>Manchester City
+| longest unbeaten   = 20 matches<ref name="ESPN"/><br>Liverpool
+| longest winless    = 14 matches<ref name="ESPN"/><br>Huddersfield Town
+| longest losses     = 9 matches<ref name="ESPN"/><br>Fulham
+| highest attendance = 81,332<br>{{nowrap|Tottenham Hotspur 1–1 Arsenal}}<br>(2 March 2019)<ref name="ESPN">{{cite web |url=http://global.espn.com/soccer/stats/_/league/ENG.1/view/performance |publisher=ESPN |title=English Premier League Performance Stats – 2018–19 |access-date=13 May 2019}}</ref>
+| lowest attendance  = 9,980<br>{{nowrap|Bournemouth 2–1 Huddersfield Town}}<br>(4 December 2018)<ref name="ESPN"/>
+| attendance         = 14,508,981<ref name="ESPN"/><!--Data on source usually late about 18 hours, this is counted manually.-->
+| average attendance = 38,182<ref name="ESPN"/><!--Data on source usually late about 18 hours, this is counted manually. 14,508,981/380=38,181.5289474-->
+| prevseason = [[2017–18 Premier League|2017–18]]
+| nextseason = [[2019–20 Premier League|2019–20]]
+}}
+The '''2018–19 Premier League''' was the 27th [[Season (sports)|season]] of the [[Premier League]], the top English professional league for [[association football]] clubs, since its establishment in 1992, and the 120th season of top-flight English football overall. The season started on 10 August 2018 and concluded on 12 May 2019.<ref>{{Cite web|url=https://www.standard.co.uk/sport/football/when-will-2018-19-premier-league-season-start-after-transfer-window-closes-a3629611.html|title=Start date for 2018-19 Premier League season announced|first=James|last=Benge|date=7 September 2017|website=www.standard.co.uk}}</ref><ref>{{cite web |url=https://www.premierleague.com/news/720651 |title=Premier League fixtures for 2018/19 announced |publisher=Premier League |access-date=29 June 2018 |date=14 June 2018}}</ref> Fixtures for the 2018–19 season were announced on 14 June 2018. The league was contested by the top 17 teams from the 2017–18 season as well as [[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]], [[Cardiff City F.C.|Cardiff City]] and [[Fulham F.C.|Fulham]], who joined as the promoted clubs from the [[2017–18 EFL Championship]]. They replaced [[West Bromwich Albion F.C.|West Bromwich Albion]], [[Swansea City F.C.|Swansea City]] and [[Stoke City F.C.|Stoke City]] who were relegated to the [[2018–19 EFL Championship]].<ref>{{cite news |url=https://www.premierleague.com/news/701838 |work=Premier League |date=6 June 2018 |title=New clubs welcomed to Premier League for 2018/19}}</ref>
+
+[[Manchester City F.C.|Manchester City]] were the defending champions, and they won their fourth Premier League title, and sixth English top-flight title overall, retaining the title on the last day of the season with 98 points after winning their last 14 league games. [[Liverpool F.C.|Liverpool]] finished second with 97 points – the highest total in English top-flight history for a second-placed team.
+
+== Summary ==
+[[Manchester City F.C.|Manchester City]] claimed the league title on the last day of the season with a 4–1 win at [[Brighton & Hove Albion F.C.|Brighton & Hove Albion]], finishing on 98 points after a run of 14 straight wins.<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/48165997 |work=BBC Sport |title=Brighton 1–4 Man City |author=Phil McNulty |date=12 May 2019}}</ref> [[Liverpool F.C.|Liverpool]] held a 7-point lead over Manchester City on 3 January,<ref>{{Cite web |title=Premier League title race: Liverpool look to make history and overhaul Man City |quote=Liverpool were seven points clear of Manchester City until the champions beat them 2–1 on 3 January in what remains the Reds' only league defeat all season. |url=https://www.bbc.co.uk/sport/football/48231638 |work=BBC Sport |date=11 May 2019 |access-date=15 May 2019}}</ref> but finished runners-up with 97 points – the fourth highest total in Premier League history and the highest in English top-flight history for a second-placed team, having lost only one league match all season – to eventual champions City.<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/48136480 |date=12 May 2019 |title=Premier League: The numbers behind remarkable title battle |author=Emlyn Begley |work=BBC Sport}}</ref>
+
+[[Chelsea F.C.|Chelsea]] and [[Tottenham Hotspur F.C.|Tottenham Hotspur]] claimed the other two Champions League berths, finishing in third and fourth place respectively. Tottenham were in third place for much of the season and were considered potential title challengers until a 1–2 loss to [[Burnley F.C.|Burnley]] in February.<ref>{{cite web |last1=Rawkins |first1=Callum |title=Mauricio Pochettino Explains Why Tottenham's Premier League Title Challenge Faltered |url=https://www.90min.com/posts/6332822-mauricio-pochettino-explains-why-tottenham-s-premier-league-title-challenge-faltered |website=90min |date=29 March 2019 |access-date=14 May 2019}}</ref> Chelsea would go on to win the season's [[2018-19 UEFA Europa League|UEFA Europa League]], defeating [[Arsenal F.C.|Arsenal]] in the final 4–1. Arsenal had gone on a fourteen-game unbeaten run near the start of the season and began April in third place, but a run of four points in six matches saw them drop to fifth place, finishing outside of the Champions League spots.<ref>{{cite web |last1=Skelton |first1=Jack |title=Arsenal 1–1 Brighton |url=https://www.bbc.co.uk/sport/football/48081948 |work=BBC Sport |date=5 May 2019 |access-date=14 May 2019}}</ref> 
+
+[[Manchester United F.C.|Manchester United]]'s worst start to the season for 28 years  and 3–1 loss to Liverpool led to the sacking of manager [[José Mourinho]] in December,<ref>{{cite web |last1=Grez |first1=Matias |title=Jose Mourinho: Manchester United fires 'The Special One' after worst ever Premier League start |url=https://edition.cnn.com/2018/12/18/football/jose-mourinho-leaves-manchester-united-gbr-spt-intl/index.html |website=CNN |date=18 December 2018 |access-date=14 May 2019}}</ref> with former player [[Ole Gunnar Solskjær]] replacing him, initially as a caretaker. Solskjær was appointed permanently after an impressive run of results which culminated in United's away goals victory over [[Paris Saint Germain F.C.|Paris Saint-Germain]] in the [[2018–19 UEFA Champions League|UEFA Champions League]],<ref>{{cite news |last1=Ducker |first1=James |title=Ole Gunnar Solskjaer confirmed as permanent Manchester United manager on three-year contract |url=https://www.telegraph.co.uk/football/2019/03/28/ole-gunnar-solskjaer-confirmed-permanent-manchester-united-manager/ |archive-url=https://ghostarchive.org/archive/20220112/https://www.telegraph.co.uk/football/2019/03/28/ole-gunnar-solskjaer-confirmed-permanent-manchester-united-manager/ |archive-date=12 January 2022 |url-access=subscription |url-status=live |website=The Telegraph |date=28 March 2019 |access-date=14 May 2019}}{{cbignore}}</ref> but the team's poor form soon returned, and they eventually finished sixth after the team had won none of their final five league matches.<ref>{{cite news |last1=Fisher |first1=Ben |title=Premier League 2018–19 review: flops of the season |url=https://www.theguardian.com/football/blog/2019/may/13/premier-league-2018-19-review-flops-of-the-season |website=The Guardian |date=13 May 2019 |access-date=14 May 2019}}</ref> Newly promoted [[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]] achieved their highest finish since 1980 by finishing seventh, having taken points off every team in the league except Liverpool and [[Huddersfield Town A.F.C.|Huddersfield Town]].<ref>{{cite web |last1=Spiers |first1=Tim |title=Wolves boss Nuno nominated for prestigious manager award |url=https://www.expressandstar.com/sport/football/wolverhampton-wanderers-fc/2019/05/07/wolves-boss-nuno-nominated-for-prestigious-manager-award/ |website=Express and Star |date=7 May 2019 |access-date=14 May 2019 |archive-date=14 May 2019 |archive-url=https://web.archive.org/web/20190514092553/https://www.expressandstar.com/sport/football/wolverhampton-wanderers-fc/2019/05/07/wolves-boss-nuno-nominated-for-prestigious-manager-award/ |url-status=dead }}</ref> Their seventh-place finish was the highest for a newly promoted team since [[Ipswich Town F.C.|Ipswich Town]] finished 5th in the [[2000–01 in English football|2000–01 season.]]<ref>{{Cite web|title=Wolves' Premier League rise is impressive - but Ipswich Town's glorious 2000/01 season was even better|url=https://www.thenationalnews.com/sport/football/wolves-premier-league-rise-is-impressive-but-ipswich-town-s-glorious-2000-01-season-was-even-better-1.857751|access-date=2020-06-28|website=The National|date=6 May 2019 |language=en}}</ref>
+
+Huddersfield were the first team to be relegated, following their 0–2 defeat at [[Crystal Palace F.C.|Crystal Palace]] on 30 March 2019, coinciding with victories for [[Burnley F.C.|Burnley]] and [[Southampton F.C.|Southampton]]. They were relegated with six games remaining. This made Huddersfield the second team in Premier League history to be relegated before March ended, following [[Derby County F.C.|Derby County]] in [[2007–08 Premier League|2007–08]].<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/47676513 |title=Crystal Palace 2–0 Huddersfield |work=BBC Sport |date=30 March 2019 |author=Matthew Howarth}}</ref> Fulham joined them after a 1–4 defeat at [[Watford F.C.|Watford]] on 2 April, relegated with five games remaining.<ref>{{cite news |work=BBC Sport |author=Joe Bradshaw |title=Watford 4–1 Fulham |url=https://www.bbc.co.uk/sport/football/47701937 |date=2 April 2019}}</ref> [[Cardiff City F.C.|Cardiff City]] were the final team to be relegated following a 2–3 loss at home to Crystal Palace on 4 May with one game remaining.<ref>{{cite news |work=The Guardian |url=https://www.theguardian.com/football/live/2019/may/04/cardiff-city-v-crystal-palace-premier-league-live |date=4 May 2019 |title=Cardiff City 2–3 Crystal Palace: Premier League – As it happened |author=Scott Murray}}</ref>
+
+The fastest goal in Premier League history was scored this season on 23 April by [[Shane Long]] in a 1–1 draw between his side [[Southampton F.C.|Southampton]] and [[Watford F.C.|Watford]] after 7.69 seconds.<ref>{{cite web |title=Long scores fastest goal in Premier League history |url=https://www.premierleague.com/news/1195500 |publisher=Premier League |access-date=23 April 2019 |date=23 April 2019}}</ref><ref>{{cite web |title=Shane Long: Southampton striker scores quickest goal in Premier League history |url=https://www.bbc.co.uk/sport/football/48031952 |publisher=[[BBC Sport]] |access-date=23 April 2019 |date=23 April 2019}}</ref> On 4 May 2019, Fulham's [[Harvey Elliott]] became the youngest ever Premier League player at 16 years and 30 days.<ref>{{cite news |url=https://www.bbc.co.uk/sport/football/48162704 |work=BBC Sport |date=4 May 2019 |title=Harvey Elliott: Fulham midfielder becomes youngest ever Premier League player}}</ref> Tottenham Hotspur had a run of 28 games without a draw (20 wins, 8 losses), the longest ever recorded from the start of a Premier League season.<ref>{{cite news |title=Premier League quick stats: Spurs' first draw, shotless Bournemouth, Silva's assists |work=BBC Sport |date=2 March 2019 |url=https://www.bbc.co.uk/sport/football/47430316 |access-date=14 May 2019}}</ref> Manchester City finished the season without a draw in any of their final [[2018–19 Manchester City F.C. season#Fixtures|30 matches]]. 
+
+The season saw two aviation incidents involving Premier League personnel. On 27 October 2018, [[Leicester City F.C.|Leicester City]] owner [[Vichai Srivaddhanaprabha]] was killed in a [[2018 Leicester helicopter crash|helicopter crash]] outside the [[King Power Stadium]], shortly after a 1–1 home draw against [[West Ham United F.C.|West Ham United]]. Almost three months later, on 21 January 2019, Cardiff City player [[Emiliano Sala]], en route to join the club following [[Transfer of Emiliano Sala from FC Nantes to Cardiff City F.C.|his record signing]] from [[FC Nantes|Nantes]], died on board a Piper PA-46 Malibu aircraft that [[2019 Piper PA-46 Malibu crash|crashed]] off [[Alderney]].<ref name="BBC">{{cite web|url=https://www.bbc.co.uk/news/uk-wales-47166633|title=Emiliano Sala: Body identified as footballer|publisher=BBC|date=7 February 2019}}</ref>
+
+== Teams ==
+Twenty teams competed in the league&nbsp;– the top seventeen teams from the previous season and the three teams promoted from the [[2017–18 EFL Championship|Championship]]. The promoted teams were [[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]] (returning after a six-year absence), [[Cardiff City F.C.|Cardiff City]] and [[Fulham F.C.|Fulham]] (both teams returning after a four-year absence). They replaced [[Swansea City A.F.C.|Swansea City]], [[Stoke City F.C.|Stoke City]] and [[West Bromwich Albion F.C.|West Bromwich Albion]], who were relegated to the [[2018–19 EFL Championship|Championship]] after their top flight spells of seven, ten and eight years respectively.
+{{clear right}}
+
+=== Stadia and locations ===
+{{location map+ |England |width=440 |float=right |caption=Locations of the 2018–19 Premier League teams |places=
+{{location map~ |England |lat=51.5155   |long= -0.0922  |label_size=80|label=London|mark=Blue pog.svg|position=right}}
+{{location map~ |England |lat=50.735232 |long=-1.838287 |label_size=80|label=[[AFC Bournemouth|{{nowrap|Bournemouth}}]]|position=bottom}}
+{{location map~ |England |lat=50.861551 |long=-0.083624 |label_size=80|label=[[Brighton & Hove Albion F.C.|{{nowrap|Brighton &<br>Hove Albion}}]] |position=right}}
+{{location map~ |England |lat=53.788992 |long=-2.230194 |label_size=80|label=[[Burnley F.C.|Burnley]]|position=top}}
+{{location map~ |England |lat=51.4728   |long=-3.2030   |label_size=80|label=[[Cardiff City F.C.|Cardiff City]]|position=left}}
+{{location map~ |England |lat=53.438846 |long=-2.966285 |label_size=80|label=[[Everton F.C.|Everton]]|position=top}}
+{{location map~ |England |lat=53.654271 |long=-1.768365 |label_size=80|label=[[Huddersfield Town A.F.C.|Huddersfield&nbsp;Town]]|position=right}}
+{{location map~ |England |lat=52.620392 |long=-1.142267 |label_size=80|label=[[Leicester City F.C.|{{nowrap|Leicester City}}]]|position=right}}
+{{location map~ |England |lat=53.430845 |long=-2.960823 |label_size=80|label=[[Liverpool F.C.|Liverpool]]|position=left}}
+{{location map~ |England |lat=53.483056 |long=-2.200278 |label_size=80|label=[[Manchester City F.C.|{{nowrap|Manchester&nbsp;City}}]]|position=right}}
+{{location map~ |England |lat=53.463056 |long=-2.291389 |label_size=80|label=[[Manchester United F.C.|{{nowrap|Manchester&nbsp;United}}]]|position=bottom}}
+{{location map~ |England |lat=54.9756   |long=-1.6217   |label_size=80|label=[[Newcastle United F.C.|{{nowrap|Newcastle&nbsp;United}}]]|position=left}}
+{{location map~ |England |lat=50.905826 |long=-1.390975 |label_size=80|label=[[Southampton F.C.|Southampton]]|position=top}}
+{{location map~ |England |lat=51.649906 |long=-0.401531 |label_size=80|label=[[Watford F.C.|Watford]]|position=left}}
+{{location map~ |England |lat=52.5902   |long=-2.1304   |label_size=80|label=[[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]|position=left}}
+
+<!--DISPLAY OF LONDON TEAMS IN UPPER RIGHT CORNER-->
+{{Location map~ |England |mark=TransparentPlaceholder.png |marksize=1 |lat=55.7 |long=-0.2 |label_size=80|label='''[[Football in London|London]]&nbsp;teams:'''<br />
+[[Arsenal F.C.|Arsenal]]<br />
+[[Chelsea F.C.|Chelsea]]<br />
+[[Crystal Palace F.C.|Crystal Palace]]<br />
+[[Fulham F.C.|Fulham]]<br />
+[[Tottenham Hotspur F.C.|Tottenham&nbsp;Hotspur]]<br />
+[[West Ham United F.C.|West Ham United]]
+|position=right}}
+}}
+{{Location map+|Greater London
+ |width=300
+ |float=right
+ |caption=Greater London Premier League football clubs
+ |alt=Greater London Premier League football clubs
+ |places =
+ {{Location map~ |Greater London |lat=51.557311 |long=-0.116789 |mark=Blue 000080 pog.svg|label='''[[Arsenal F.C.|Arsenal]]'''|label_size=75|marksize=|position=top}}
+ {{Location map~ |Greater London |lat=51.481667 |long=-0.191111 |mark=Blue 000080 pog.svg|label='''[[Chelsea F.C.|Chelsea]]'''|label_size=75|marksize=|position=right}}
+ {{Location map~ |Greater London |lat=51.398333 |long=-0.085556 |mark=Blue 000080 pog.svg |label='''[[Crystal Palace F.C.|{{nowrap|Crystal Palace}}]]'''|label_size=75|marksize=|position=bottom}}
+ {{Location map~ |Greater London |lat=51.475    |long=-0.221667 |mark=Blue 000080 pog.svg |label='''[[Fulham F.C.|{{nowrap|Fulham}}]]'''|label_size=75|marksize=|position=left}}
+ {{Location map~ |Greater London |lat=51.555833 |long=-0.279722 |mark=Blue 000080 pog.svg |label='''[[Tottenham Hotspur F.C.|Tottenham<br />Hotspur]]<br/>([[Wembley Stadium|Wembley]])'''|label_size=75|marksize=|position=left}}
+ {{Location map~ |Greater London |lat=51.5974   |long=-0.0716   |mark=Blue 000080 pog.svg |label='''[[Tottenham Hotspur F.C.|Tottenham<br />Hotspur]]<br/>([[Tottenham Hotspur Stadium|Tottenham]])'''|label_size=75|marksize=|position=top}}
+<!-- DO NOT ADD WATFORD TO THIS MAP. IT IS NOT IN LONDON. IF YOU ADD WATFORD IT WILL JUST BE REMOVED -->
+ {{Location map~ |Greater London |lat=51.538611 |long=-0.016389 |mark=Blue 000080 pog.svg |label='''[[West Ham United F.C.|{{nowrap|West Ham United}}]]'''|label_size=75|marksize=|position=right}}
+}}
+<!-- Use the same name as the article name. Only use sponsored names where there is no alternative. -->
+:''Note: Table lists in alphabetical order.''
+{| class="wikitable sortable"
+|-
+! Team
+! Location
+! Stadium
+! Capacity<ref>{{cite web |title=Premier League Handbook 2018/19 |url=https://pulse-static-files.s3.amazonaws.com/premierleague/document/2018/07/30/8944eb84-6450-4f80-8f46-64c6e2e1b929/PL_Handbook-2018-19.pdf |publisher=Premier League |access-date=30 July 2018 |archive-url=https://web.archive.org/web/20181104172715/https://pulse-static-files.s3.amazonaws.com/premierleague/document/2018/07/30/8944eb84-6450-4f80-8f46-64c6e2e1b929/PL_Handbook-2018-19.pdf |archive-date=4 November 2018 |url-status=dead }}</ref>
+|-
+|[[Arsenal F.C.|Arsenal]]
+|[[London]] {{small|([[Holloway, London|Holloway]])}}
+|[[Emirates Stadium]]
+|style="text-align:center"|{{Nts|60,260}}
+|-
+|[[AFC Bournemouth|Bournemouth]]
+|[[Bournemouth]]
+|[[Dean Court]]
+|style="text-align:center"|{{Nts|11,329}}
+|-
+|[[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]
+|[[Falmer]]
+|[[Falmer Stadium]]
+|style="text-align:center"|{{Nts|30,666}}
+|-
+|[[Burnley F.C.|Burnley]]
+|[[Burnley]]
+|[[Turf Moor]]
+|style="text-align:center"|{{Nts|21,944}}
+|-
+|[[Cardiff City F.C.|Cardiff City]]
+|[[Cardiff]]
+|[[Cardiff City Stadium]]
+|style="text-align:center"|{{Nts|33,316}}
+|-
+|[[Chelsea F.C.|Chelsea]]
+|London {{small|([[Fulham]])}}
+|[[Stamford Bridge (stadium)|Stamford Bridge]]
+|style="text-align:center"|{{Nts|40,853}}
+|-
+|[[Crystal Palace F.C.|Crystal Palace]]
+|London {{small|([[Selhurst]])}}
+|[[Selhurst Park]]
+|style="text-align:center"|{{Nts|26,074}}
+|-
+|[[Everton F.C.|Everton]]
+|[[Liverpool]] {{small|([[Walton, Liverpool|Walton]])}}
+|[[Goodison Park]]
+|style="text-align:center"|{{Nts|39,221}}
+|-
+|[[Fulham F.C.|Fulham]]
+|London {{small|(Fulham)}}
+|[[Craven Cottage]]
+|style="text-align:center"|{{Nts|25,700}}
+|-
+|[[Huddersfield Town A.F.C.|Huddersfield Town]]
+|[[Huddersfield]]
+|[[Kirklees Stadium]]
+|style="text-align:center"|{{Nts|24,121}}
+|-
+|[[Leicester City F.C.|Leicester City]]
+|[[Leicester]]
+|[[King Power Stadium]]
+|style="text-align:center"|{{Nts|32,273}}
+|-
+|[[Liverpool F.C.|Liverpool]]
+|Liverpool {{small|([[Anfield (suburb)|Anfield]])}}
+|[[Anfield]]
+|style="text-align:center"|{{Nts|53,394}}
+|-
+|[[Manchester City F.C.|Manchester City]]
+|[[Manchester]] {{small|([[Bradford, Manchester|Bradford]])}}
+|[[City of Manchester Stadium]]
+|style="text-align:center"|{{Nts|55,017}}
+|-
+|[[Manchester United F.C.|Manchester United]]
+|Manchester {{small|([[Old Trafford (area)|Old Trafford]])}}
+|[[Old Trafford]]
+|style="text-align:center"|{{Nts|74,879}}
+|-
+|[[Newcastle United F.C.|Newcastle United]]
+|[[Newcastle upon Tyne]]
+|[[St James' Park]]
+|style="text-align:center"|{{Nts|52,354}}
+|-
+|[[Southampton F.C.|Southampton]]
+|[[Southampton]]
+|[[St Mary's Stadium]]
+|style="text-align:center"|{{Nts|32,384}}
+|-
+|rowspan=2|[[Tottenham Hotspur F.C.|Tottenham Hotspur]]
+|London {{small|([[Wembley]])}}
+|[[Wembley Stadium]]{{efn|Tottenham Hotspur were due to play their first three home games at Wembley due to the [[Tottenham Hotspur Stadium|rebuilding]] of their own stadium,<ref>{{cite web |title=Tottenham: Liverpool the visitors for first game at new stadium |date=14 June 2018 |url=https://www.bbc.co.uk/sport/football/44480283 |publisher=BBC Sport |access-date=14 June 2018}}</ref><ref>{{cite web |title=Tottenham delay move to new stadium over 'safety issues' |url=https://www.bbc.co.uk/sport/football/45177215 |publisher=BBC Sport |access-date=13 August 2018|date=13 August 2018}}</ref> but delays in the construction process meant Tottenham did not play their first match there until 3 April 2019.<ref>{{Cite news |title=Tottenham confirm they will not play in new stadium until 2019 |url=https://www.theguardian.com/football/2018/oct/26/tottenham-mauricio-pochettino-real-madrid-wembley-nfl-manchester-city |last=Aarons |first=Ed |date=26 October 2018 |newspaper=The Guardian|access-date=28 October 2018}}</ref><ref>{{cite web |title=Tottenham continuing to play at Wembley for next month with no concrete date to open new stadium |publisher=Sky Sports |date=9 January 2019|access-date=19 January 2019 |url=https://www.skysports.com/football/news/11675/11602635/tottenham-continuing-to-play-at-wembley-for-next-month-with-no-concrete-date-to-open-new-stadium}}</ref><ref>{{cite news |title=Tottenham to play Crystal Palace in first game at new stadium |url=https://www.bbc.co.uk/sport/football/47604224 |publisher=BBC Sport |date=17 March 2019 |access-date=2 April 2019 }}</ref> }}
+|style="text-align:center"|{{nts|90,000}}{{efn|Capacity was restricted to 51,000 between December and 10 February,<ref>{{cite web |title=Tottenham stadium: Spurs granted extension to stay at Wembley |url=https://www.bbc.co.uk/sport/football/46171505 |publisher=BBC Sport |date=11 November 2018}}</ref><ref>{{cite web |title=Tottenham get Wembley capacity increase from council |date=17 January 2019 |url=https://www.bbc.co.uk/sport/football/46903625 |publisher=BBC Sport}}</ref> though they hosted Manchester United on 13 January at full capacity.<ref>{{cite web |title=Tottenham Hotspur 0–1 Manchester United |url=https://www.bbc.co.uk/sport/football/46772779 |publisher=BBC Sport |date=13 January 2019|first=Phil|last=McNulty}}</ref> They also hosted Arsenal on 2 March with full capacity.<ref>{{cite web |title=Refunds and Ticketing|url=https://www.tottenhamhotspur.com/news/2019/february/refunds-and-ticketing/|publisher=Tottenham Hotspur |date=7 February 2019}}</ref>}}
+|-
+|London {{small|([[Tottenham]])}}
+|[[Tottenham Hotspur Stadium]]
+|style="text-align:center"|{{Nts|62,062}}
+|-
+|[[Watford F.C.|Watford]]
+|[[Watford]]
+|[[Vicarage Road]]
+|style="text-align:center"|{{Nts|20,400}}
+|-
+|[[West Ham United F.C.|West Ham United]]
+|London {{small|([[Stratford, London|Stratford]])}}
+|[[London Stadium]]
+|style="text-align:center"|{{Nts|60,000}}
+|-
+|[[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]
+|[[Wolverhampton]]
+|[[Molineux Stadium]]
+|style="text-align:center"|{{Nts|32,050}}
+|}
+{{notelist}}
+
+=== Personnel and kits ===
+{{Commons|2018–19 Premier League kits}}
+{| class="wikitable sortable"
+|-
+! Team
+! Manager
+! Captain
+! Kit manufacturer
+! Shirt sponsor (chest)
+! Shirt sponsor (sleeve)
+|-
+|[[2018–19 Arsenal F.C. season|Arsenal]]
+|{{flagicon|ESP}} {{sortname|Unai|Emery}}
+|{{flagicon|FRA|1974}} {{sortname|Laurent|Koscielny}}
+|[[Puma (brand)|Puma]]<ref>{{cite web |title=Puma and Arsenal announce partnership |url=http://www.arsenal.com/news/news-archive/puma-and-arsenal-announce-partnership |publisher=Arsenal FC |access-date=23 June 2015}}</ref>
+|[[Emirates (airline)|Fly Emirates]]<ref>{{cite news |title=Arsenal football club in £150m Emirates deal |url=https://www.bbc.co.uk/news/business-20464096 |work=BBC News |access-date=23 June 2015 |date=23 November 2012}}</ref>
+|[[Rwanda Development Board|Visit Rwanda]]<ref>{{cite web |title=Arsenal partner with 'Visit Rwanda' |url=https://www.arsenal.com/news/club-welcomes-visit-rwanda-new-partner |publisher=Arsenal FC |access-date=23 May 2018}}</ref>
+|-
+|[[2018–19 AFC Bournemouth season|Bournemouth]]
+|{{flagicon|ENG}} {{sortname|Eddie|Howe}}
+|{{flagicon|ENG}} {{sortname|Simon|Francis|dab=footballer}}<ref>{{cite web |title=Simon Francis named as AFC Bournemouth club captain for 2016/17 season |date=17 July 2016 |url=http://www.afcb.co.uk/news/article/2016-17/simon-francis-named-as-afc-bournemouth-club-captain-for-201617-season.-3190098.aspx |publisher=AFC Bournemouth |access-date=28 November 2016}}</ref>
+|[[Umbro]]<ref>{{cite web |title=#NextChapter: AFC Bournemouth and Umbro |url=http://www.afcb.co.uk/news/article/2016-17/nextchapter-afc-bournemouth-and-umbro-3693790.aspx|archive-url=https://web.archive.org/web/20190827040354/https://www.afcb.co.uk/news/article/2016-17/nextchapter-afc-bournemouth-and-umbro-3693790.aspx|url-status=dead|archive-date=2019-08-27}}</ref>
+|M88<ref>{{cite web |url=http://www.insideworldfootball.com/2017/06/22/bournemouth-lay-foundations-mansion-asia-m88-shirt-deal/ |title=AFC Bournemouth unveil Mansion Group as Premier League shirt sponsor |website=insideworldfootball.com |date=22 June 2017 |access-date=22 June 2017}}</ref>
+|Mansion Group<ref>{{cite web |url=http://www.insideworldfootball.com/2017/08/30/mansion-go-bournemouth-adding-sleeve-shirt-front-sponsorship/ |title=Mansion go all-in with Bournemouth adding sleeve to shirt front sponsorship |website=insideworldfootball.com |date=30 August 2017 |access-date=1 September 2017}}</ref>
+|-
+|[[2018–19 Brighton & Hove Albion F.C. season|Brighton & Hove Albion]]
+|{{flagicon|IRL}} {{sortname|Chris|Hughton}}
+|{{flagicon|ESP}} [[Bruno (footballer, born 1980)|Bruno]]<ref>{{cite news |title=Brighton captain Bruno willing to give Manchester City pal David Silva a pasting in season opener |url=https://www.mirror.co.uk/sport/football/news/brighton-bruno-city-pal-silva-10947285 |newspaper=Daily Mirror |access-date=4 October 2017}}</ref>
+|[[Nike, Inc.|Nike]]<ref name=BrightonKitDeal>{{cite web |title=New Kit Partnership with Nike |url=http://www.seagulls.co.uk/news/article/brighton-and-hove-albion-announce-new-kit-partnership-with-nike-1432659.aspx/ |publisher=Brighton & Hove Albion FC |access-date=3 June 2014 |archive-url=https://web.archive.org/web/20140606234056/http://www.seagulls.co.uk/news/article/brighton-and-hove-albion-announce-new-kit-partnership-with-nike-1432659.aspx/ |archive-date=6 June 2014 |url-status=dead }}</ref>
+|[[American Express]]<ref name=BrightonKitDeal/>
+|[[JD Sports|JD]]<ref>{{cite web |url=https://www.brightonandhovealbion.com/news/2018/august/albion-extend-jd-partnership/ |title=Albion Extend JD Partnership |publisher=Brighton & Hove Albion FC |date=11 August 2018 |access-date=11 August 2018 |archive-date=4 April 2019 |archive-url=https://web.archive.org/web/20190404200235/https://www.brightonandhovealbion.com/news/2018/august/albion-extend-jd-partnership/ |url-status=dead }}</ref>
+|-
+|[[2018–19 Burnley F.C. season|Burnley]]
+|{{flagicon|ENG}} {{sortname|Sean|Dyche}}
+|{{flagicon|ENG}} {{sortname|Tom|Heaton}}<ref>{{cite web |title=Tom Heaton – player profile |url=http://www.burnleyfootballclub.com/team/player-profile/?playerid=269125&tcmuri=891581 |publisher=Burnley FC |access-date=28 November 2016|archive-url=https://web.archive.org/web/20161201143923/http://www.burnleyfootballclub.com/team/player-profile/?playerid=269125&tcmuri=891581|archive-date=1 December 2016|url-status=dead}}</ref>
+|Puma<ref>{{cite web |title=Burnley sign new Puma kit deal |url=http://www.lancashiretelegraph.co.uk/business/4864368.Burnley_sign_new_Puma_kit_deal/ |website=Lancashire Telegraph |date=21 January 2010 |access-date=17 May 2013}}</ref>
+|LaBa360<ref>{{cite web |url=http://www.burnleyfootballclub.com/news/2018/july/puma-home-kit-201819/ |title=Puma Home Kit: 2018/19 |publisher=Burnley FC |access-date=3 July 2018 |archive-date=3 July 2018 |archive-url=https://web.archive.org/web/20180703075520/https://www.burnleyfootballclub.com/news/2018/july/puma-home-kit-201819/ |url-status=dead }}</ref>
+|AstroPay
+|-
+|[[2018–19 Cardiff City F.C. season|Cardiff City]]
+|{{flagicon|ENG}} {{sortname|Neil|Warnock}}
+|{{flagicon|ENG}} {{sortname|Sean|Morrison|dab=footballer}}
+|[[Adidas]]
+|[[Tourism Malaysia]]
+|[[JD Sports|JD]]<ref>{{cite web |url=https://www.cardiffcityfc.co.uk/news/2018/august/jd-announced-as-clubs-first-sleeve-sponsor/ |title=JD Sports announced s club's first sleeve sponsor |publisher=Cardiff City FC |date=4 August 2018 |access-date=4 August 2018}}</ref>
+|-
+|[[2018–19 Chelsea F.C. season|Chelsea]]
+|{{flagicon|ITA}} {{sortname|Maurizio|Sarri}}
+|{{flagicon|ENG}} {{sortname|Gary|Cahill}}<ref>{{cite web |title=Captain Cahill: Delighted, proud and excited |url=http://www.chelseafc.com/news/latest-news/2017/07/captain-cahill--delighted--proud-and-excited.html |publisher=Chelsea FC |access-date=26 July 2017}}</ref>
+|Nike<ref>{{cite web |title=Chelsea and Nike announce long-term partnership |url=http://www.chelseafc.com/news/latest-news/2016/10/chelsea-and-nike-announce-long-term-partnership.html |publisher=Chelsea FC |access-date=13 October 2016}}</ref>
+|[[Yokohama Rubber Company|Yokohama Tyres]]<ref>{{cite news |url=https://www.theguardian.com/football/2015/feb/26/chelsea-shirt-deal-yokohama-rubber |title=Chelsea seal £200m shirt sponsorship deal with Yokohama Rubber |newspaper=The Guardian |access-date=23 June 2015}}</ref>
+|[[Hyundai Motor Company|Hyundai]]<ref>{{cite web |url=https://www.chelseafc.com/en/news/2018/6/11/chelsea-and-hyundai-begin-new-partnership |title=Chelsea and Hyundai Begin New Partnership |publisher=Chelsea FC |access-date=11 June 2018 |date=11 June 2018}}</ref>
+|-
+|[[2018–19 Crystal Palace F.C. season|Crystal Palace]]
+|{{flagicon|ENG}} {{sortname|Roy|Hodgson}}
+|{{flagicon|SRB}} {{sortname|Luka|Milivojević| |Milivojevic, Luka}}
+|Puma<ref>{{cite web |title=Revealed: Crystal Palace and Puma 2018/19 Kits |url=https://www.cpfc.co.uk/news/2018/may/revealed-crystal-palace-and-puma-201819-kits/ |publisher=Crystal Palace FC |access-date=10 May 2018 |date=9 May 2018 |archive-url=https://web.archive.org/web/20180509230643/https://www.cpfc.co.uk/news/2018/may/revealed-crystal-palace-and-puma-201819-kits/ |archive-date=9 May 2018 |url-status=dead}}</ref>
+|ManBetX<ref>{{cite web |title=Palace Announce New Shirt Sponsor, ManBetX |url=https://www.cpfc.co.uk/news/2017/june/palace-announce-new-shirt-sponsor-manbetx |publisher=Crystal Palace FC |access-date=26 June 2017}}</ref>
+|Dongqiudi
+|-
+|[[2018–19 Everton F.C. season|Everton]]
+|{{flagicon|POR}} {{sortname|Marco|Silva}}
+|{{flagicon|ENG}} {{sortname|Phil|Jagielka}}
+|Umbro<ref>{{Cite web|url=https://www.telegraph.co.uk/sport/football/teams/everton/10617402/Everton-announce-new-Umbro-kit-deal.html |archive-url=https://ghostarchive.org/archive/20220112/https://www.telegraph.co.uk/sport/football/teams/everton/10617402/Everton-announce-new-Umbro-kit-deal.html |archive-date=12 January 2022 |url-access=subscription |url-status=live|title=Everton announce new Umbro kit deal|website=www.telegraph.co.uk|date=4 February 2014 }}{{cbignore}}</ref>
+|[[SportPesa]]<ref>{{cite news |title=Everton confirm SportPesa as new shirt sponsor |url=http://www.liverpoolecho.co.uk/sport/football/football-news/everton-confirm-sportpesa-new-shirt-13037774 |newspaper=Liverpool Echo |access-date=15 May 2017}}</ref>
+|[[Angry Birds]]<ref>{{cite web |title=Everton Sign Sleeve Deal With Games Giant Rovio Entertainment |url=http://www.evertonfc.com/news/2017/09/16/everton-sign-sleeve-deal-with-games-giant-rovio-entertainment |publisher=Everton FC |access-date=17 September 2017 |archive-url=https://web.archive.org/web/20170919014136/http://www.evertonfc.com/news/2017/09/16/everton-sign-sleeve-deal-with-games-giant-rovio-entertainment |archive-date=19 September 2017 |url-status=dead }}</ref>
+|-
+|[[2018–19 Fulham F.C. season|Fulham]]
+|{{flagicon|ENG}} {{sortname|Scott|Parker}}
+|{{flagicon|SCO}} {{sortname|Tom|Cairney}}
+|Adidas
+|[[Dafabet]]
+|ICM<ref>{{cite web |title=New Sleeve Sponsor: ICM |url=http://www.fulhamfc.com/news/2018/august/11/icm-sleeve-sponsor |publisher=Fulham FC |access-date=11 August 2018 |date=11 August 2018}}</ref>
+|-
+|[[2018–19 Huddersfield Town A.F.C. season|Huddesfield Town]]
+|{{flagicon|GER}} {{sortname|Jan|Siewert}}
+|{{flagicon|ENG}} {{sortname|Tommy|Smith|Tommy Smith (footballer, born 1992)}}<ref>{{cite web |title=Tommy Smith becomes Huddersfield Town club captain for Premier League season |url=http://www.examiner.co.uk/sport/football/news/tommy-smith-becomes-huddersfield-town-13455599 |publisher=Examiner |access-date=5 October 2017 |date=9 August 2017}}</ref>
+|Umbro<ref>{{cite web |title=Town Teams Up with Umbro for 2018/19! |url=https://www.htafc.com/news/2018/april/town-teams-up-with-umbro-from-201819/ |publisher=Huddersfield Town AFC |access-date=10 May 2018 |date=9 May 2018}}</ref>
+|OPE Sports<ref>{{cite web |title=OPE SPORTS – New Shirt Sponsor |url=https://www.htafc.com/news/2017/june/ope-sports---new-shirt-sponsor/ |publisher=Huddersfield Town AFC |access-date=30 June 2017}}</ref>
+|Leisu Sports<ref>{{cite web |title=2018/19 Umbro Home Kit Revealed! |url=https://www.htafc.com/news/2018/june/201819-umbro-home-kit-revealed/ |publisher=Huddersfield Town AFC |access-date=8 June 2018}}</ref>
+|-
+|[[2018–19 Leicester City F.C. season|Leicester City]]
+|{{flagicon|NIR}} {{sortname|Brendan|Rodgers}}
+|{{flagicon|JAM}} {{sortname|Wes|Morgan}}<ref>{{cite news |url=http://www.leicestermercury.co.uk/Leicester-City-captain-Wes-Morgan-fit-ready/story-27543927-detail/story.html |archive-url=https://web.archive.org/web/20150810011950/http://www.leicestermercury.co.uk/Leicester-City-captain-Wes-Morgan-fit-ready/story-27543927-detail/story.html |url-status=dead |archive-date=10 August 2015 |title=Leicester City captain Wes Morgan 'fit and ready' for Premier League season after hectic summer |newspaper=Leicester Mercury}}</ref>
+|Adidas<ref>{{Cite news |url=https://www.footyheadlines.com/2018/05/leak-confirmed-leicester-city-announce-adidas-kit-deal.html |title=Leak Confirmed – Leicester City Announce Adidas Kit Deal |website=Footy Headlines |date=17 May 2018|access-date=18 May 2018}}</ref>
+|[[King Power]]<ref>{{cite web |title=2014/15 PUMA Home Kit Now on Sale! |url=http://www.lcfc.com/news/article/180714-201415-puma-home-kit-on-sale-today-1768694.aspx |publisher=Leicester City FC |access-date=23 June 2015}}</ref>
+|[[Sabeco Brewery|Bia Saigon]]<ref>{{Cite news |url=https://www.lcfc.com/news/792418/leicester-city-and-thaibev-agree-multiyear-global-partnership/press-release |title=Leicester City And ThaiBev Agree Multi-Year Global Partnership|access-date=3 August 2018}}</ref>
+|-
+|[[2018–19 Liverpool F.C. season|Liverpool]]
+|{{flagicon|GER}} {{sortname|Jürgen|Klopp| |Klopp, Jurgen}}
+|{{flagicon|ENG}} {{sortname|Jordan|Henderson}}<ref>{{cite web |title=Henderson appointed Liverpool captain |date=10 July 2015 |url=http://www.liverpoolfc.com/news/first-team/188441-henderson-appointed-liverpool-captain |publisher=Liverpool F.C.}}</ref>
+|[[New Balance]]<ref>{{Cite web|url=https://www.sportbusiness.com/news/liverpool-attacks-new-balance-in-court-nike-moves-on-kit-design/|title=Liverpool attacks New Balance in court, Nike moves on kit design|date=21 October 2019|website=SportBusiness}}</ref>
+|[[Standard Chartered]]<ref>{{cite web |url=https://www.sportspro.com/news/liverpool-standard-chartered-160-million-shirt-sponsor-renewal/ |title=Liverpool score UK£160m renewal with Standard Chartered |website=SportsPro |date=24 May 2018 }}</ref>
+|[[Western Union]]<ref>{{cite web |title=Western Union signs sponsorship deal with Liverpool football club |url=https://www.ft.com/content/7930dbd4-7c40-11e7-ab01-a13271d1ee9c |website=Financial Times |access-date=9 August 2017}}</ref>
+|-
+|[[2018–19 Manchester City F.C. season|Manchester City]]
+|{{flagicon|ESP}} {{sortname|Pep|Guardiola}}
+|{{flagicon|BEL}} {{sortname|Vincent|Kompany}}<ref>{{Cite news|url=https://www.bbc.co.uk/sport/football/45663141|title=Kompany to donate testimonial profits|work=BBC Sport |date=27 September 2018 }}</ref>
+|Nike<ref>{{cite news |title=Manchester City's six-year kit deal with Nike could earn the Premier League leaders up to £12million a year |url=https://www.telegraph.co.uk/sport/football/teams/manchester-city/9247044/Manchester-Citys-six-year-kit-deal-with-Nike-could-earn-the-Premier-League-leaders-up-to-12million-a-year.html |archive-url=https://ghostarchive.org/archive/20220112/https://www.telegraph.co.uk/sport/football/teams/manchester-city/9247044/Manchester-Citys-six-year-kit-deal-with-Nike-could-earn-the-Premier-League-leaders-up-to-12million-a-year.html |archive-date=12 January 2022 |url-access=subscription |url-status=live |newspaper=The Daily Telegraph |access-date=23 June 2015 |location=London |first=Mark |last=Ogden |date=4 May 2012}}{{cbignore}}</ref>
+|[[Etihad Airways]]<ref>{{cite news |title=Manchester City bank record £400m sponsorship deal with Etihad Airways |url=https://www.theguardian.com/football/2011/jul/08/manchester-city-deal-etihad-airways |newspaper=The Guardian |access-date=23 June 2015 |location=London |first=Daniel |last=Taylor |date=8 July 2011}}</ref>
+|[[Nexen Tire]]<ref>{{cite news |title=Man City and Nexen Tire announce Premier League first partnership |url=https://www.mancity.com/news/club-news/2017/03/17/manchester-city-and-nexen-tire-announce-first-premier-league-shirt-sleeve-partnership/1489758525960 |access-date=17 May 2017 |publisher=Manchester City FC |first=John |last=Edwards |date=17 March 2017 |archive-url=https://web.archive.org/web/20170509110955/https://www.mancity.com/news/club-news/2017/03/17/manchester-city-and-nexen-tire-announce-first-premier-league-shirt-sleeve-partnership/1489758525960 |archive-date=9 May 2017 |url-status=dead }}</ref>
+|-
+|[[2018–19 Manchester United F.C. season|Manchester United]]
+|{{flagicon|NOR}} {{sortname|Ole Gunnar|Solskjær| |Solskjaer, Ole Gunnar}} 
+|{{flagicon|ECU}} {{sortname|Antonio|Valencia}}<ref>{{cite news |title=Solskjaer Clarifies the Captaincy |url=https://www.manutd.com/en/news/detail/antonio-valencia-is-still-manchester-united-captain-confirms-ole-gunnar-solskjaer |publisher=Manchester United Official Website |access-date=28 December 2018}}</ref>
+|Adidas<ref>{{cite news |title=Manchester United and Adidas in £750m deal over 10 years |url=https://www.bbc.co.uk/news/business-28282444 |work=BBC News |access-date=23 June 2015}}</ref>
+|[[Chevrolet]]<ref>{{cite news |title=Manchester United's £53m shirt deal with Chevrolet unaffected despite likely absence of Champions League |url=https://www.telegraph.co.uk/sport/football/teams/manchester-united/10637024/Manchester-Uniteds-53m-shirt-deal-with-Chevrolet-unaffected-despite-likely-absence-of-Champions-League.html |archive-url=https://ghostarchive.org/archive/20220112/https://www.telegraph.co.uk/sport/football/teams/manchester-united/10637024/Manchester-Uniteds-53m-shirt-deal-with-Chevrolet-unaffected-despite-likely-absence-of-Champions-League.html |archive-date=12 January 2022 |url-access=subscription |url-status=live |newspaper=The Daily Telegraph |access-date=23 June 2015}}{{cbignore}}</ref>
+|[[Kohler Co.|Kohler]]<ref>{{cite news |title=Kohler Unveiled as Shirt Sleeve Sponsor |url=https://www.manutd.com/en/news/detail/kohler-unveiled-as-man-united-principal-partner-and-shirt-sleeve-sponsor |publisher=Manchester United |date=12 July 2018 |access-date=12 July 2018}}</ref>
+|-
+|[[2018–19 Newcastle United F.C. season|Newcastle United]]
+|{{flagicon|ESP}} {{sortname|Rafael|Benítez| |Benitez, Rafael}}
+|{{flagicon|ENG}} {{sortname|Jamaal|Lascelles}}
+|Puma<ref>{{cite web |url=http://www.90min.com/posts/5006692-revealed-newcastle-united-officially-announce-125th-anniversary-kit-featuring-new-sponsor-fun88 |title=REVEALED: Newcastle United Officially Announce 125th Anniversary Kit Featuring New Sponsor Fun88 |date=15 May 2017 |access-date=29 April 2018 |archive-date=4 August 2019 |archive-url=https://web.archive.org/web/20190804200009/https://www.90min.com/posts/5006692-revealed-newcastle-united-officially-announce-125th-anniversary-kit-featuring-new-sponsor-fun88 |url-status=dead }}</ref>
+|Fun88<ref>{{cite web |title=FUN88 becomes Newcastle United shirt sponsor |date=15 May 2017 |url=https://www.nufc.co.uk/news/latest-news/fun88-becomes-newcastle-united-shirt-sponsor |publisher=Newcastle United FC |access-date=15 May 2017 |archive-date=16 May 2017 |archive-url=https://web.archive.org/web/20170516104112/https://www.nufc.co.uk/news/latest-news/fun88-becomes-newcastle-united-shirt-sponsor |url-status=dead }}</ref>
+|–
+|-
+|[[2018–19 Southampton F.C. season|Southampton]]
+|{{flagicon|AUT}} {{sortname|Ralph|Hasenhüttl| |Hasenhuttl, Ralph}}
+|{{nowrap|{{flagicon|DEN}} {{sortname|Pierre-Emile|Højbjerg| |Hojbjerg, Pierre-Emile}}{{efn|name=SotonCap}}}}
+|[[Under Armour]]<ref>{{cite web |title=Saints announce multi-year partnership with Under Armour |url=http://www.saintsfc.co.uk/news/article/20160414-announcement-southampton-fc-under-armour-3058747.aspx |publisher=Southampton FC |access-date=14 April 2016 |archive-url=https://web.archive.org/web/20160605071622/http://www.saintsfc.co.uk/news/article/20160414-announcement-southampton-fc-under-armour-3058747.aspx |archive-date=5 June 2016 |url-status=dead }}</ref>
+|colspan=2|[[Virgin Media]]<ref>{{cite web |title=Virgin Media become Southampton's main club sponsor |url=http://www.saintsfc.co.uk/news/article/2016-17/20160608-southampton-virgin-media-announce-shirt-partnership-3138459.aspx |publisher=Southampton FC |access-date=2 July 2016 |archive-url=https://web.archive.org/web/20160815130434/http://www.saintsfc.co.uk/news/article/2016-17/20160608-southampton-virgin-media-announce-shirt-partnership-3138459.aspx |archive-date=15 August 2016 |url-status=dead }}</ref>
+|-
+|[[2018–19 Tottenham Hotspur F.C. season|Tottenham Hotspur]]
+|{{flagicon|ARG}} {{sortname|Mauricio|Pochettino}}
+|{{flagicon|FRA|1974}} {{sortname|Hugo|Lloris}}<ref>{{cite news |url=http://metro.co.uk/2015/06/23/harry-kane-set-to-be-named-tottenham-vice-captain-5261452/ |title=Tottenham news: Spurs 'set to name Harry Kane vice-captain' – Metro News |newspaper=Metro}}</ref>
+|Nike<ref>{{cite web |title=TOTTENHAM HOTSPUR ANNOUNCES MULTI-YEAR PARTNERSHIP WITH NIKE |url=http://www.tottenhamhotspur.com/news/club/announcement/tottenham-hotspur-announces-multi-year-partnership-with-nike-300617/ |publisher=Tottenham Hotspur FC |access-date=30 June 2017}}</ref>
+|[[AIA Group|AIA]]<ref>{{cite web |title=AIA TO BECOME TOTTENHAM HOTSPUR'S NEW PRINCIPAL PARTNER |url=http://www.tottenhamhotspur.com/news/aia-to-become-tottenham-hotspurand39s-new-principal-partner-130214/ |publisher=Tottenham Hotspur FC |access-date=23 June 2015}}</ref>
+|-
+|[[2018–19 Watford F.C. season|Watford]]
+|{{flagicon|ESP}} {{sortname|Javi|Gracia}}
+|{{flagicon|ENG}} {{sortname|Troy|Deeney}}<ref>{{cite news |url=https://www.theguardian.com/football/blog/2015/aug/06/premier-league-preview-watford |title=Premier League 2015–16 preview No18: Watford |first=Simon |last=Burnton |newspaper=The Guardian}}</ref>
+|Adidas<ref>{{cite web |title=Watford Announce Adidas Deal |url=http://www.footyheadlines.com/2016/12/watford-announce-adidas-deal.html |website=footyheadlines.com |access-date=6 December 2016}}</ref>
+|[[FxPro]]
+|MoPlay<ref>{{cite web |url=https://www.watfordfc.com/club/news-watford-announce-sleeve-partnership-moplay |title=News: Watford Announce Sleeve Partnership With MoPlay |publisher=Watford FC |date=11 August 2018 |access-date=11 August 2018 |archive-url=https://web.archive.org/web/20190413165217/https://www.watfordfc.com/club/news-watford-announce-sleeve-partnership-moplay |archive-date=13 April 2019 |url-status=dead }}</ref>
+|-
+|[[2018–19 West Ham United F.C. season|West Ham United]]
+|{{flagicon|CHI}} {{sortname|Manuel|Pellegrini}}
+|{{flagicon|ENG}} {{sortname|Mark|Noble}}<ref>{{cite news |url=https://www.theguardian.com/football/video/2015/aug/27/slaven-bilic-thanks-kevin-nolan-west-ham-captain-leaves-club-video |title=Slaven Bilic thanks Kevin Nolan as West Ham captain leaves club – video |date=27 August 2015 |newspaper=The Guardian}}</ref>
+|Umbro<ref>{{cite web |title=West Ham re-united with Umbro |url=http://www.whufc.com/News/Articles/2015/April/30-April/West-Ham-re-united-with-Umbro |archive-url=https://web.archive.org/web/20150502171731/http://www.whufc.com/News/Articles/2015/April/30-April/West-Ham-re-united-with-Umbro |url-status=dead |archive-date=2 May 2015 |publisher=West Ham United FC |access-date=23 June 2015}}</ref>
+|[[Betway]]<ref>{{cite web |url=http://www.whufc.com/News/Articles/2015/February/06-February/Hammers-announce-Betway-sponsorship |title=Hammers announce Betway sponsorship |publisher=West Ham United FC |access-date=23 June 2015 |archive-url=https://web.archive.org/web/20150626121855/http://www.whufc.com/News/Articles/2015/February/06-February/Hammers-announce-Betway-sponsorship |archive-date=26 June 2015 |url-status=dead}}</ref>
+|Basset & Gold<ref>{{cite web |url=https://www.whufc.com/news/articles/2018/july/13-july/west-ham-united-and-basset-gold-agree-new-ground-breaking-shirt |title=West Ham United and Basset & Gold agree new ground-breaking shirt sleeve and eSports partnership |publisher=West Ham United FC |date=13 July 2018 |access-date=13 July 2018}}</ref>
+|-
+|{{nowrap|[[2018–19 Wolverhampton Wanderers F.C. season|Wolverhampton Wanderers]]}}
+|{{nowrap|{{flagicon|POR}} {{sortname|Nuno|Espírito Santo| |Espirito Santo, Nuno}}}}
+|{{flagicon|ENG}} {{sortname|Conor|Coady}}
+|Adidas<ref>{{cite web |title=Wolves Unveil Partnership With Adidas |url=https://www.wolves.co.uk/news/club/20180508-wolves-unveil-partnership-with-adidas/ |publisher=Wolverhampton Wanderers FC |date=8 May 2018 |access-date=8 May 2018}}</ref>
+|W88<ref>{{Cite web |url=https://www.wolves.co.uk/news/club/20180613-wolves-announce-w88-as-shirt-sponsor/ |title=Wolves Announce W88 As Shirt Sponsor |publisher=Wolverhampton Wanderers FC |date=13 June 2018|access-date=13 June 2018}}</ref>
+|CoinDeal<ref>{{cite web |url=https://www.wolves.co.uk/news/club/20180704-wolves-unveil-coindeal-as-shirt-sleeve-sponsor/ |title=Wolves Unveil CoinDeal As Shirt Sleeve Sponsor |publisher=Wolverhampton Wanderers FC |access-date=4 July 2018}}</ref>
+|}
+{{small|Match balls supplied by Nike, this season's version is the Merlin.}}
+<!--* <small>Additionally, referee kits were made by Nike, sponsored by [[EA Sports]]. Nike has a new match ball, the Ordem V Premier League.</small>-->
+{{notelist|refs=
+{{efn|name=SotonCap|Captain [[Steven Davis]] left on loan to [[Rangers F.C.|Rangers]] in January effectively making Højbjerg captain for the remainder of the season.}}
+}}
+
+=== Managerial changes ===
+{| class="wikitable sortable"
+|-
+!Team
+!Outgoing manager
+!Manner of<br />departure
+!Date of vacancy
+!Position in table
+!Incoming manager
+!Date of appointment
+|-
+|[[Arsenal F.C.|Arsenal]]
+|{{flagicon|FRA|1974}} {{sortname|Arsène|Wenger| |Wenger, Arsene}}
+|Retired
+|13 May 2018<ref>{{cite news |title=Arsene Wenger: Arsenal boss to leave club at end of season |url=https://www.bbc.co.uk/sport/football/43834283 |work=BBC Sport |date=20 April 2018 |access-date=20 April 2018}}</ref>
+|rowspan="4|''Pre-season''
+|{{flagicon|ESP}} {{sortname|Unai|Emery}}
+|23 May 2018<ref>{{Cite news |url=https://www.theguardian.com/football/2018/may/23/arsenal-appoint-unai-emery-manager |title=Arsenal confirm appointment of Unai Emery as club's new manager |last=Hytner |first=David |date=23 May 2018 |newspaper=The Guardian |access-date=23 May 2018}}</ref>
+|-
+|[[Everton F.C.|Everton]]
+|{{flagicon|ENG}} {{sortname|Sam|Allardyce}}
+|Sacked
+|16 May 2018<ref>{{cite web |title=Bye, bye to Big Sam Allardyce, the year the title race died |url=https://www.independent.ie/sport/soccer/premier-league/aidan-ohara-bye-bye-to-big-sam-allardyce-the-year-the-title-race-died-36903311.html |access-date=16 May 2018 |work=Irish Independent |first=Aidan |last=O'Hara |date=14 May 2018}}</ref>
+|{{flagicon|POR}} {{sortname|Marco|Silva}}
+|31 May 2018<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/44300262 |title=Marco Silva: Everton appoint former Watford and Hull boss as new manager |date=31 May 2018 |work=BBC Sport |access-date=31 May 2018}}</ref>
+|-
+|[[West Ham United F.C.|West Ham United]]
+|{{flagicon|SCO}} {{sortname|David|Moyes}}
+|End of contract
+|16 May 2018<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/44140002 |title=David Moyes: West Ham manager departs after just six months in charge |date=16 May 2018 |work=BBC Sport |access-date=16 May 2018}}</ref>
+|{{flagicon|CHI}} {{sortname|Manuel|Pellegrini}}
+|22 May 2018<ref>{{Cite news |url=https://www.theguardian.com/football/2018/may/21/manuel-pellegrini-set-to-be-confirmed-as-west-ham-new-manager |title=West Ham appoint Manuel Pellegrini as manager on three-year deal |last=Steinberg |first=Jacob |date=22 May 2018 |newspaper=The Guardian |access-date=23 May 2018}}</ref>
+|-
+|[[Chelsea F.C.|Chelsea]]
+|{{flagicon|ITA}} {{sortname|Antonio|Conte}}
+|rowspan=4|Sacked
+|13 July 2018<ref>{{cite web |title=Antonio Conte: Chelsea sack Italian after two years in charge |url=https://www.bbc.co.uk/sport/football/44820563 |work=BBC Sport |date=13 July 2018 |access-date=5 December 2018}}</ref>
+|{{flagicon|ITA}} {{sortname|Maurizio|Sarri}}
+|14 July 2018<ref>{{cite web |title=Maurizio Sarri: Chelsea name ex-Napoli boss as Antonio Conte's successor |url=https://www.bbc.co.uk/sport/football/44825638 |work=BBC Sport |date=14 July 2018 |access-date=5 December 2018}}</ref>
+|-
+|[[Fulham F.C.|Fulham]]
+|{{flagicon|SRB}} {{sortname|Slaviša|Jokanović| |Jokanovic, Slavisa}}
+|14 November 2018<ref name="Fulham sack Slavisa Jokanovic and appoint Claudio Ranieri">{{cite news |title=Fulham sack Slavisa Jokanovic and appoint Claudio Ranieri|url=https://www.bbc.co.uk/sport/football/46205801 |work=BBC Sport |date=14 November 2018 |access-date=14 November 2018}}</ref>
+|20th
+|{{flagicon|ITA}} {{sortname|Claudio|Ranieri}}
+|14 November 2018<ref name="Fulham sack Slavisa Jokanovic and appoint Claudio Ranieri"/>
+|-
+|[[Southampton F.C.|Southampton]]
+|{{flagicon|WAL}} {{sortname|Mark|Hughes}}
+|3 December 2018<ref>{{cite web |title=Mark Hughes: Southampton sack manager after eight months in charge |url=https://www.bbc.co.uk/sport/football/46091577 |work=BBC Sport |date=3 December 2018 |access-date=3 December 2018}}</ref>
+|18th
+|{{flagicon|AUT}} {{sortname|Ralph|Hasenhüttl| |Hasenhuttl, Ralph}}
+|5 December 2018<ref>{{cite web |title=Ralph Hasenhuttl: Southampton name former RB Leipzig boss as new manager |url=https://www.bbc.co.uk/sport/football/46437457 |work=BBC Sport |date=5 December 2018 |access-date=5 December 2018}}</ref>
+|-
+|[[Manchester United F.C.|Manchester United]]
+|{{flagicon|POR}} {{sortname|José|Mourinho| |Mourinho, Jose}}
+|18 December 2018<ref>{{cite web |title=Jose Mourinho: Manchester United sack manager |url=https://www.bbc.co.uk/sport/football/46603018 |work=BBC Sport |date=18 December 2018 |access-date=18 December 2018}}</ref>
+|6th
+|{{flagicon|NOR}} {{sortname|Ole Gunnar|Solskjær| |Solskjaer, Ole Gunnar}}{{efn|Solskjær was initially appointed as caretaker manager until the end of the season, but the move was made permanent on 28 March 2019.}}
+|19 December 2018<ref>{{cite news |title=Ole Gunnar Solskjaer named Man Utd caretaker manager until end of season |url=https://www.bbc.co.uk/sport/football/46616768 |work=BBC Sport |date=19 December 2018 |access-date=19 December 2018 }}</ref><ref>{{Cite news|url=https://www.bbc.co.uk/sport/football/47691296|title=Man Utd: Ole Gunnar Solskjaer appointed permanent manager|work=BBC Sport|date=28 March 2019|access-date=28 March 2019}}</ref>
+|-
+|[[Huddersfield Town A.F.C.|Huddersfield Town]]
+|{{flagicon|USA}} {{sortname|David|Wagner|dab=soccer}}
+|Mutual consent
+|14 January 2019<ref>{{cite news |title=David Wagner: Huddersfield Town manager leaves club by mutual consent |url=https://www.bbc.co.uk/sport/football/46864005 |work=BBC Sport |date=14 January 2019 |access-date=14 January 2019}}</ref>
+|20th
+|{{flagicon|GER}} {{sortname|Jan|Siewert}}
+|21 January 2019<ref>{{cite news |title=Huddersfield Town appoint Jan Siewert from Borussia Dortmund as new manager |url=https://www.bbc.co.uk/sport/football/46943388 |work=BBC Sport |date=21 January 2019 |access-date=21 January 2019}}</ref>
+|-
+|[[Leicester City F.C.|Leicester City]]
+|{{flagicon|FRA|1974}} {{sortname|Claude|Puel}}
+|rowspan="2"|Sacked
+|24 February 2019<ref name="Puel">{{cite news |title=Claude Puel: Leicester City sack manager after 16 months in charge |url=https://www.bbc.co.uk/sport/football/43942584 |work=BBC Sport |date=24 February 2019 |access-date=24 February 2019}}</ref>
+|12th
+|{{flagicon|NIR}} {{sortname|Brendan|Rodgers}}
+|26 February 2019<ref name="Rodgers">{{cite news|url=https://www.bbc.co.uk/sport/football/47368712|title=Brendan Rodgers: Leicester City appoint former Celtic boss as manager|date=26 February 2019|work=BBC Sport|access-date=26 February 2019}}</ref>
+|-
+|[[Fulham F.C.|Fulham]]
+|{{flagicon|ITA}} {{sortname|Claudio|Ranieri}}
+|28 February 2019<ref name="Fulham sack manager with club 19th in Premier League">{{cite news |title=Claudio Ranieri: Fulham sack manager with club 19th in Premier League|url=https://www.bbc.co.uk/sport/football/47401305 |work=BBC Sport |date=28 February 2019 |access-date=28 February 2019}}</ref>
+|19th
+|{{flagicon|ENG}} {{sortname|Scott|Parker}}{{efn|Parker was initially appointed as caretaker manager, but the move was made permanent on 10 May 2019.}}
+|28 February 2019<ref name="Fulham sack manager with club 19th in Premier League"/><ref>{{Cite news|url=https://www.bbc.co.uk/sport/football/48230034|title=Scott Parker: Fulham appoint ex-captain as permanent manager|work=BBC Sport|date=10 May 2019|access-date=15 May 2019}}</ref>
+|}
+{{notelist}}
+
+== League table ==
+<onlyinclude>{{#invoke:Sports table|main|style=WDL
+|update=complete
+|source=[https://www.premierleague.com/en/tables/premier-league/2018-19/all-matchweeks Premier League]
+
+<!--Update team positions here-->
+|team1=MCI|team2=LIV |team3=CHE |team4=TOT |team5=ARS |team6=MUN |team7=WOL |team8=EVE |team9=LEI |team10=WHU
+|team11=WAT |team12=CRY |team13=NEW |team14=BOU |team15=BUR |team16=SOU |team17=BHA |team18=CAR |team19=FUL |team20=HUD
+
+<!--Update team qualifications here (defined below)-->
+|result1=CLGS |result2=CLGS |result3=CLGS |result4=CLGS |result5=ELGS |result6=ELGS |result7=ELQ2 |result18=REL |result19=REL |result20=REL
+
+<!--Update team results here and then (if needed) positions above. Don't forget to update the date (update parameter).-->
+|win_ARS=21|draw_ARS=7 |loss_ARS=10|gf_ARS=73|ga_ARS=51<!-- Arsenal-->
+|win_BOU=13|draw_BOU=6 |loss_BOU=19|gf_BOU=56|ga_BOU=70<!-- Bournemouth -->
+|win_BHA=9 |draw_BHA=9 |loss_BHA=20|gf_BHA=35|ga_BHA=60<!-- Brighton & Hove Albion-->
+|win_BUR=11|draw_BUR=7 |loss_BUR=20|gf_BUR=45|ga_BUR=68<!-- Burnley -->
+|win_CAR=10|draw_CAR=4 |loss_CAR=24|gf_CAR=34|ga_CAR=69<!-- Cardiff City -->
+|win_CHE=21|draw_CHE=9 |loss_CHE=8 |gf_CHE=63|ga_CHE=39<!-- Chelsea -->
+|win_CRY=14|draw_CRY=7 |loss_CRY=17|gf_CRY=51|ga_CRY=53<!-- Crystal Palace -->
+|win_EVE=15|draw_EVE=9 |loss_EVE=14|gf_EVE=54|ga_EVE=46<!-- Everton -->
+|win_FUL=7 |draw_FUL=5 |loss_FUL=26|gf_FUL=34|ga_FUL=81<!-- Fulham  -->
+|win_HUD=3 |draw_HUD=7 |loss_HUD=28|gf_HUD=22|ga_HUD=76<!-- Huddersfield Town -->
+|win_LEI=15|draw_LEI=7 |loss_LEI=16|gf_LEI=51|ga_LEI=48<!-- Leicester City-->
+|win_LIV=30|draw_LIV=7 |loss_LIV=1 |gf_LIV=89|ga_LIV=22<!-- Liverpool -->
+|win_MCI=32|draw_MCI=2 |loss_MCI=4 |gf_MCI=95|ga_MCI=23<!-- Manchester City -->
+|win_MUN=19|draw_MUN=9 |loss_MUN=10|gf_MUN=65|ga_MUN=54<!-- Manchester United -->
+|win_NEW=12|draw_NEW=9 |loss_NEW=17|gf_NEW=42|ga_NEW=48<!-- Newcastle United -->
+|win_SOU=9 |draw_SOU=12|loss_SOU=17|gf_SOU=45|ga_SOU=65<!-- Southampton  -->
+|win_TOT=23|draw_TOT=2 |loss_TOT=13|gf_TOT=67|ga_TOT=39<!-- Tottenham Hotspur -->
+|win_WAT=14|draw_WAT=8 |loss_WAT=16|gf_WAT=52|ga_WAT=59<!-- Watford -->
+|win_WHU=15|draw_WHU=7 |loss_WHU=16|gf_WHU=52|ga_WHU=55<!-- West Ham United -->
+|win_WOL=16|draw_WOL=9 |loss_WOL=13|gf_WOL=47|ga_WOL=46<!-- Wolverhampton Wanderers -->
+
+<!--Status-->
+|status_MCI=C
+|status_CAR=R
+|status_FUL=R
+|status_HUD=R
+
+<!--Team definitions (wikilinks in table)-->
+|name_ARS=[[Arsenal F.C.|Arsenal]]
+|name_BOU=[[AFC Bournemouth|Bournemouth]]
+|name_BHA=[[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]
+|name_BUR=[[Burnley F.C.|Burnley]]
+|name_CAR=[[Cardiff City F.C.|Cardiff City]]
+|name_CHE=[[Chelsea F.C.|Chelsea]]
+|name_CRY=[[Crystal Palace F.C.|Crystal Palace]]
+|name_EVE=[[Everton F.C.|Everton]]
+|name_FUL=[[Fulham F.C.|Fulham]]
+|name_HUD=[[Huddersfield Town A.F.C.|Huddersfield Town]]
+|name_LEI=[[Leicester City F.C.|Leicester City]]
+|name_LIV=[[Liverpool F.C.|Liverpool]]
+|name_MCI=[[Manchester City F.C.|Manchester City]]
+|name_MUN=[[Manchester United F.C.|Manchester United]]
+|name_NEW=[[Newcastle United F.C.|Newcastle United]]
+|name_SOU=[[Southampton F.C.|Southampton]]
+|name_TOT=[[Tottenham Hotspur F.C.|Tottenham Hotspur]]
+|name_WAT=[[Watford F.C.|Watford]]
+|name_WHU=[[West Ham United F.C.|West Ham United]]
+|name_WOL=[[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]
+
+<!--Table settings and rules-->
+|show_limit=5
+|class_rules=1) Points; 2) Goal difference; 3) Goals scored; 4) Play-offs (only if needed to decide champion, teams for relegation or teams for UEFA competitions).
+
+<!--Qualification and relegation column definitions-->
+|res_col_header=QR
+|col_CLGS=green1|text_CLGS=Qualification to [[2019–20 UEFA Champions League#Group stage|Champions League group stage]]
+|col_ELGS=blue1 |text_ELGS=Qualification to [[2019–20 UEFA Europa League#Group stage|Europa League group stage]]
+|col_ELQ2=blue2 |text_ELQ2={{nowrap|Qualification to [[2019–20 UEFA Europa League#Second qualifying round|Europa League second qualifying round]]}}
+|col_REL=red1   |text_REL=Relegation to [[2019–20 EFL Championship|EFL Championship]]
+
+|note_res_ELQ2=Since the winners of the [[2018–19 EFL Cup|EFL Cup]] and the [[2018–19 FA Cup|FA Cup]], Manchester City, qualified for the Champions League, the spot given to the FA Cup winners (Europa League group stage) was passed to the sixth-placed team and the spot given to the League Cup winners (Europa League second qualifying round) was passed to the seventh-placed team.
+|note_res_ELGS=ELQ2
+}}</onlyinclude>
+<!-- 
+POSITIONS BY ROUND
+Please DO NOT add a positions by round table. This has been discussed many times on various talk pages, and there was a majority decision not to add it. If you do add it, then it will just be removed. This message is intended to stop people spending time creating the table unnecessarily.-->
+
+== Results ==
+{{#invoke:sports results|main
+| source = [https://www.premierleague.com/en/matches/premier-league/2018-19 Premier League]
+| update = complete
+| a_note = yes
+| matches_style = FBR
+| team1 = ARS | team2 = BOU | team3 = BHA | team4 = BUR | team5 = CAR | team6 = CHE | team7 = CRY | team8 = EVE | team9 = FUL | team10 = HUD | team11 = LEI | team12 = LIV | team13 = MCI | team14 = MUN | team15 = NEW | team16 = SOU | team17 = TOT | team18 = WAT | team19 = WHU | team20 = WOL
+| name_ARS = [[Arsenal F.C.|Arsenal]]
+| name_BOU = [[AFC Bournemouth|Bournemouth]]
+| name_BHA = [[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]
+| name_BUR = [[Burnley F.C.|Burnley]]
+| name_CAR = [[Cardiff City F.C.|Cardiff City]]
+| name_CHE = [[Chelsea F.C.|Chelsea]]
+| name_CRY = [[Crystal Palace F.C.|Crystal Palace]]
+| name_EVE = [[Everton F.C.|Everton]]
+| name_FUL = [[Fulham F.C.|Fulham]]
+| name_HUD = [[Huddersfield Town A.F.C.|Huddersfield Town]]
+| name_LEI = [[Leicester City F.C.|Leicester City]]
+| name_LIV = [[Liverpool F.C.|Liverpool]]
+| name_MCI = [[Manchester City F.C.|Manchester City]]
+| name_MUN = [[Manchester United F.C.|Manchester United]]
+| name_NEW = [[Newcastle United F.C.|Newcastle United]]
+| name_SOU = [[Southampton F.C.|Southampton]]
+| name_TOT = [[Tottenham Hotspur F.C.|Tottenham Hotspur]]
+| name_WAT = [[Watford F.C.|Watford]]
+| name_WHU = [[West Ham United F.C.|West Ham United]]
+| name_WOL = {{nowrap|[[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]}}
+
+| match_ARS_BOU = 5–1
+| match_ARS_BHA = 1–1
+| match_ARS_BUR = 3–1
+| match_ARS_CAR = 2–1
+| match_ARS_CHE = [[Arsenal F.C.–Chelsea F.C. rivalry|2–0]]
+| match_ARS_CRY = 2–3
+| match_ARS_EVE = 2–0
+| match_ARS_FUL = 4–1
+| match_ARS_HUD = 1–0
+| match_ARS_LEI = 3–1
+| match_ARS_LIV = 1–1
+| match_ARS_MCI = [[Arsenal F.C.–Manchester City F.C. rivalry|0–2]]
+| match_ARS_MUN = [[Arsenal F.C.–Manchester United F.C. rivalry|2–0]]
+| match_ARS_NEW = 2–0
+| match_ARS_SOU = 2–0
+| match_ARS_TOT = [[North London derby|4–2]]
+| match_ARS_WAT = 2–0
+| match_ARS_WHU = 3–1
+| match_ARS_WOL = 1–1
+
+| match_BOU_ARS = 1–2
+| match_BOU_BHA = 2–0
+| match_BOU_BUR = 1–3
+| match_BOU_CAR = 2–0
+| match_BOU_CHE = 4–0
+| match_BOU_CRY = 2–1
+| match_BOU_EVE = 2–2
+| match_BOU_FUL = 0–1
+| match_BOU_HUD = 2–1
+| match_BOU_LEI = 4–2
+| match_BOU_LIV = 0–4
+| match_BOU_MCI = 0–1
+| match_BOU_MUN = 1–2
+| match_BOU_NEW = 2–2
+| match_BOU_SOU = 0–0
+| match_BOU_TOT = 1–0
+| match_BOU_WAT = 3–3
+| match_BOU_WHU = 2–0
+| match_BOU_WOL = 1–1
+
+| match_BHA_ARS = 1–1
+| match_BHA_BOU = 0–5
+| match_BHA_BUR = 1–3
+| match_BHA_CAR = 0–2
+| match_BHA_CHE = 1–2
+| match_BHA_CRY = [[Brighton & Hove Albion F.C.–Crystal Palace F.C. rivalry|3–1]]
+| match_BHA_EVE = 1–0
+| match_BHA_FUL = 2–2
+| match_BHA_HUD = 1–0
+| match_BHA_LEI = 1–1
+| match_BHA_LIV = 0–1
+| match_BHA_MCI = 1–4
+| match_BHA_MUN = 3–2
+| match_BHA_NEW = 1–1
+| match_BHA_SOU = 0–1
+| match_BHA_TOT = 1–2
+| match_BHA_WAT = 0–0
+| match_BHA_WHU = 1–0
+| match_BHA_WOL = 1–0
+
+| match_BUR_ARS = 1–3
+| match_BUR_BOU = 4–0
+| match_BUR_BHA = 1–0
+| match_BUR_CAR = 2–0
+| match_BUR_CHE = 0–4
+| match_BUR_CRY = 1–3
+| match_BUR_EVE = 1–5
+| match_BUR_FUL = 2–1
+| match_BUR_HUD = 1–1
+| match_BUR_LEI = 1–2
+| match_BUR_LIV = 1–3
+| match_BUR_MCI = 0–1
+| match_BUR_MUN = 0–2
+| match_BUR_NEW = 1–2
+| match_BUR_SOU = 1–1
+| match_BUR_TOT = 2–1
+| match_BUR_WAT = 1–3
+| match_BUR_WHU = 2–0
+| match_BUR_WOL = 2–0
+
+| match_CAR_ARS = 2–3
+| match_CAR_BOU = 2–0
+| match_CAR_BHA = 2–1
+| match_CAR_BUR = 1–2
+| match_CAR_CHE = 1–2
+| match_CAR_CRY = 2–3
+| match_CAR_EVE = 0–3
+| match_CAR_FUL = 4–2
+| match_CAR_HUD = 0–0
+| match_CAR_LEI = 0–1
+| match_CAR_LIV = 0–2
+| match_CAR_MCI = 0–5
+| match_CAR_MUN = 1–5
+| match_CAR_NEW = 0–0
+| match_CAR_SOU = 1–0
+| match_CAR_TOT = 0–3
+| match_CAR_WAT = 1–5
+| match_CAR_WHU = 2–0
+| match_CAR_WOL = 2–1
+
+| match_CHE_ARS = [[Arsenal F.C.–Chelsea F.C. rivalry|3–2]]
+| match_CHE_BOU = 2–0
+| match_CHE_BHA = 3–0
+| match_CHE_BUR = 2–2
+| match_CHE_CAR = 4–1
+| match_CHE_CRY = 3–1
+| match_CHE_EVE = 0–0
+| match_CHE_FUL = [[West London derby|2–0]]
+| match_CHE_HUD = 5–0
+| match_CHE_LEI = 0–1
+| match_CHE_LIV = [[Chelsea F.C.–Liverpool F.C. rivalry|1–1]]
+| match_CHE_MCI = 2–0
+| match_CHE_MUN = 2–2
+| match_CHE_NEW = 2–1
+| match_CHE_SOU = 0–0
+| match_CHE_TOT = [[Chelsea F.C.–Tottenham Hotspur F.C. rivalry|2–0]]
+| match_CHE_WAT = 3–0
+| match_CHE_WHU = 2–0
+| match_CHE_WOL = 1–1
+
+| match_CRY_ARS = 2–2
+| match_CRY_BOU = 5–3
+| match_CRY_BHA = [[Brighton & Hove Albion F.C.–Crystal Palace F.C. rivalry|1–2]]
+| match_CRY_BUR = 2–0
+| match_CRY_CAR = 0–0
+| match_CRY_CHE = 0–1
+| match_CRY_EVE = 0–0
+| match_CRY_FUL = 2–0
+| match_CRY_HUD = 2–0
+| match_CRY_LEI = 1–0
+| match_CRY_LIV = 0–2
+| match_CRY_MCI = 1–3
+| match_CRY_MUN = 1–3
+| match_CRY_NEW = 0–0
+| match_CRY_SOU = 0–2
+| match_CRY_TOT = 0–1
+| match_CRY_WAT = 1–2
+| match_CRY_WHU = 1–1
+| match_CRY_WOL = 0–1
+
+| match_EVE_ARS = 1–0
+| match_EVE_BOU = 2–0
+| match_EVE_BHA = 3–1
+| match_EVE_BUR = 2–0
+| match_EVE_CAR = 1–0
+| match_EVE_CHE = 2–0
+| match_EVE_CRY = 2–0
+| match_EVE_FUL = 3–0
+| match_EVE_HUD = 1–1
+| match_EVE_LEI = 0–1
+| match_EVE_LIV = [[Merseyside derby|0–0]]
+| match_EVE_MCI = 0–2
+| match_EVE_MUN = 4–0
+| match_EVE_NEW = 1–1
+| match_EVE_SOU = 2–1
+| match_EVE_TOT = 2–6
+| match_EVE_WAT = 2–2
+| match_EVE_WHU = 1–3
+| match_EVE_WOL = 1–3
+
+| match_FUL_ARS = 1–5
+| match_FUL_BOU = 0–3
+| match_FUL_BHA = 4–2
+| match_FUL_BUR = 4–2
+| match_FUL_CAR = 1–0
+| match_FUL_CHE = [[West London derby|1–2]]
+| match_FUL_CRY = 0–2
+| match_FUL_EVE = 2–0
+| match_FUL_HUD = 1–0
+| match_FUL_LEI = 1–1
+| match_FUL_LIV = 1–2
+| match_FUL_MCI = 0–2
+| match_FUL_MUN = 0–3
+| match_FUL_NEW = 0–4
+| match_FUL_SOU = 3–2
+| match_FUL_TOT = 1–2
+| match_FUL_WAT = 1–1
+| match_FUL_WHU = 0–2
+| match_FUL_WOL = 1–1
+
+| match_HUD_ARS = 1–2
+| match_HUD_BOU = 0–2
+| match_HUD_BHA = 1–2
+| match_HUD_BUR = 1–2
+| match_HUD_CAR = 0–0
+| match_HUD_CHE = 0–3
+| match_HUD_CRY = 0–1
+| match_HUD_EVE = 0–1
+| match_HUD_FUL = 1–0
+| match_HUD_LEI = 1–4
+| match_HUD_LIV = 0–1
+| match_HUD_MCI = 0–3
+| match_HUD_MUN = 1–1
+| match_HUD_NEW = 0–1
+| match_HUD_SOU = 1–3
+| match_HUD_TOT = 0–2
+| match_HUD_WAT = 1–2
+| match_HUD_WHU = 1–1
+| match_HUD_WOL = 1–0
+
+| match_LEI_ARS = 3–0
+| match_LEI_BOU = 2–0
+| match_LEI_BHA = 2–1
+| match_LEI_BUR = 0–0
+| match_LEI_CAR = 0–1
+| match_LEI_CHE = 0–0
+| match_LEI_CRY = 1–4
+| match_LEI_EVE = 1–2
+| match_LEI_FUL = 3–1
+| match_LEI_HUD = 3–1
+| match_LEI_LIV = 1–2
+| match_LEI_MCI = 2–1
+| match_LEI_MUN = 0–1
+| match_LEI_NEW = 0–1
+| match_LEI_SOU = 1–2
+| match_LEI_TOT = 0–2
+| match_LEI_WAT = 2–0
+| match_LEI_WHU = 1–1
+| match_LEI_WOL = 2–0
+
+| match_LIV_ARS = 5–1
+| match_LIV_BOU = 3–0
+| match_LIV_BHA = 1–0
+| match_LIV_BUR = 4–2
+| match_LIV_CAR = 4–1
+| match_LIV_CHE = [[Chelsea F.C.–Liverpool F.C. rivalry|2–0]]
+| match_LIV_CRY = 4–3
+| match_LIV_EVE = [[Merseyside derby|1–0]]
+| match_LIV_FUL = 2–0
+| match_LIV_HUD = 5–0
+| match_LIV_LEI = 1–1
+| match_LIV_MCI = [[Liverpool F.C.–Manchester City F.C. rivalry|0–0]]
+| match_LIV_MUN = [[Liverpool F.C.–Manchester United F.C. rivalry|3–1]]
+| match_LIV_NEW = 4–0
+| match_LIV_SOU = 3–0
+| match_LIV_TOT = 2–1
+| match_LIV_WAT = 5–0
+| match_LIV_WHU = 4–0
+| match_LIV_WOL = 2–0
+
+| match_MCI_ARS = [[Arsenal F.C.–Manchester City F.C. rivalry|3–1]]
+| match_MCI_BOU = 3–1
+| match_MCI_BHA = 2–0
+| match_MCI_BUR = 5–0
+| match_MCI_CAR = 2–0
+| match_MCI_CHE = 6–0
+| match_MCI_CRY = 2–3
+| match_MCI_EVE = 3–1
+| match_MCI_FUL = 3–0
+| match_MCI_HUD = 6–1
+| match_MCI_LEI = 1–0
+| match_MCI_LIV = [[Liverpool F.C.–Manchester City F.C. rivalry|2–1]]
+| match_MCI_MUN = [[Manchester derby|3–1]]
+| match_MCI_NEW = 2–1
+| match_MCI_SOU = 6–1
+| match_MCI_TOT = 1–0
+| match_MCI_WAT = 3–1
+| match_MCI_WHU = 1–0
+| match_MCI_WOL = 3–0
+
+| match_MUN_ARS = [[Arsenal F.C.–Manchester United F.C. rivalry|2–2]]
+| match_MUN_BOU = 4–1
+| match_MUN_BHA = 2–1
+| match_MUN_BUR = 2–2
+| match_MUN_CAR = 0–2
+| match_MUN_CHE = 1–1
+| match_MUN_CRY = 0–0
+| match_MUN_EVE = 2–1
+| match_MUN_FUL = 4–1
+| match_MUN_HUD = 3–1
+| match_MUN_LEI = 2–1
+| match_MUN_LIV = [[Liverpool F.C.–Manchester United F.C. rivalry|0–0]]
+| match_MUN_MCI = [[Manchester derby|0–2]]
+| match_MUN_NEW = 3–2
+| match_MUN_SOU = 3–2
+| match_MUN_TOT = 0–3
+| match_MUN_WAT = 2–1
+| match_MUN_WHU = 2–1
+| match_MUN_WOL = 1–1
+
+| match_NEW_ARS = 1–2
+| match_NEW_BOU = 2–1
+| match_NEW_BHA = 0–1
+| match_NEW_BUR = 2–0
+| match_NEW_CAR = 3–0
+| match_NEW_CHE = 1–2
+| match_NEW_CRY = 0–1
+| match_NEW_EVE = 3–2
+| match_NEW_FUL = 0–0
+| match_NEW_HUD = 2–0
+| match_NEW_LEI = 0–2
+| match_NEW_LIV = 2–3
+| match_NEW_MCI = 2–1
+| match_NEW_MUN = 0–2
+| match_NEW_SOU = 3–1
+| match_NEW_TOT = 1–2
+| match_NEW_WAT = 1–0
+| match_NEW_WHU = 0–3
+| match_NEW_WOL = 1–2
+
+| match_SOU_ARS = 3–2
+| match_SOU_BOU = 3–3
+| match_SOU_BHA = 2–2
+| match_SOU_BUR = 0–0
+| match_SOU_CAR = 1–2
+| match_SOU_CHE = 0–3
+| match_SOU_CRY = 1–1
+| match_SOU_EVE = 2–1
+| match_SOU_FUL = 2–0
+| match_SOU_HUD = 1–1
+| match_SOU_LEI = 1–2
+| match_SOU_LIV = 1–3
+| match_SOU_MCI = 1–3
+| match_SOU_MUN = 2–2
+| match_SOU_NEW = 0–0
+| match_SOU_TOT = 2–1
+| match_SOU_WAT = 1–1
+| match_SOU_WHU = 1–2
+| match_SOU_WOL = 3–1
+
+| match_TOT_ARS = [[North London derby|1–1]]
+| match_TOT_BOU = 5–0
+| match_TOT_BHA = 1–0
+| match_TOT_BUR = 1–0
+| match_TOT_CAR = 1–0
+| match_TOT_CHE = [[Chelsea F.C.–Tottenham Hotspur F.C. rivalry|3–1]]
+| match_TOT_CRY = 2–0
+| match_TOT_EVE = 2–2
+| match_TOT_FUL = 3–1
+| match_TOT_HUD = 4–0
+| match_TOT_LEI = 3–1
+| match_TOT_LIV = 1–2
+| match_TOT_MCI = 0–1
+| match_TOT_MUN = 0–1
+| match_TOT_NEW = 1–0
+| match_TOT_SOU = 3–1
+| match_TOT_WAT = 2–1
+| match_TOT_WHU = [[Tottenham Hotspur F.C.–West Ham United F.C. rivalry|0–1]]
+| match_TOT_WOL = 1–3
+
+| match_WAT_ARS = 0–1
+| match_WAT_BOU = 0–4
+| match_WAT_BHA = 2–0
+| match_WAT_BUR = 0–0
+| match_WAT_CAR = 3–2
+| match_WAT_CHE = 1–2
+| match_WAT_CRY = 2–1
+| match_WAT_EVE = 1–0
+| match_WAT_FUL = 4–1
+| match_WAT_HUD = 3–0
+| match_WAT_LEI = 2–1
+| match_WAT_LIV = 0–3
+| match_WAT_MCI = 1–2
+| match_WAT_MUN = 1–2
+| match_WAT_NEW = 1–1
+| match_WAT_SOU = 1–1
+| match_WAT_TOT = 2–1
+| match_WAT_WHU = 1–4
+| match_WAT_WOL = 1–2
+
+| match_WHU_ARS = 1–0
+| match_WHU_BOU = 1–2
+| match_WHU_BHA = 2–2
+| match_WHU_BUR = 4–2
+| match_WHU_CAR = 3–1
+| match_WHU_CHE = 0–0
+| match_WHU_CRY = 3–2
+| match_WHU_EVE = 0–2
+| match_WHU_FUL = 3–1
+| match_WHU_HUD = 4–3
+| match_WHU_LEI = 2–2
+| match_WHU_LIV = 1–1
+| match_WHU_MCI = 0–4
+| match_WHU_MUN = 3–1
+| match_WHU_NEW = 2–0
+| match_WHU_SOU = 3–0
+| match_WHU_TOT = [[Tottenham Hotspur F.C.–West Ham United F.C. rivalry|0–1]]
+| match_WHU_WAT = 0–2
+| match_WHU_WOL = 0–1
+
+| match_WOL_ARS = 3–1
+| match_WOL_BOU = 2–0
+| match_WOL_BHA = 0–0
+| match_WOL_BUR = 1–0
+| match_WOL_CAR = 2–0
+| match_WOL_CHE = 2–1
+| match_WOL_CRY = 0–2
+| match_WOL_EVE = 2–2
+| match_WOL_FUL = 1–0
+| match_WOL_HUD = 0–2
+| match_WOL_LEI = 4–3
+| match_WOL_LIV = 0–2
+| match_WOL_MCI = 1–1
+| match_WOL_MUN = 2–1
+| match_WOL_NEW = 1–1
+| match_WOL_SOU = 2–0
+| match_WOL_TOT = 2–3
+| match_WOL_WAT = 0–2
+| match_WOL_WHU = 3–0
+}}
+
+== Season statistics ==
+
+=== Scoring ===
+====Top scorers====
+{{multiple image
+| align = right
+| direction = horizontal
+| width = 150
+| header = 
+| image1 = Pierre Emerick Aubameyang 2014.jpg
+| image2 = Sadio Mané Senegal.jpg
+| image3 = Mohamed Salah 2018.jpg
+| footer = (L–R) Three African players shared the [[Premier League Golden Boot]] for 2018–19. Arsenal's [[Pierre-Emerick Aubameyang]] and Liverpool duo [[Sadio Mané]] and [[Mohamed Salah]] scored 22 goals each.
+| total_width = 
+| alt1 = 
+| caption1 = 
+| caption2 = 
+}}
+
+{| class="wikitable" style="text-align:center"
+|-
+! Rank
+! Player
+! Club
+! Goals<ref name="top goals">{{cite web |access-date=20 May 2026 |publisher=Premier League |title=Premier League Top Player Stats: Goals |url=https://www.premierleague.com/en/stats/top/players/goals/2018-19}}</ref>
+|-
+|rowspan=3|1
+|align="left"|{{flagicon|GAB}} [[Pierre-Emerick Aubameyang]]
+|align="left"|Arsenal
+|rowspan=3|22
+|-
+|align="left"|{{flagicon|SEN}} [[Sadio Mané]]
+|align="left"|Liverpool
+|-
+|align="left"|{{flagicon|EGY}} [[Mohamed Salah]]
+|align="left"|Liverpool
+|-
+|4
+|align="left"|{{flagicon|ARG}} [[Sergio Agüero]]
+|align="left"|Manchester City
+|21
+|-
+|5
+|align="left"|{{flagicon|ENG}} [[Jamie Vardy]]
+|align="left"|Leicester City
+|18
+|-
+|rowspan=2|6
+|align="left"|{{flagicon|ENG}} [[Harry Kane]]
+|align="left"|Tottenham Hotspur
+|rowspan=2|17
+|-
+|align="left"|{{flagicon|ENG}} [[Raheem Sterling]]
+|align="left"|Manchester City
+|-
+|8
+|align="left"|{{flagicon|BEL}} [[Eden Hazard]]
+|align="left"|Chelsea
+|16
+|-
+|9
+|align="left"|{{flagicon|ENG}} [[Callum Wilson]]
+|align="left"|Bournemouth
+|14
+|-
+|rowspan=6|10
+|align="left"|{{flagicon|MEX}} [[Raúl Jiménez]]
+|align="left"|Wolverhampton Wanderers
+|rowspan=6|13
+|-
+|align="left"|{{flagicon|FRA|1974}} [[Alexandre Lacazette]]	
+|align="left"|Arsenal
+|-
+|align="left"|{{flagicon|ENG}} [[Glenn Murray]]	
+|align="left"|Brighton & Hove Albion
+|-	
+|align="left"|{{flagicon|FRA|1974}} [[Paul Pogba]]
+|align="left"|Manchester United
+|-
+|align="left"|{{flagicon|BRA}} [[Richarlison]]
+|align="left"|Everton
+|-
+|align="left"|{{flagicon|ISL}} [[Gylfi Sigurðsson]]
+|align="left"|Everton
+|}
+
+==== Hat-tricks ====
+{{Main|List of Premier League hat-tricks}}
+[[File:Agüero in 2018.jpg|thumb|upright|[[Sergio Agüero]] scored three hat-tricks this season, the most by a single player.]]
+{| class="wikitable sortable"
+|-
+! Player !! For !! Against !! Result !! Date !! Ref
+|-
+|{{flagicon|ARG}} {{sortname|Sergio|Agüero}} || Manchester City || Huddersfield Town || 6–1 (H) || {{dts|format=dmy|2018|08|19}} ||<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/45159602 |first=Gary |last=Rose |title=Manchester City 6–1 Huddersfield Town |publisher=BBC Sport |date=19 August 2018 |access-date=19 August 2018 |url-status=live |archive-url=https://web.archive.org/web/20180819054959/https://www.bbc.co.uk/sport/football/45159602 |archive-date=19 August 2018}}</ref>
+|-
+|{{flagicon|BEL}} {{sortname|Eden|Hazard}} || Chelsea || Cardiff City || 4–1 (H) || {{dts|format=dmy|2018|09|15}} ||<ref>{{cite web |first=Jay |last= Freeman |url=https://www.bbc.co.uk/sport/football/45456659 |title=Chelsea 4–1 Cardiff |publisher=BBC Sport |date=15 September 2018 |access-date=15 September 2018}}</ref>
+|-
+|{{flagicon|EGY}} {{sortname|Mohamed|Salah}} || Liverpool || Bournemouth || 4–0 (A) || {{dts|format=dmy|2018|12|08}} ||<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/46409327 |first=Neil |last=Johnston|title=Bournemouth 0–4 Liverpool |publisher=BBC Sport |date=8 December 2018 |access-date=8 December 2018}}</ref>
+|-
+|{{flagicon|BRA}} {{sortname|Roberto|Firmino}} || Liverpool || Arsenal || 5–1 (H) || {{dts|format=dmy|2018|12|29}} ||<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/46656883|title=Liverpool 5–1 Arsenal |first=Phil |last=McNulty|publisher=BBC Sport |date=29 December 2018 |access-date=29 December 2018}}</ref>
+|-
+|{{flagicon|POR}} {{sortname|Diogo|Jota}} || Wolverhampton Wanderers || Leicester City || 4–3 (H) || {{dts|format=dmy|2019|1|19}} ||<ref>{{cite web |first=Luke |last=Reddy|url=https://www.bbc.co.uk/sport/football/46847686|title=Wolverhampton Wanderers 4–3 Leicester City |publisher=BBC Sport |date=19 January 2019 |access-date=19 January 2019}}</ref>
+|-
+|{{flagicon|ARG}} {{sortname|Sergio|Agüero}} || Manchester City || Arsenal || 3–1 (H) || {{dts|format=dmy|2019|2|3}} ||<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/47018275|title=Manchester City 3–1 Arsenal |first=Phil |last=McNulty|publisher=BBC Sport |date=3 February 2019 |access-date=3 February 2019}}</ref>
+|-
+|{{flagicon|ARG}} {{sortname|Sergio|Agüero}} || Manchester City || Chelsea || 6–0 (H) || {{dts|format=dmy|2019|2|10}} ||<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/47106070 |first=Phil|last=McNulty |title=Manchester City 6–0 Chelsea|publisher=BBC Sport |date=10 February 2019 |access-date=10 February 2019}}</ref>
+|-
+|{{flagicon|ESP}} {{sortname|Gerard|Deulofeu}} || Watford || Cardiff City || 5–1 (A) || {{dts|format=dmy|2019|2|22}} ||<ref>{{cite web |url=https://www.bbc.co.uk/sport/football/47248480 |first=Michael|last=Pearlman |title=Cardiff 1–5 Watford|publisher=BBC Sport |date=22 February 2019 |access-date=22 February 2019}}</ref>
+|-
+|{{flagicon|ENG}} {{sortname|Raheem|Sterling}} || Manchester City || Watford || 3–1 (H) || {{dts|format=dmy|2019|3|9}} || <ref>{{cite web |url=https://www.bbc.co.uk/sport/football/47424851 |first=Chris|last=Bevan |title=Manchester City 3–1 Watford|publisher=BBC Sport |date=9 March 2019 |access-date=9 March 2019}}</ref>
+|-
+|{{flagicon|BRA}} {{sortname|Lucas|Moura}} || Tottenham Hotspur || Huddersfield Town || 4–0 (H) || {{dts|format=dmy|2019|4|13}} || <ref>{{cite web |url=https://www.bbc.co.uk/sport/football/47836290 |first=Matt|last=Bullin |title=Tottenham Hotspur 4–0 Huddersfield Town|publisher=BBC Sport |date=13 April 2019|access-date=13 April 2019}}</ref>
+|-
+|{{flagicon|ESP}} {{sortname|Ayoze|Pérez}} || Newcastle United || Southampton || 3–1 (H) || {{dts|format=dmy|2019|4|20}} || <ref>{{cite web |url=https://www.bbc.co.uk/sport/football/47917514 |first=Joe|last=Bradshaw |title=Newcastle United 3–1 Southampton|publisher=BBC Sport |date=20 April 2019|access-date=20 April 2019}}</ref>
+|-
+|}
+
+;Notes
+(H) – Home team<br>(A) – Away team
+
+=== Clean sheets ===
+[[File:20180610 FIFA Friendly Match Austria vs. Brazil 850 1625.jpg|thumb|upright|[[Alisson Becker|Alisson]] won the [[Premier League Golden Glove]] after keeping 21 clean sheets for Liverpool.]]
+{| class="wikitable" style="text-align:center"
+|-
+!Rank
+!Player
+!Club
+!Clean<br />sheets<ref name="CS">{{cite web |url=https://www.premierleague.com/en/stats/top/players/clean-sheets/2018-19?position=Goalkeeper |title=Premier League Top Player Stats – Clean Sheets |publisher=Premier League |access-date=20 May 2026}}</ref>
+|-
+|1
+|align="left"|{{flagicon|BRA}} [[Alisson Becker|Alisson]]
+|align="left"|Liverpool
+|21
+|-
+|2
+|align="left"|{{flagicon|BRA}} [[Ederson (footballer, born 1993)|Ederson]]
+|align="left"|Manchester City
+|20
+|-
+|rowspan=2|3
+|align="left"|{{flagicon|ESP}} [[Kepa Arrizabalaga]]
+|align="left"|Chelsea
+|rowspan=2|14
+|-
+|align="left"|{{flagicon|ENG}} [[Jordan Pickford]]
+|align="left"|Everton
+|-
+|5
+|align="left"|{{flagicon|FRA|1974}} [[Hugo Lloris]]
+|align="left"|Tottenham Hotspur
+|12
+|-
+|6
+|align="left"|{{flagicon|SVK}} [[Martin Dúbravka]]
+|align="left"|Newcastle United
+|11
+|-
+|rowspan=2|7
+|align="left"|{{flagicon|PHI}} [[Neil Etheridge]]
+|align="left"|Cardiff City
+|rowspan=2|10
+|-
+|align="left"|{{flagicon|DEN}} [[Kasper Schmeichel]]
+|align="left"|Leicester City
+|-
+|rowspan=5|9
+|align="left"|{{flagicon|ESP}} [[David de Gea]]
+|align="left"|Manchester United
+|rowspan=5|7
+|-
+|align="left"|{{flagicon|POL}} [[Łukasz Fabiański]]
+|align="left"|West Ham United
+|-
+|align="left"|{{flagicon|ENG}} [[Ben Foster (footballer)|Ben Foster]]
+|align="left"|Watford
+|-
+|align="left"|{{flagicon|SPA}} [[Vicente Guaita]]
+|align="left"|Crystal Palace
+|-
+|align="left"|{{flagicon|POR}} [[Rui Patrício]]
+|align="left"|Wolverhampton Wanderers
+|}
+
+=== Discipline ===
+==== Player ====
+[[File:Etienne_Capoue.jpg|thumb|upright|[[Étienne Capoue]] received the most yellow cards this season with 14.]]
+* Most yellow cards: '''14'''<ref>{{cite web|title=Premier League Top Player Stats – Yellow Cards|url=https://www.premierleague.com/en/stats/top/players/yellow-cards/2018-19|publisher=Premier League|access-date=20 May 2026}}</ref>
+**{{flagicon|FRA|1974}} [[Étienne Capoue]] (Watford)
+
+* Most red cards: '''2'''<ref>{{cite web|title=Premier League Top Player Stats – Red Cards|url=https://www.premierleague.com/en/stats/top/players/total-red-cards/2018-19|publisher=Premier League|access-date=20 May 2026}}</ref>
+**{{flagicon|DEN}} [[Pierre-Emile Højbjerg]] (Southampton)
+**{{flagicon|JAM}} [[Wes Morgan]] (Leicester City)
+
+==== Club ====
+* Most yellow cards: '''77'''<ref name="Yellow cards">{{cite web|title=Premier League Top Club Stats – Yellow Cards|url=https://www.premierleague.com/en/stats/top/clubs/yellow-cards/2018-19|publisher=Premier League|access-date=20 May 2026}}</ref>
+** Watford
+
+* Most red cards: '''5'''<ref name="Red cards">{{cite web|title=Premier League Top Club Stats – Red Cards|url=https://www.premierleague.com/en/stats/top/clubs/total-red-cards/2018-19|publisher=Premier League|access-date=20 May 2026}}</ref>
+** Leicester City
+
+== Awards ==
+
+=== Monthly awards ===
+
+{| class="wikitable sortable"
+|-
+!rowspan="2"|Month
+!colspan="2"|[[Premier League Manager of the Month|Manager of the Month]]
+!colspan="2"|[[Premier League Player of the Month|Player of the Month]]
+!colspan="2"|[[Premier League Goal of the Month|Goal of the Month]]
+!rowspan="2"|References
+|-
+!Manager
+!Club
+!Player
+!Club
+!Player 
+!Club
+|-
+|August
+|{{flagicon|ESP}} [[Javi Gracia]]
+|Watford
+|{{flagicon|BRA}} [[Lucas Moura]]
+|Tottenham Hotspur
+|{{nowrap|{{flagicon|CIV}} [[Jean Michaël Seri]]}}
+|Fulham
+|align=center|<ref>{{cite news |title=Garcia enjoying the moment with manager award |publisher=Premier League |url=https://www.premierleague.com/news/845191 |date=7 September 2018 |access-date=7 September 2018}}</ref><ref>{{cite news |title=Lucas named EA SPORTS Player of the Month |publisher=Premier League |url=https://www.premierleague.com/news/845196 |date=7 September 2018 |access-date=7 September 2018}}</ref><ref>{{cite news |title=Seri strike wins Carling Goal of the Month |publisher=Premier League |url=https://www.premierleague.com/news/845186 |date=7 September 2018 |access-date=7 September 2018}}</ref>
+|-
+|September
+|{{nowrap|{{flagicon|POR}} [[Nuno Espírito Santo]]}}
+|Wolverhampton Wanderers
+|{{flagicon|BEL}} [[Eden Hazard]]
+|Chelsea
+|{{flagicon|ENG}} [[Daniel Sturridge]]
+|Liverpool
+|align=center|<ref>{{cite news |title=Nuno claims Barclays Manager of the Month |publisher=Premier League |url=https://www.premierleague.com/news/877735 |date=12 October 2018 |access-date=12 October 2018}}</ref><ref>{{cite news |title=Hazard named EA SPORTS Player of the Month |publisher=Premier League |url=https://www.premierleague.com/news/877741 |date=12 October 2018 |access-date=12 October 2018}}</ref><ref>{{cite news |title=Sturridge wins Carling Goal of the Month |publisher=Premier League |url=https://www.premierleague.com/news/877605 |date=12 October 2018 |access-date=12 October 2018}}</ref>
+|-
+|October
+|{{flagicon|ENG}} [[Eddie Howe]]
+|Bournemouth
+|{{nowrap|{{flagicon|GAB}} [[Pierre-Emerick Aubameyang]]}}
+|Arsenal
+|{{flagicon|WAL}} [[Aaron Ramsey]]
+|Arsenal
+|align=center|<ref>{{cite news |title=Howe thanks 'Bournemouth family' for manager award |publisher=Premier League |url=https://www.premierleague.com/news/903127 |date=9 November 2018 |access-date=9 November 2018}}</ref><ref>{{cite news |title=Aubameyang eyes top four after winning player award |publisher=Premier League |url=https://www.premierleague.com/news/903219 |date=9 November 2018 |access-date=9 November 2018}}</ref><ref>{{cite news |title=Ramsey wins award for 'one of my best goals' |publisher=Premier League |url=https://www.premierleague.com/news/903152 |date=9 November 2018 |access-date=9 November 2018}}</ref>
+|-
+|November
+|{{flagicon|ESP}} [[Rafael Benítez]]
+|Newcastle United
+|{{flagicon|ENG}} [[Raheem Sterling]]
+|Manchester City
+|{{flagicon|KOR}} [[Son Heung-min]]
+|Tottenham Hotspur
+|align=center|<ref>{{cite news |title=Benitez named Barclays Manager of the Month |publisher=Premier League |url=https://www.premierleague.com/news/941826 |date=14 December 2018 |access-date=14 December 2018}}</ref><ref>{{cite news |title=Sterling named EA SPORTS Player of the Month |publisher=Premier League |url=https://www.premierleague.com/news/940006 |date=12 December 2018 |access-date=12 December 2018}}</ref><ref>{{cite news |title=Son wins Carling Goal of the Month for November |publisher=Premier League |url=https://www.premierleague.com/news/941926 |date=14 December 2018 |access-date=14 December 2018}}</ref>
+|-
+|December
+|{{flagicon|GER}} [[Jürgen Klopp]]
+|Liverpool
+|{{flagicon|NED}} [[Virgil van Dijk]]
+|Liverpool
+|{{flagicon|ENG}} [[Andros Townsend]]
+|Crystal Palace
+|align=center|<ref>{{cite news |title=Klopp and Van Dijk claim December awards
+|publisher=Premier League
+|url=https://www.premierleague.com/news/970798?sf205794080=1 |date=11 January 2019
+|access-date=11 January 2019}}</ref><ref>{{cite news |title=Townsend volley wins Carling Goal of the Month |publisher=Premier League |url=https://www.premierleague.com/news/970780 |date=11 January 2019 |access-date=11 January 2019}}</ref>
+|-
+|January
+|{{flagicon|NOR}} [[Ole Gunnar Solskjær]]
+|Manchester United
+|{{flagicon|ENG}} [[Marcus Rashford]]
+|Manchester United
+|{{flagicon|GER}} [[André Schürrle]]
+|Fulham
+|align=center|<ref>{{cite news |title=Solskjaer wins Barclays Manager of the Month award |publisher=Premier League |url=https://www.premierleague.com/news/1049573 |date=8 February 2019 |access-date=8 February 2019}}</ref><ref>{{cite news |title=Rashford named EA SPORTS Player of the Month |publisher=Premier League |url=https://www.premierleague.com/news/1049447 |date=8 February 2019 |access-date=8 February 2019}}</ref><ref>{{cite news |title=Award-winning goal one of my best, says Schurrle |publisher=Premier League |url=https://www.premierleague.com/news/1049373 |date=8 February 2019 |access-date=8 February 2019}}</ref>
+|-
+|February
+|{{flagicon|ESP}} [[Pep Guardiola]]
+|Manchester City
+|{{flagicon|ARG}} [[Sergio Agüero]]
+|Manchester City
+|{{flagicon|SUI}} [[Fabian Schär]]
+|Newcastle United
+|align=center|<ref>{{cite news |title=Guardiola wins February 2019 Barclays Manager of the Month |url=https://www.premierleague.com/news/1088127 |access-date=8 March 2019 |publisher=Premier League |date=8 March 2019}}</ref><ref>{{cite news |title=Aguero voted EA SPORTS Player of the Month |publisher=Premier League |url=https://www.premierleague.com/news/1088134 |date=8 March 2019 |access-date=8 March 2019}}</ref><ref>{{cite news |title=Schar delight at Carling Goal of the Month |publisher=Premier League |url=https://www.premierleague.com/news/1088126 |date=8 March 2019 |access-date=8 March 2019}}</ref>
+|-
+|March
+|{{flagicon|GER}} [[Jürgen Klopp]]
+|Liverpool
+|{{flagicon|SEN}} [[Sadio Mané]]
+|Liverpool
+|{{flagicon|FRA}} [[Anthony Knockaert]]
+|Brighton & Hove Albion
+|align=center|<ref>{{cite web|title=Klopp named Barclays Manager of the Month |url=https://www.premierleague.com/news/1173533 |publisher=Premier League |access-date=12 April 2019|date=12 April 2019}}</ref><ref>{{cite web|title=Mane wins EA SPORTS Player of the Month |url=https://www.premierleague.com/news/1173537|publisher=Premier League |access-date=12 April 2019|date=12 April 2019}}</ref><ref>{{cite web |title=Knockaert wins March Carling Goal of the Month |url=https://www.premierleague.com/news/1173541 |publisher=Premier League |access-date=12 April 2019|date=12 April 2019}}</ref>
+|-
+|April
+|{{flagicon|ESP}} [[Pep Guardiola]]
+|Manchester City
+|{{flagicon|ENG}} [[Jamie Vardy]]
+|Leicester City
+|{{flagicon|BEL}} [[Eden Hazard]]
+|Chelsea
+|align=center|<ref>{{cite web |title=Guardiola named Barclays Manager of the Month |url=https://www.premierleague.com/news/1205988 |publisher=Premier League |access-date=7 May 2019 |date=7 May 2019}}</ref><ref>{{cite web |title=Vardy voted EA SPORTS Player of the Month |url=https://www.premierleague.com/news/1205987|publisher=Premier League |access-date=7 May 2019 |date=7 May 2019}}</ref><ref>{{cite web |title=Hazard wins Carling Goal of the Month award |url=https://www.premierleague.com/news/1205989 |publisher=Premier League |access-date=7 May 2019 |date=7 May 2019}}</ref>
+|}
+
+=== Annual awards ===
+{| class="wikitable"
+|-
+! Award
+! Winner
+! Club
+|-
+| [[Premier League Manager of the Season]]
+| {{flagicon|ESP}} [[Pep Guardiola]]<ref>{{cite web|url=https://www.premierleague.com/news/1219724|title=Guardiola named Barclays Manager of the Season|publisher=Premier League|access-date=14 May 2019|date=14 May 2019}}</ref>
+| Manchester City
+|-
+| [[Premier League Player of the Season]]
+| {{flagicon|NED}} [[Virgil van Dijk]]<ref>{{cite web|url=https://www.premierleague.com/news/1214766|title=Van Dijk named EA SPORTS Player of the Season|publisher=Premier League|access-date=12 May 2019|date=12 May 2019}}</ref>
+| Liverpool
+|-
+| [[Premier League Goal of the Season]]
+| {{flagicon|ENG}} [[Andros Townsend]]<ref>{{Cite web|url=http://www.premierleague.com/news/1223758|title=Townsend wins Carling Goal of the Season award|date=20 May 2019 |publisher=Premier League|access-date=21 May 2019}}</ref>
+| Crystal Palace
+|-
+| [[PFA Players' Player of the Year]]
+| {{flagicon|NED}} Virgil van Dijk<ref>{{cite web|url=https://www.bbc.co.uk/sport/football/48065752|title=Virgil van Dijk and Vivianne Miedema win PFA Player of the Year awards|work=BBC Sport|access-date=29 April 2019|date=28 April 2019}}</ref>
+| Liverpool
+|-
+| [[PFA Young Player of the Year]]
+| {{flagicon|ENG}} [[Raheem Sterling]]<ref>{{cite web|url=https://bleacherreport.com/articles/2833634-raheem-sterling-wins-2019-pfa-young-player-of-the-year-over-bernardo-silva-more|title=Raheem Sterling Wins 2019 PFA Young Player of the Year over Bernardo Silva, More|work=Bleacher Report|access-date=29 April 2019|date=28 April 2019}}</ref>
+| Manchester City
+|-
+| [[FWA Footballer of the Year]]
+| {{flagicon|ENG}} Raheem Sterling<ref name="BBC Sport">{{cite web|url=https://www.bbc.co.uk/sport/football/48090100|title=Raheem Sterling and Nikita Parris win Football Writers' Association Footballer of the Year awards|date=29 April 2019|work=BBC Sport|access-date=29 April 2019}}</ref>
+| Manchester City
+|-
+| [[PFA Fans' Player of the Year]]
+| {{flagicon|BEL}} [[Eden Hazard]]<ref name="BBC Sport"/>
+| Chelsea
+|}
+{| class="wikitable" style="text-align:center"
+|-
+! colspan="13" | [[PFA Team of the Year]]<ref name=PFAteam>{{cite news|title=PFA Team of the Year: Paul Pogba, Raheem Sterling and Sadio Mane included in side|url=https://www.bbc.co.uk/sport/football/48028713|work=BBC Sport|date=25 April 2019 |access-date=25 April 2019}}</ref>
+|-
+! Goalkeeper
+| colspan="12" | {{flagicon|BRA}} [[Ederson (footballer, born 1993)|Ederson]]<br>(Manchester City)
+|-
+! Defenders
+| style="width:25%;" colspan="3" | {{flagicon|ENG}} [[Trent Alexander-Arnold]]<br>(Liverpool)
+| style="width:25%;" colspan="3" | {{flagicon|FRA}} [[Aymeric Laporte]]<br>(Manchester City)
+| style="width:25%;" colspan="3" | {{flagicon|NED}} [[Virgil van Dijk]]<br>(Liverpool)
+| style="width:25%;" colspan="3" | {{flagicon|SCO}} [[Andy Robertson]]<br>(Liverpool)
+|-
+! Midfielders
+| colspan="4" | {{flagicon|POR}} [[Bernardo Silva]]<br>(Manchester City)
+| colspan="4" | {{flagicon|BRA}} [[Fernandinho (footballer, born May 1985)|Fernandinho]]<br>(Manchester City)
+| colspan="4" | {{flagicon|FRA}} [[Paul Pogba]]<br>(Manchester United)
+|-
+! Forwards
+| colspan="4" | {{flagicon|ENG}} [[Raheem Sterling]]<br>(Manchester City)
+| colspan="4" | {{flagicon|ARG}} [[Sergio Agüero]]<br>(Manchester City)
+| colspan="4" | {{flagicon|SEN}} [[Sadio Mané]]<br>(Liverpool)
+|}
+
+==Attendances==
+{{fb a header}}
+{{fb a2 team|p=1 |s=1415471|h=74556|l=74400|a=74498|pr=74976|t=[[Manchester United F.C.|Manchester United]]}}
+{{fb a2 team|p=2 |s=1138072|h=60030|l=59493|a=59899|pr=59323|t=[[Arsenal F.C.|Arsenal]]}}
+{{fb a2 team|p=3 |s=1108375|h=59988|l=56811|a=58336|pr=56885|t=[[West Ham United F.C.|West Ham United]]}}
+{{fb a2 team|p=4 |s=1030111|h=81332|l=29164|a=54216|pr=67953|t=[[Tottenham Hotspur F.C.|Tottenham Hotspur]]}}
+{{fb a2 team|p=5 |s=1028477|h=54511|l=53307|a=54130|pr=53812|t=[[Manchester City F.C.|Manchester City]]}}
+{{fb a2 team|p=6 |s=1006668|h=53373|l=50965|a=52983|pr=53049|t=[[Liverpool F.C.|Liverpool]]}}
+{{fb a2 team|p=7 |s=971297|h=52242|l=48323|a=51121|pr=51992|t=[[Newcastle United F.C.|Newcastle United]]}}
+{{fb a2 team|p=8 |s=768297|h=40721|l=38593|a=40437|pr=41282|t=[[Chelsea F.C.|Chelsea]]}}
+{{fb a2 team|p=9 |s=736815|h=39400|l=38113|a=38780|pr=38797|t=[[Everton F.C.|Everton]]}}
+{{fb a2 team|p=10|s=605161|h=32149|l=30558|a=31851|pr=31583|t=[[Leicester City F.C.|Leicester City]]}}
+{{fb a2 team|p=11|s=596844|h=33082|l=29402|a=31413|pr=20164|t=[[Cardiff City F.C.|Cardiff City]]|nt=1}}
+{{fb a2 team|p=12|s=589572|h=31436|l=30130|a=31030|pr=28298|t=[[Wolverhampton Wanderers F.C.|Wolverhampton Wanderers]]|nt=1}}
+{{fb a2 team|p=13|s=578085|h=30682|l=29323|a=30426|pr=30405|t=[[Brighton & Hove Albion F.C.|Brighton & Hove Albion]]}}
+{{fb a2 team|p=14|s=572640|h=31890|l=27077|a=30139|pr=30794|t=[[Southampton F.C.|Southampton]]}}
+{{fb a2 team|p=15|s=483644|h=25789|l=24738|a=25455|pr=25063|t=[[Crystal Palace F.C.|Crystal Palace]]}}
+{{fb a2 team|p=16|s=463051|h=25401|l=22008|a=24371|pr=19896|t=[[Fulham F.C.|Fulham]]|nt=1}}
+{{fb a2 team|p=17|s=440822|h=24263|l=17082|a=23201|pr=24040|t=[[Huddersfield Town A.F.C.|Huddersfield Town]]}}
+{{fb a2 team|p=18|s=390148|h=21741|l=18497|a=20534|pr=20688|t=[[Burnley F.C.|Burnley]]}}
+{{fb a2 team|p=19|s=380297|h=20540|l=17301|a=20016|pr=20231|t=[[Watford F.C.|Watford]]}}
+{{fb a2 team|p=20|s=200107|h=10986|l=9980|a=10532|pr=10640|t=[[AFC Bournemouth|Bournemouth]]}}
+{{fb a footer |s=14503954|h=81332|l=9980|a=38168|u=1 December 2019|pr=38297|source=[https://www.worldfootball.net/competition/co91/se28514/attendance/ World Football]|notes=1: Team played last season in the Championship|date= December 2019}}
+
+== References ==
+{{reflist}}
+
+== External links ==
+{{commons category}}
+*[http://www.premierleague.com/en-gb.html Official website] {{Webarchive|url=https://web.archive.org/web/20120909114549/http://www.premierleague.com/en-gb.html |date=9 September 2012 }}
+*[https://www.footballsite.co.uk/Statistics/Seasons/2018-19/Premier2018-2019.htm League and cup results for all the 2018/19 Premier Division clubs] at footballsite
+
+{{Premier League}}
+{{2018–19 in English men's football}}
+{{2018–19 in European football (UEFA)}}
+
+{{DEFAULTSORT:Premier League}}
+[[Category:2018–19 Premier League| ]]
+[[Category:Premier League seasons|2018–19]]
+[[Category:2018–19 in English men's football leagues|1]]
+[[Category:2018–19 in European men's top-tier association football leagues|England]]
