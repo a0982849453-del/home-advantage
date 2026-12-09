@@ -2,11 +2,19 @@
 
 資料來源：[football-data.co.uk](https://www.football-data.co.uk/)（五大聯賽，2017/18–2023/24）
 
-**專題網站：https://a0982849453-del.github.io/home-advantage/**（首頁、**互動分析**、分期結果、控制球隊強弱、資料與定義、查證紀錄、下載與重跑，共 7 頁，由 `scripts/build_site.py` 從結果檔自動產生）。互動分析頁可以自選聯賽、球季、球隊、指標、日期區間，或上傳 football-data.co.uk 的 CSV，在瀏覽器裡當場算出主場優勢、95% 信賴區間與差異
+## 🌐 專題網站
+
+| 網頁 | 連結 |
+|---|---|
+| 首頁 | [a0982849453-del.github.io/home-advantage](https://a0982849453-del.github.io/home-advantage/) |
+| 互動分析（打字問、勾選條件或上傳 CSV） | [site/analyze.html](https://a0982849453-del.github.io/home-advantage/site/analyze.html) |
+| 專案文件平台（PRD、CLAUDE.md、Skill） | [site/docs.html](https://a0982849453-del.github.io/home-advantage/site/docs.html) |
+
+網站共 11 頁：首頁、互動分析、分期結果、控制球隊強弱、資料與定義、查證紀錄、下載與重跑、專案文件（總覽＋三份文件網頁版），由 `scripts/build_site.py` 從結果檔自動產生。互動分析頁可以直接輸入一句話（例如「利物浦 主場勝率」），或自選聯賽、球季、球隊、指標、日期區間，或上傳 football-data.co.uk 的 CSV，在瀏覽器裡當場算出主場優勢、95% 信賴區間與差異。
 
 ## 先讀這幾份
 
-網站上的「專案文件」平台把下面三份整理在一起：https://a0982849453-del.github.io/home-advantage/site/docs.html
+網站上的[「專案文件」平台](https://a0982849453-del.github.io/home-advantage/site/docs.html)把下面三份整理在一起。
 
 1. [PRD.md](PRD.md)：需求規格書（研究問題、定義、需求與驗收標準、規格變更紀錄）
 2. [CLAUDE.md](CLAUDE.md)：給 AI 代理的工作規則
