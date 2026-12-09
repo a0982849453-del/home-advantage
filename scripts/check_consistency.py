@@ -1,0 +1,84 @@
+"""Check that the hand-written reports still agree with the results files and with each other.
+
+1. Key numbers in output/summary.md and the slides (slides/project/slides/*.html) match
+   output/home_advantage_table.csv and output/regression.csv (the web page builds its numbers
+   from the CSVs, so it is consistent by construction).
+2. No overclaiming or outdated wording in the four versions: web page template, summary.md,
+   slides, script.
+3. Every version still lists the four limitations.
+Exit 1 with a list of problems if anything fails.  Usage:  python scripts/check_consistency.py
+"""
+from pathlib import Path
+import sys
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parent.parent
+TOTAL = "五大聯賽合計"
+DOCS = {
+    "網頁範本": ROOT / "scripts" / "page_template.html",
+    "一頁摘要": ROOT / "output" / "summary.md",
+    "簡報": ROOT / "slides" / "project" / "slides",
+    "逐字稿": ROOT / "output" / "口頭報告逐字稿.md",
+}
+# wording the project decided against (see PRD.md, section 8)
+BANNED = ["很可能", "會讓裁判", "證明觀眾", "觀眾造成", "黃牌尚未", "黃牌還沒有", "黃牌、犯規沒有", "黃牌、犯規數字沒有"]
+# each limitation needs at least one of these words in every version
+LIMITS = {"相關不等於因果": ["因果"], "單一聯賽樣本小": ["樣本"], "空場定義": ["定義"], "查證範圍": ["查證", "抽查"]}
+
+
+def read(p: Path) -> str:
+    files = sorted(p.glob("*.html")) if p.is_dir() else [p]
+    return "\n".join(f.read_text(encoding="utf-8") for f in files).replace("−", "-")
+
+
+def signed(x):
+    return f"{x:+.2f}"
+
+
+def main():
+    t = pd.read_csv(ROOT / "output" / "home_advantage_table.csv")
+    r = pd.read_csv(ROOT / "output" / "regression.csv")
+    tot = t[t.league == TOTAL].set_index("period")
+    reg = r[r.league == TOTAL].set_index("outcome")
+    # (slide file, label, value as shown)
+    want = [
+        ("drop", "進球差（疫情前）", signed(tot.loc["pre", "goal_diff"])),
+        ("drop", "進球差（空場）", signed(tot.loc["empty", "goal_diff"])),
+        ("drop", "進球差（回歸）", signed(tot.loc["return", "goal_diff"])),
+        ("drop", "主場勝率（疫情前）", f"{tot.loc['pre', 'home_win'] * 100:.1f}%"),
+        ("drop", "主場勝率（空場）", f"{tot.loc['empty', 'home_win'] * 100:.1f}%"),
+        ("drop", "主場勝率（回歸）", f"{tot.loc['return', 'home_win'] * 100:.1f}%"),
+        ("drop", "迴歸：空場進球差", signed(reg.loc["goal_diff", "empty_coef"])),
+        ("cards", "黃牌差（疫情前）", signed(tot.loc["pre", "yellow_diff"])),
+        ("cards", "黃牌差（空場）", signed(tot.loc["empty", "yellow_diff"])),
+        ("cards", "黃牌差（回歸）", signed(tot.loc["return", "yellow_diff"])),
+        ("cards", "迴歸：空場黃牌差", f"{reg.loc['yellow_diff', 'empty_coef']:.2f}"),
+    ]
+    text = {k: read(p) for k, p in DOCS.items()}
+    problems = []
+    for slide, name, val in want:
+        s = read(DOCS["簡報"] / f"{slide}.html")
+        if val not in s:
+            problems.append(f"簡報 {slide}.html 找不到 {name} = {val}")
+    want = {name: val for _, name, val in want}
+    for name in ["進球差（疫情前）", "進球差（空場）", "主場勝率（空場）"]:
+        v = want[name].lstrip("+")
+        if v not in text["一頁摘要"]:
+            problems.append(f"一頁摘要找不到 {name} = {want[name]}")
+    for doc, s in text.items():
+        for w in BANNED:
+            if w in s:
+                problems.append(f"{doc} 出現不該用的說法：「{w}」")
+        for lim, words in LIMITS.items():
+            if not any(w in s for w in words):
+                problems.append(f"{doc} 缺少限制：{lim}")
+    if problems:
+        print("一致性檢查不通過：")
+        for p in problems:
+            print("  -", p)
+        sys.exit(1)
+    print(f"一致性檢查通過：{len(want)} 個關鍵數字、{len(BANNED)} 個禁用說法、{len(LIMITS)} 項限制，四個版本都一致。")
+
+
+if __name__ == "__main__":
+    main()

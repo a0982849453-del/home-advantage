@@ -8,6 +8,7 @@
 
 1. [PRD.md](PRD.md)：需求規格書（研究問題、定義、需求與驗收標準、規格變更紀錄）
 2. [CLAUDE.md](CLAUDE.md)：給 AI 代理的工作規則
+3. [.claude/skills/update-report/SKILL.md](.claude/skills/update-report/SKILL.md)：Skill「更新報告」，在 Claude Code 說「重跑並更新報告」就會照這個流程做
 
 ## 執行順序
 
@@ -18,6 +19,8 @@ python scripts/verify_sample.py  # 每個聯賽抽 10 場，與維基百科比�
 python scripts/regression.py     # 延伸挑戰：控制球隊強弱的迴歸
 python scripts/build_page.py     # 把結果做成一頁網頁 output/summary.html
 python scripts/make_pdf.py       # 用 Edge 產生兩份 PDF：A4 一頁版、A4 彩色版
+python scripts/make_slides_pdf.py  # 把 slides/project 的 6 頁簡報印成橫式 PDF
+python scripts/check_consistency.py  # 檢查網頁、摘要、簡報、逐字稿的數字、用字、限制是否一致
 python scripts/check_counts.py   # 筆數檢查（Hook 會自動執行）
 ```
 
@@ -36,6 +39,7 @@ python scripts/check_counts.py   # 筆數檢查（Hook 會自動執行）
 | `output/summary.html` | 同一份摘要的網頁版，圖表與數字由 `build_page.py` 從結果檔產生 |
 | `output/summary.pdf` | A4 一頁版（白底黑字、精簡說明），適合列印或繳交 |
 | `output/summary_A4_color.pdf` | A4 彩色版（和網頁一樣的配色與完整內容，3 頁） |
+| `slides/project/` | 6 頁簡報的原始檔（每頁一個 HTML，含講者備註） |
 | `output/簡報_橫式.pdf` | 上台報告用的 6 頁橫式簡報（16:9） |
 | `output/口頭報告逐字稿.md` | 配合 6 頁簡報的逐字稿：完整版、三分鐘重點版、問答準備 |
 
