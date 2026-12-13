@@ -172,6 +172,10 @@ ol.steps{margin:0;padding-left:22px;max-width:58em}ol.steps li{margin:0 0 10px}
 dl.fm{display:grid;grid-template-columns:max-content 1fr;gap:6px 14px;background:var(--soft);padding:12px 16px;font-size:14px;margin:12px 0}
 dl.fm dt{font-weight:700}dl.fm dd{margin:0}
 .pn{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--rule);margin-top:36px;padding-top:14px}
+@media print{@page{size:A4;margin:14mm 14mm}
+header.top nav,.side,.pn,footer{display:none!important}header.top{padding:6px 0}
+.doc{display:block;padding-top:8px}.md{max-width:none}.md h2{break-after:avoid}.md tr,.md pre{break-inside:avoid}
+.md pre{white-space:pre-wrap}a{color:inherit}body{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 footer{background:var(--soft);color:var(--mute);font-size:14px;padding:24px 0;margin-top:24px}
 footer p{margin:0 0 4px}
 """

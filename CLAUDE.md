@@ -21,6 +21,7 @@ python scripts/build_page.py
 python scripts/make_pdf.py
 python scripts/make_slides_pdf.py
 python scripts/build_site.py
+python scripts/make_handin.py
 python scripts/check_consistency.py
 python scripts/check_counts.py
 ```

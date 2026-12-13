@@ -30,7 +30,8 @@ python scripts/regression.py     # 延伸挑戰：控制球隊強弱的迴歸
 python scripts/build_page.py     # 把結果做成一頁網頁 output/summary.html
 python scripts/make_pdf.py       # 用 Edge 產生兩份 PDF：A4 一頁版、A4 彩色版
 python scripts/make_slides_pdf.py  # 把 slides/project 的 6 頁簡報印成橫式 PDF
-python scripts/build_site.py      # 產生專題網站 site/（7 頁，含互動分析；GitHub Pages 首頁）
+python scripts/build_site.py      # 產生專題網站 site/（11 頁，含互動分析與專案文件；GitHub Pages 首頁）
+python scripts/make_handin.py     # 產生 output/作業上傳/ 的四個交作業檔
 python scripts/check_consistency.py  # 檢查網頁、摘要、簡報、逐字稿的數字、用字、限制是否一致
 python scripts/check_counts.py   # 筆數檢查（Hook 會自動執行）
 ```
@@ -51,6 +52,7 @@ python scripts/check_counts.py   # 筆數檢查（Hook 會自動執行）
 | `output/summary.pdf` | A4 一頁版（白底黑字、精簡說明），適合列印或繳交 |
 | `output/summary_A4_color.pdf` | A4 彩色版（和網頁一樣的配色與完整內容，3 頁） |
 | `site/` | 專題網站（7 頁，數字與圖表全部由程式從結果檔產生；`site/data/matches.json` 是互動分析用的比賽資料） |
+| `output/作業上傳/` | 交作業用的四個檔案：`1_PRD.pdf`、`2_CLAUDE.md.pdf`、`3_Skill.pdf`、`4_網站連結.html`（由 `scripts/make_handin.py` 產生） |
 | `site/docs.html`、`site/doc-*.html` | 專案文件平台：PRD、CLAUDE.md、Skill 的網頁版（由 `scripts/mdlite.py` 從原始 Markdown 轉換） |
 | `scripts/analyze_tool.js` | 互動分析頁的計算程式（方法與 `analyze.py` 相同，已驗證 360 個數字一致） |
 | `slides/project/` | 6 頁簡報的原始檔（每頁一個 HTML，含講者備註） |

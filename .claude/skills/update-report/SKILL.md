@@ -54,9 +54,10 @@ python scripts/build_page.py
 python scripts/make_pdf.py
 python scripts/make_slides_pdf.py
 python scripts/build_site.py
+python scripts/make_handin.py
 ```
 
-`build_site.py` 會重建 `site/` 的 7 頁網站（GitHub Pages 首頁），並更新互動分析頁用的 `site/data/matches.json`。完成後確認頁數：`summary.pdf` 必須是 **1 頁**，`summary_A4_color.pdf` 3 頁，`簡報_橫式.pdf` 6 頁。一頁版超過 1 頁時，縮短文字，不要縮小字體。
+`make_handin.py` 會把三份文件印成 `output/作業上傳/` 的 PDF（交作業用）。`build_site.py` 會重建 `site/` 的 11 頁網站（GitHub Pages 首頁），並更新互動分析頁用的 `site/data/matches.json`。完成後確認頁數：`summary.pdf` 必須是 **1 頁**，`summary_A4_color.pdf` 3 頁，`簡報_橫式.pdf` 6 頁。一頁版超過 1 頁時，縮短文字，不要縮小字體。
 
 ### 6. 一致性檢查
 
