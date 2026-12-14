@@ -1,6 +1,6 @@
 // Interactive home-advantage analysis, runs entirely in the browser.
-// Built-in data: site/data/matches.json (written by scripts/build_site.py).
-// Same methods as scripts/analyze.py: Wilson 95% CI for the home-win rate,
+// Built-in data: site/data/matches.json (written by src/build_site.py).
+// Same methods as src/analyze.py: Wilson 95% CI for the home-win rate,
 // normal-approximation 95% CI (sd with ddof=1) for mean differences.
 "use strict";
 const PZH = { pre: "疫情前", empty: "空場期", return: "觀眾回歸" };

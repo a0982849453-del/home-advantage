@@ -18,7 +18,7 @@
 <tr><td>黃牌主客差</td><td>每場主隊黃牌 − 客隊黃牌，取平均</td><td>常態近似 95%</td></tr>
 <tr><td>犯規主客差</td><td>每場主隊犯規 − 客隊犯規，取平均</td><td>常態近似 95%</td></tr></table></div></section>
 <section class="s"><h2>自動筆數檢查（Hook）</h2>
-<p class="sub">Claude Code 每執行完一個指令，就自動跑 <code>scripts/check_counts.py</code>：每個聯盟每季場數是否等於隊數 ×（隊數 − 1）（2019/20 法甲提前結束為例外）、有沒有重複比賽、分期後各期場數加總是否等於資料筆數。不符時回傳錯誤，AI 必須停下來處理。</p></section>
+<p class="sub">Claude Code 每執行完一個指令，就自動跑 <code>src/check_counts.py</code>：每個聯盟每季場數是否等於隊數 ×（隊數 − 1）（2019/20 法甲提前結束為例外）、有沒有重複比賽、分期後各期場數加總是否等於資料筆數。不符時回傳錯誤，AI 必須停下來處理。</p></section>
 <section class="s"><h2>限制</h2><ul class="lim">
 <li><b>相關不等於因果</b>空場期間還有五人換人制、賽程擠壓，VAR 也陸續引進；觀眾是最大的變化，但不是唯一的變化。</li>
 <li><b>單一聯盟樣本小</b>空場期每個聯盟只有 290–470 場，信賴區間很寬；下結論請看五大聯賽合計。</li>
@@ -26,5 +26,5 @@
 <li><b>查證有範圍</b>比分抽查 50 場、黃牌抽查 5 場，都與外部來源一致，但空場期只占少數；犯規數沒有獨立核對。</li></ul></section></main>
 <footer><div class="w"><p>資料來源：<a href="https://www.football-data.co.uk/">football-data.co.uk</a> 歷年賽果（2017/18–2023/24 歐洲五大聯賽）。
 空場期日期出處見<a href="method.html">資料與定義</a>。</p>
-<p>本站所有數字由 <code>scripts/build_site.py</code> 從結果檔自動產生，最後產生日期 2026-12-14。
+<p>本站所有數字由 <code>src/build_site.py</code> 從結果檔自動產生，最後產生日期 2026-12-14。
 原始碼與資料：<a href="https://github.com/a0982849453-del/home-advantage">GitHub</a>。</p></div></footer></body></html>

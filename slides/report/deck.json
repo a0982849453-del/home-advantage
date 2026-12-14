@@ -1,0 +1,38 @@
+{
+ "v": 5,
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css",
+   "report/report.css"
+  ]
+ },
+ "title": "情報報告：沒有觀眾，主場優勢還在嗎",
+ "order": [
+  "cover",
+  "brief",
+  "data",
+  "bottom",
+  "main",
+  "leagues",
+  "cards",
+  "control",
+  "advice",
+  "trust",
+  "cannot",
+  "close"
+ ],
+ "cover": "cover",
+ "faces": {
+  "oswald": {
+   "family": "Oswald",
+   "href": "https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&display=swap"
+  },
+  "noto-sans-tc": {
+   "family": "Noto Sans TC",
+   "href": "https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap"
+  }
+ },
+ "designSystems": []
+}

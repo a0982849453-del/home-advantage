@@ -1,0 +1,7 @@
+# 測試環境：Python 3.12.10、pandas 3.1.0、numpy 2.5.4、statsmodels 0.15.0、matplotlib 3.11.2、requests 2.34.2
+# PDF 步驟另需 Microsoft Edge（Windows 內建）；沒有 Edge 時用 python src/run_all.py --no-pdf
+pandas>=2.2
+numpy>=1.26
+statsmodels>=0.14
+matplotlib>=3.8
+requests>=2.31

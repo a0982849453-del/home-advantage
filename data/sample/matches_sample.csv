@@ -1,0 +1,51 @@
+league,season,Date,HomeTeam,AwayTeam,FTHG,FTAG,HS,AS,HF,AF,HY,AY,HR,AR,period
+Bundesliga,2023/24,2023-11-25,Werder Bremen,Leverkusen,0,3,2,13,15,4,3,1,0,0,return
+Bundesliga,2017/18,2017-11-25,RB Leipzig,Werder Bremen,2,0,14,9,9,10,0,1,0,0,pre
+Bundesliga,2019/20,2020-01-25,M'gladbach,Mainz,3,1,15,12,7,14,2,3,0,0,pre
+Bundesliga,2022/23,2022-08-28,FC Koln,Stuttgart,0,0,6,13,14,12,2,2,0,1,return
+Bundesliga,2023/24,2023-11-11,Stuttgart,Dortmund,2,1,22,5,13,16,2,3,0,0,return
+Bundesliga,2019/20,2020-02-01,Augsburg,Werder Bremen,2,1,14,7,8,17,2,5,0,0,pre
+Bundesliga,2017/18,2018-05-05,Augsburg,Schalke 04,1,2,12,15,13,9,2,3,0,0,pre
+Bundesliga,2023/24,2023-12-10,Stuttgart,Leverkusen,1,1,22,20,8,7,1,1,0,0,return
+Bundesliga,2019/20,2020-03-07,Wolfsburg,RB Leipzig,0,0,16,15,11,14,2,3,0,0,pre
+Bundesliga,2020/21,2021-02-19,Bielefeld,Wolfsburg,0,3,7,11,10,14,0,2,0,0,empty
+La Liga,2023/24,2024-02-25,Real Madrid,Sevilla,1,0,16,4,10,13,1,3,0,0,return
+La Liga,2023/24,2024-05-11,Villarreal,Sevilla,3,2,25,8,12,14,3,5,0,0,return
+La Liga,2022/23,2023-04-30,Villarreal,Celta,3,1,9,14,12,11,1,4,0,0,return
+La Liga,2017/18,2017-09-11,Malaga,Las Palmas,1,3,14,10,22,11,4,2,0,0,pre
+La Liga,2019/20,2020-06-15,Betis,Granada,2,2,18,8,13,18,2,4,0,0,empty
+La Liga,2019/20,2019-09-28,Granada,Leganes,1,0,11,15,19,12,3,4,0,0,pre
+La Liga,2021/22,2021-08-21,Ath Bilbao,Barcelona,1,1,16,9,15,10,1,2,0,1,return
+La Liga,2019/20,2019-12-21,Villarreal,Getafe,1,0,11,7,8,18,2,5,0,1,pre
+La Liga,2020/21,2020-12-05,Ath Madrid,Valladolid,2,0,15,13,10,10,4,2,0,0,empty
+La Liga,2021/22,2021-08-22,Levante,Real Madrid,3,3,8,19,17,7,3,2,1,0,return
+Ligue 1,2018/19,2019-05-05,Nantes,Dijon,3,0,22,8,9,13,0,2,0,1,pre
+Ligue 1,2022/23,2023-06-03,Lorient,Strasbourg,2,1,5,15,9,15,1,1,0,0,return
+Ligue 1,2017/18,2017-08-05,St Etienne,Nice,1,0,8,6,11,8,2,1,0,0,pre
+Ligue 1,2022/23,2023-01-28,Marseille,Monaco,1,1,22,11,7,9,2,2,0,0,return
+Ligue 1,2018/19,2018-11-10,Guingamp,Lyon,2,4,9,19,13,18,1,2,0,0,pre
+Ligue 1,2017/18,2017-09-17,Rennes,Nice,0,1,17,6,17,17,1,5,0,0,pre
+Ligue 1,2018/19,2018-10-27,Amiens,Nantes,1,2,18,12,16,10,1,2,0,0,pre
+Ligue 1,2022/23,2023-02-19,Rennes,Clermont,2,0,18,7,9,10,0,2,0,0,return
+Ligue 1,2023/24,2023-08-27,Clermont,Metz,0,1,16,10,8,10,1,1,0,0,return
+Ligue 1,2022/23,2022-09-03,Auxerre,Marseille,0,2,8,15,8,14,1,1,0,0,return
+Premier League,2021/22,2022-01-15,Man City,Chelsea,1,0,11,4,11,6,0,2,0,0,return
+Premier League,2020/21,2021-01-30,Southampton,Aston Villa,0,1,20,8,12,11,1,0,0,0,empty
+Premier League,2023/24,2023-11-25,Burnley,West Ham,1,2,11,11,11,7,1,3,0,0,return
+Premier League,2023/24,2024-04-27,Fulham,Crystal Palace,1,1,9,14,11,15,0,2,0,0,return
+Premier League,2018/19,2018-09-29,Newcastle,Leicester,0,2,6,12,11,5,0,0,0,0,pre
+Premier League,2020/21,2020-11-08,West Brom,Tottenham,0,1,12,19,17,12,1,0,0,0,empty
+Premier League,2023/24,2024-01-20,Arsenal,Crystal Palace,5,0,21,12,8,12,0,0,0,0,return
+Premier League,2022/23,2023-04-30,Newcastle,Southampton,3,1,22,4,7,10,1,4,0,0,return
+Premier League,2018/19,2019-01-12,Crystal Palace,Watford,1,2,15,16,11,11,1,4,0,0,pre
+Premier League,2021/22,2021-11-21,Man City,Everton,3,0,17,4,5,7,1,1,0,0,return
+Serie A,2020/21,2021-03-21,Juventus,Benevento,0,1,23,7,12,13,2,4,0,0,empty
+Serie A,2018/19,2018-11-24,Juventus,Spal,2,0,12,8,20,11,1,3,0,0,pre
+Serie A,2021/22,2021-09-17,Sassuolo,Torino,0,1,9,18,7,20,0,4,0,0,return
+Serie A,2017/18,2018-04-08,Milan,Sassuolo,1,1,22,8,15,10,3,2,0,0,pre
+Serie A,2018/19,2019-04-03,Frosinone,Parma,3,2,14,10,14,19,3,4,0,0,pre
+Serie A,2023/24,2023-12-16,Torino,Empoli,1,0,10,7,15,10,4,2,0,0,return
+Serie A,2021/22,2021-12-10,Genoa,Sampdoria,1,3,12,14,15,17,2,2,0,0,return
+Serie A,2018/19,2019-05-18,Sassuolo,Roma,0,0,9,17,10,10,2,4,0,0,pre
+Serie A,2023/24,2024-02-24,Genoa,Udinese,2,0,19,5,9,17,1,4,0,1,return
+Serie A,2017/18,2018-05-12,Benevento,Genoa,1,0,14,13,17,7,1,1,0,0,pre

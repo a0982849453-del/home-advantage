@@ -8,28 +8,33 @@
 <main class="w"><div class="doc"><aside class="side"><p class="sub" style="margin:0 0 6px"><a href="docs.html">專案文件</a></p>
 <nav class="dsw"><a href="doc-prd.html">PRD 需求規格書</a><a href="doc-claude.html" aria-current=page>CLAUDE.md 工作規則</a><a href="doc-skill.html">Skill：update-report</a></nav><p class="sub" style="margin:18px 0 6px">本頁目錄</p><ul class="toc"><li class="l2"><a href="#skill">Skill</a></li><li class="l2"><a href="#語言">語言</a></li><li class="l2"><a href="#執行順序">執行順序</a></li><li class="l2"><a href="#規則">規則</a></li></ul></aside>
 <article class="md"><p class="kick" style="color:var(--pre)">第 2 步・AI 怎麼做</p><h1>CLAUDE.md：給 AI 代理的工作規則</h1>
-<p class="meta">原始檔 <a href="https://github.com/a0982849453-del/home-advantage/blob/main/CLAUDE.md"><code>CLAUDE.md</code></a>・43 行・最後更新 2026-12-14・讀者：AI 代理（Claude Code 開啟專案時自動讀取）</p>
+<p class="meta">原始檔 <a href="https://github.com/a0982849453-del/home-advantage/blob/main/CLAUDE.md"><code>CLAUDE.md</code></a>・52 行・最後更新 2026-12-14・讀者：AI 代理（Claude Code 開啟專案時自動讀取）</p>
 <p>本專案的需求以 <a href="doc-prd.html">PRD.md</a> 為準。動手前先讀 PRD；需求有變，先改 PRD 的「規格變更紀錄」，再改程式和報告。</p>
 <h2 id="skill">Skill</h2>
 <p>重跑或更新報告時，照 <code>.claude/skills/update-report/SKILL.md</code> 的步驟做。</p>
 <h2 id="語言">語言</h2>
 <ul><li>一律用繁體中文回覆與撰寫報告；程式碼、檔名、指令除外。</li></ul>
 <h2 id="執行順序">執行順序</h2>
-<pre><code>python scripts/download.py
-python scripts/analyze.py
-python scripts/verify_sample.py
-python scripts/regression.py
-python scripts/build_page.py
-python scripts/make_pdf.py
-python scripts/make_slides_pdf.py
-python scripts/build_site.py
-python scripts/make_handin.py
-python scripts/check_consistency.py
-python scripts/check_counts.py</code></pre>
+<p>一行跑完全部流程：<code>python src/run_all.py</code>（沒有 Edge 時加 <code>--no-pdf</code>）。它依序執行：</p>
+<pre><code>python src/download.py
+python src/analyze.py
+python src/verify_sample.py
+python src/data_checks.py
+python src/regression.py
+python src/build_report.py
+python src/build_report_slides.py
+python src/build_page.py
+python src/make_pdf.py
+python src/make_slides_pdf.py
+python src/make_slides_pdf.py report
+python src/build_site.py
+python src/make_handin.py
+python src/check_consistency.py
+python src/check_counts.py</code></pre>
 <p>Windows 主控台印中文會出錯時，先設定 <code>$env:PYTHONIOENCODING = &quot;utf-8&quot;</code>。</p>
 <h2 id="規則">規則</h2>
-<ol><li><b>數字不手打。</b> 網站（<code>build_site.py</code>）、一頁網頁與 PDF（<code>build_page.py</code>）的數字都從 <code>output/*.csv</code> 產生；要改數字就改資料或程式，再重跑。</li><li><b>結果檔保留 6 位小數</b>（<code>float_format=&quot;%.6f&quot;</code>），只在顯示時四捨五入。</li><li>**改了 <code>config/periods.csv</code>**，要依序重跑 <code>analyze.py</code>、<code>regression.py</code>、<code>build_page.py</code>、<code>make_pdf.py</code>，並更新 <code>summary.md</code>、簡報與逐字稿裡的數字。</li><li>**<code>human_checked</code> 欄只能由使用者本人填寫。** AI 可以整理連結、協助核對，但不能代簽。</li><li><b>Hook 失敗（exit 2）就停下來</b>找出筆數不符的原因，不要繞過或關掉 Hook。</li><li><b>用字不超出資料能證明的範圍。</b> 「裁判受觀眾影響」只能說「可能」，並註明是推論；不寫「證明」「造成」。</li><li><b>四個版本說法一致：</b> 總結網頁（<code>scripts/page_template.html</code>）、<code>output/summary.md</code>、簡報（<code>slides/project/</code>）、<code>output/口頭報告逐字稿.md</code>；另有涵蓋四項成果與網站示範的 <code>output/專題報告講稿.md</code>。改一處，其他幾處一起改，再跑 <code>check_consistency.py</code>。</li><li><b>限制必須列出</b>，至少四項：相關不等於因果、單一聯賽樣本小、空場定義影響結果、查證範圍有限。</li><li>新增的查證或抽查，結果存成 CSV 並附可點擊的來源連結。</li><li>**改了 <code>analyze.py</code> 的算法**，<code>scripts/analyze_tool.js</code> 要跟著改，並在瀏覽器確認互動分析頁用內建資料算出的數字和 <code>output/home_advantage_table.csv</code> 一致。</li></ol><p class="pn"><a href="doc-prd.html">← PRD 需求規格書</a><a href="doc-skill.html">Skill：update-report →</a></p></article></div></main>
+<ol><li><b>數字不手打。</b> 網站（<code>build_site.py</code>）、一頁網頁與 PDF（<code>build_page.py</code>）的數字都從 <code>outputs/*.csv</code> 產生；要改數字就改資料或程式，再重跑。</li><li><b>結果檔保留 6 位小數</b>（<code>float_format=&quot;%.6f&quot;</code>），只在顯示時四捨五入。</li><li>**改了 <code>config/periods.csv</code>**，要依序重跑 <code>analyze.py</code>、<code>regression.py</code>、<code>build_page.py</code>、<code>make_pdf.py</code>，並更新 <code>summary.md</code>、簡報與逐字稿裡的數字。</li><li>**<code>human_checked</code> 欄只能由使用者本人填寫。** AI 可以整理連結、協助核對，但不能代簽。</li><li><b>Hook 失敗（exit 2）就停下來</b>找出筆數不符的原因，不要繞過或關掉 Hook。</li><li><b>用字不超出資料能證明的範圍。</b> 「裁判受觀眾影響」只能說「可能」，並註明是推論；不寫「證明」「造成」。</li><li><b>四個版本說法一致：</b> 總結網頁（<code>src/page_template.html</code>）、<code>outputs/summary.md</code>、簡報（<code>slides/project/</code>）、<code>outputs/口頭報告逐字稿.md</code>；另有涵蓋四項成果與網站示範的 <code>outputs/專題報告講稿.md</code>。改一處，其他幾處一起改，再跑 <code>check_consistency.py</code>。</li><li><b>限制必須列出</b>，至少四項：相關不等於因果、單一聯賽樣本小、空場定義影響結果、查證範圍有限。</li><li>新增的查證或抽查，結果存成 CSV 並附可點擊的來源連結。</li><li>**改了 <code>analyze.py</code> 的算法**，<code>src/analyze_tool.js</code> 要跟著改，並在瀏覽器確認互動分析頁用內建資料算出的數字和 <code>outputs/home_advantage_table.csv</code> 一致。</li><li><b>擷取守規矩。</b> 所有網路下載都經過 <code>src/fetch.py</code>（快取、節流、重試、紀錄）；動手前先讀目標網站的 robots.txt，只用允許的路徑；不繞過登入、付費牆、驗證碼。</li><li><b>原始資料不推上 GitHub。</b> 來源沒有明確的重新散布授權，<code>data/raw/</code> 等列在 <code>.gitignore</code>；只提交 <code>data/checksums.csv</code> 與 <code>data/sample/</code>。不收集個人資料（裁判姓名已刪除）。</li><li>**<code>docs/07_AI揭露書.md</code> 只能由使用者本人撰寫**；<code>docs/04</code>、<code>docs/05</code>、<code>slides/report/</code> 與 <code>outputs/情報報告簡報講稿.md</code> 由程式產生，不要手改。</li></ol><p class="pn"><a href="doc-prd.html">← PRD 需求規格書</a><a href="doc-skill.html">Skill：update-report →</a></p></article></div></main>
 <footer><div class="w"><p>資料來源：<a href="https://www.football-data.co.uk/">football-data.co.uk</a> 歷年賽果（2017/18–2023/24 歐洲五大聯賽）。
 空場期日期出處見<a href="method.html">資料與定義</a>。</p>
-<p>本站所有數字由 <code>scripts/build_site.py</code> 從結果檔自動產生，最後產生日期 2026-12-14。
+<p>本站所有數字由 <code>src/build_site.py</code> 從結果檔自動產生，最後產生日期 2026-12-14。
 原始碼與資料：<a href="https://github.com/a0982849453-del/home-advantage">GitHub</a>。</p></div></footer></body></html>

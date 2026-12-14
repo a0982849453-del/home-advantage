@@ -65,20 +65,21 @@
 
 | # | 需求 | 驗收標準 | 交付物 | 狀態 |
 |---|---|---|---|---|
-| R1 | 下載與合併資料，有快取 | 已下載的檔案不重抓；刪掉快取可重新下載 | `scripts/download.py`、`data/raw/` | 完成 |
+| R1 | 下載與合併資料，有快取 | 已下載的檔案不重抓；刪掉快取可重新下載 | `src/download.py`、`data/raw/` | 完成 |
 | R2 | 空場期定義附出處 | 每列有可點的連結；人工核對後簽名 | `config/periods.csv` | 連結完成，**待人工簽名** |
-| R3 | Hook 自動檢查筆數 | 每次執行指令後自動檢查：每季場數 = 隊數 ×（隊數 − 1）、無重複比賽、分期後筆數加總一致；不符時 exit 2 | `.claude/settings.json`、`scripts/check_counts.py` | 完成 |
-| R4 | 與獨立來源抽查 | 每個聯賽隨機抽 10 場比對比分，每列附可點連結 | `scripts/verify_sample.py`、`output/verification_sample.csv` | 完成（50/50 一致） |
-| R5 | 表格與圖附樣本數與信賴區間 | 每個數字旁有 n；勝率用 Wilson 95% CI，平均差用常態近似 95% CI | `output/home_advantage_table.csv`、`output/fig_*.png` | 完成 |
-| R6 | 給球迷團體的一頁總結 | A4 一頁印得下；所有數字由程式從結果檔產生，不手打 | `output/summary.md`、`summary.html`、`summary.pdf` | 完成 |
-| R7 | 延伸：控制球隊強弱 | OLS，每隊每季一個實力參數（主隊減客隊），穩健標準誤（HC1），報告空場係數與 95% CI | `scripts/regression.py`、`output/regression.csv` | 完成 |
-| R8 | 上台報告 | 6 頁以內、橫式 16:9；逐字稿用字與總結一致 | `output/簡報_橫式.pdf`、`output/口頭報告逐字稿.md` | 完成 |
+| R3 | Hook 自動檢查筆數 | 每次執行指令後自動檢查：每季場數 = 隊數 ×（隊數 − 1）、無重複比賽、分期後筆數加總一致；不符時 exit 2 | `.claude/settings.json`、`src/check_counts.py` | 完成 |
+| R4 | 與獨立來源抽查 | 每個聯賽隨機抽 10 場比對比分，每列附可點連結 | `src/verify_sample.py`、`outputs/verification_sample.csv` | 完成（50/50 一致） |
+| R5 | 表格與圖附樣本數與信賴區間 | 每個數字旁有 n；勝率用 Wilson 95% CI，平均差用常態近似 95% CI | `outputs/home_advantage_table.csv`、`outputs/fig_*.png` | 完成 |
+| R6 | 給球迷團體的一頁總結 | A4 一頁印得下；所有數字由程式從結果檔產生，不手打 | `outputs/summary.md`、`summary.html`、`summary.pdf` | 完成 |
+| R7 | 延伸：控制球隊強弱 | OLS，每隊每季一個實力參數（主隊減客隊），穩健標準誤（HC1），報告空場係數與 95% CI | `src/regression.py`、`outputs/regression.csv` | 完成 |
+| R8 | 上台報告 | 6 頁以內、橫式 16:9；逐字稿用字與總結一致 | `outputs/簡報_橫式.pdf`、`outputs/口頭報告逐字稿.md` | 完成 |
 | R9 | 別人能重跑 | 公開程式碼與資料；README 寫清執行順序 | GitHub 公開儲存庫 | 完成 |
-| R10 | 黃牌獨立核對 | 至少每個聯賽抽 1 場，與兩個外部網站比對 | `output/yellow_card_check.csv` | 完成（5/5 一致；犯規未核對） |
-| R11 | 流程可重複（Skill） | 一個 Skill 涵蓋重跑、重建 PDF、一致性檢查、推上 GitHub；一致性檢查能抓到改錯的數字與禁用說法 | `.claude/skills/update-report/SKILL.md`、`scripts/check_consistency.py`、`scripts/make_slides_pdf.py` | 完成 |
-| R12 | 專題網站 | 公開網址；首頁、分期結果（含 n 與 95% CI 的圖表）、控制球隊強弱、資料與定義（可點出處）、查證紀錄、下載與重跑；數字全由程式產生；手機可讀 | `scripts/build_site.py`、`site/`、GitHub Pages | 完成 |
-| R13 | 互動分析 | 使用者自選聯賽、球季、球隊、指標、疫情時期或自訂日期區間，或上傳 football-data.co.uk CSV，網頁當場算出 n、數值、95% CI、與第一組的差及判讀，可下載結果；內建資料算出的數字須與 `analyze.py` 一致；資料不離開瀏覽器；也可直接輸入一句話（例如「利物浦 主場勝率」），網頁解析成條件並顯示「我理解為…」讓使用者確認 | `site/analyze.html`、`scripts/analyze_tool.js`、`site/data/matches.json` | 完成（360 個數字與 Python 一致） |
-| R14 | 專案文件平台 | 網站上有一頁總覽說明 PRD → CLAUDE.md → Skill → 網站的分工與連動，三份文件各有網頁版（目錄、互相連結、GitHub 原始檔連結）；內容直接從原始 Markdown 產生，改文件後重建網站即同步 | `site/docs.html`、`site/doc-*.html`、`scripts/mdlite.py` | 完成 |
+| R10 | 黃牌獨立核對 | 至少每個聯賽抽 1 場，與兩個外部網站比對 | `outputs/yellow_card_check.csv` | 完成（5/5 一致；犯規未核對） |
+| R11 | 流程可重複（Skill） | 一個 Skill 涵蓋重跑、重建 PDF、一致性檢查、推上 GitHub；一致性檢查能抓到改錯的數字與禁用說法 | `.claude/skills/update-report/SKILL.md`、`src/check_consistency.py`、`src/make_slides_pdf.py` | 完成 |
+| R12 | 專題網站 | 公開網址；首頁、分期結果（含 n 與 95% CI 的圖表）、控制球隊強弱、資料與定義（可點出處）、查證紀錄、下載與重跑；數字全由程式產生；手機可讀 | `src/build_site.py`、`site/`、GitHub Pages | 完成 |
+| R13 | 互動分析 | 使用者自選聯賽、球季、球隊、指標、疫情時期或自訂日期區間，或上傳 football-data.co.uk CSV，網頁當場算出 n、數值、95% CI、與第一組的差及判讀，可下載結果；內建資料算出的數字須與 `analyze.py` 一致；資料不離開瀏覽器；也可直接輸入一句話（例如「利物浦 主場勝率」），網頁解析成條件並顯示「我理解為…」讓使用者確認 | `site/analyze.html`、`src/analyze_tool.js`、`site/data/matches.json` | 完成（360 個數字與 Python 一致） |
+| R14 | 專案文件平台 | 網站上有一頁總覽說明 PRD → CLAUDE.md → Skill → 網站的分工與連動，三份文件各有網頁版（目錄、互相連結、GitHub 原始檔連結）；內容直接從原始 Markdown 產生，改文件後重建網站即同步 | `site/docs.html`、`site/doc-*.html`、`src/mdlite.py` | 完成 |
+| R15 | 依課程繳交規範（4.1–4.5） | `src/`、`outputs/`、`docs/01–07`、`data/README.md` 與 `data/sample/`；README 有一行重跑指令、環境需求、預期關鍵數字、固定隨機種子；擷取有快取、節流、重試、紀錄並遵守 robots.txt；原始資料不散布，改附下載腳本與 SHA-256；不含個人資料與金鑰；8 分鐘發表簡報與講稿 | `src/run_all.py`、`src/fetch.py`、`src/data_checks.py`、`src/build_report.py`、`src/build_report_slides.py`、`docs/` | 完成（07 待本人撰寫；人工核對待本人填寫） |
 
 ## 7. 品質要求（本課三條紀律）
 
@@ -103,9 +104,10 @@
 | 2026-12-09 | 新增 6 頁專題網站（R12），GitHub Pages 首頁改指向網站 | 原本只有一頁摘要，需要一個實際可瀏覽的網站呈現所有產出 |
 | 2026-12-09 | 新增互動分析頁（R13） | 網站要能實際使用：使用者輸入條件或上傳資料就能分析 |
 | 2026-12-09 | 互動分析頁加入「直接打字問」（R13） | 使用者不必逐一勾選，輸入一句話（中英文球隊名、聯賽、指標、球季或日期）就能分析 |
+| 2026-12-14 | 依繳交規範重整（R15）：`scripts/`→`src/`、`output/`→`outputs/`；新增一行重跑、下載四件事、四步查證、docs/01–07、情報報告與 12 頁簡報；原始資料改為不提交；刪除裁判姓名；維基百科改用 robots.txt 允許的路徑 | 課程 4.1–4.5 繳交規範；合規檢核發現原路徑被 robots.txt 禁止、原始資料授權不明 |
 | 2026-12-14 | 網站首頁與專題講稿加入「研究問題與答案」：逐題回答，附各時期數值、與疫情前的差及 95% 信賴區間、判讀；講稿數字納入一致性檢查 | 報告要直接回答主問題與子問題，不只列數字 |
-| 2026-12-14 | 新增 `output/專題報告講稿.md`（研究結果＋PRD、CLAUDE.md、Skill、網站示範），納入一致性檢查 | 上台要介紹四項成果，原逐字稿只涵蓋研究結果 |
-| 2026-12-13 | 新增 `output/作業上傳/`（PRD、CLAUDE.md、Skill 的 PDF＋網站連結檔） | 作業區要能分開上傳四個檔案給同學看 |
+| 2026-12-14 | 新增 `outputs/專題報告講稿.md`（研究結果＋PRD、CLAUDE.md、Skill、網站示範），納入一致性檢查 | 上台要介紹四項成果，原逐字稿只涵蓋研究結果 |
+| 2026-12-13 | 新增 `outputs/作業上傳/`（PRD、CLAUDE.md、Skill 的 PDF＋網站連結檔） | 作業區要能分開上傳四個檔案給同學看 |
 | 2026-12-09 | 新增專案文件平台（R14） | 讓 PRD、CLAUDE.md、Skill 三份文件在同一個地方閱讀，並看出彼此的關係 |
 
 ## 9. 已知限制與風險

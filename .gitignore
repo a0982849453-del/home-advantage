@@ -1,3 +1,20 @@
+# Python
 __pycache__/
 *.pyc
+.venv/
+venv/
+env/
+
+# secrets (this project uses no API keys; see .env.example)
+.env
+
+# raw and merged source data: no redistribution licence, re-create with `python src/download.py`
+# (SHA-256 of every raw file is in data/checksums.csv; a small sample is in data/sample/)
+data/raw/
+data/wiki/
+data/matches.csv
+data/matches_with_period.csv
+data/fetch_log.csv
+
+# local Claude Code settings
 .claude/settings.local.json
