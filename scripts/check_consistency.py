@@ -19,6 +19,7 @@ DOCS = {
     "一頁摘要": ROOT / "output" / "summary.md",
     "簡報": ROOT / "slides" / "project" / "slides",
     "逐字稿": ROOT / "output" / "口頭報告逐字稿.md",
+    "專題講稿": ROOT / "output" / "專題報告講稿.md",
     "網站": ROOT / "site",
 }
 # wording the project decided against (see PRD.md, section 8)
@@ -67,6 +68,12 @@ def main():
         v = want[name].lstrip("+")
         if v not in text["一頁摘要"]:
             problems.append(f"一頁摘要找不到 {name} = {want[name]}")
+    talk = ["進球差（疫情前）", "進球差（空場）", "進球差（回歸）", "主場勝率（疫情前）", "主場勝率（空場）", "主場勝率（回歸）",
+            "黃牌差（疫情前）", "黃牌差（空場）", "黃牌差（回歸）", "迴歸：空場黃牌差"]
+    for name in talk:
+        v = want[name].lstrip("+")
+        if v not in text["專題講稿"]:
+            problems.append(f"專題講稿找不到 {name} = {want[name]}")
     for doc, s in text.items():
         for w in BANNED:
             if w in s:
@@ -79,7 +86,7 @@ def main():
         for p in problems:
             print("  -", p)
         sys.exit(1)
-    print(f"一致性檢查通過：{len(want)} 個關鍵數字、{len(BANNED)} 個禁用說法、{len(LIMITS)} 項限制，五個版本都一致。")
+    print(f"一致性檢查通過：{len(want)} 個關鍵數字、{len(BANNED)} 個禁用說法、{len(LIMITS)} 項限制，{len(DOCS)} 個版本都一致。")
 
 
 if __name__ == "__main__":

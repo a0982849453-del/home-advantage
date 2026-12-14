@@ -36,7 +36,7 @@ Windows 主控台印中文會出錯時，先設定 `$env:PYTHONIOENCODING = "utf
 4. **`human_checked` 欄只能由使用者本人填寫。** AI 可以整理連結、協助核對，但不能代簽。
 5. **Hook 失敗（exit 2）就停下來**找出筆數不符的原因，不要繞過或關掉 Hook。
 6. **用字不超出資料能證明的範圍。** 「裁判受觀眾影響」只能說「可能」，並註明是推論；不寫「證明」「造成」。
-7. **四個版本說法一致：** 總結網頁（`scripts/page_template.html`）、`output/summary.md`、簡報（`slides/project/`）、`output/口頭報告逐字稿.md`。改一處，其他三處一起改，再跑 `check_consistency.py`。
+7. **四個版本說法一致：** 總結網頁（`scripts/page_template.html`）、`output/summary.md`、簡報（`slides/project/`）、`output/口頭報告逐字稿.md`；另有涵蓋四項成果與網站示範的 `output/專題報告講稿.md`。改一處，其他幾處一起改，再跑 `check_consistency.py`。
 8. **限制必須列出**，至少四項：相關不等於因果、單一聯賽樣本小、空場定義影響結果、查證範圍有限。
 9. 新增的查證或抽查，結果存成 CSV 並附可點擊的來源連結。
 10. **改了 `analyze.py` 的算法**，`scripts/analyze_tool.js` 要跟著改，並在瀏覽器確認互動分析頁用內建資料算出的數字和 `output/home_advantage_table.csv` 一致。

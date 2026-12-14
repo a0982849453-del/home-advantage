@@ -52,6 +52,7 @@ python scripts/check_counts.py   # 筆數檢查（Hook 會自動執行）
 | `output/summary.pdf` | A4 一頁版（白底黑字、精簡說明），適合列印或繳交 |
 | `output/summary_A4_color.pdf` | A4 彩色版（和網頁一樣的配色與完整內容，3 頁） |
 | `site/` | 專題網站（7 頁，數字與圖表全部由程式從結果檔產生；`site/data/matches.json` 是互動分析用的比賽資料） |
+| `output/專題報告講稿.md` | 上台講稿（約 7 分鐘）：研究結果＋PRD、CLAUDE.md、Skill 介紹＋網站現場示範，附三分鐘版、備案、問答 |
 | `output/作業上傳/` | 交作業用的四個檔案：`1_PRD.pdf`、`2_CLAUDE.md.pdf`、`3_Skill.pdf`、`4_網站連結.html`（由 `scripts/make_handin.py` 產生） |
 | `site/docs.html`、`site/doc-*.html` | 專案文件平台：PRD、CLAUDE.md、Skill 的網頁版（由 `scripts/mdlite.py` 從原始 Markdown 轉換） |
 | `scripts/analyze_tool.js` | 互動分析頁的計算程式（方法與 `analyze.py` 相同，已驗證 360 個數字一致） |
