@@ -176,6 +176,10 @@ dl.fm dt{font-weight:700}dl.fm dd{margin:0}
 header.top nav,.side,.pn,footer{display:none!important}header.top{padding:6px 0}
 .doc{display:block;padding-top:8px}.md{max-width:none}.md h2{break-after:avoid}.md tr,.md pre{break-inside:avoid}
 .md pre{white-space:pre-wrap}a{color:inherit}body{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+.qa{border:1px solid var(--rule);border-left:5px solid var(--emp);padding:16px 18px;margin:0 0 18px}
+.qa .q{font-size:18px;font-weight:700;margin:0 0 6px}.qa .tag{display:inline-block;background:var(--pitch);color:#fff;font-size:13px;padding:1px 8px;border-radius:3px;margin-right:8px;vertical-align:2px}
+.qa .a{font-size:17px;margin:0 0 10px}table.qt{margin:0 0 12px}table.qt td,table.qt th{vertical-align:top}table.qt small{color:var(--mute)}
+.yes{color:var(--emp)}.nd{color:var(--mute)}
 footer{background:var(--soft);color:var(--mute);font-size:14px;padding:24px 0;margin-top:24px}
 footer p{margin:0 0 4px}
 """
@@ -421,6 +425,76 @@ def export_data():
     return len(rows)
 
 
+# ---------- research questions and answers ----------
+QUESTIONS = {
+    "main": ("主問題", "五大聯賽的主場勝率與主客隊進球差，在疫情前、空場期、觀眾回歸後有沒有差異？", ["home_win", "goal_diff"]),
+    "sub": ("子問題", "裁判判罰（黃牌、犯規）的主客差是否也跟著改變？", ["yellow_diff", "foul_diff"]),
+}
+
+
+def diff_ci(t, m, a, b="pre"):
+    """Difference period a minus period b for the five-league total, with a 95% CI.
+    Same method as the interactive page: proportions use sqrt(p(1-p)/n), means recover se from their CI."""
+    tot = t[t.league == TOTAL].set_index("period")
+
+    def se(p):
+        x = tot.loc[p]
+        if METRICS[m][2] == "pct":
+            return (x[m] * (1 - x[m]) / x.n) ** .5
+        return (x[m + "_hi"] - x[m + "_lo"]) / (2 * 1.96)
+    d = tot.loc[a, m] - tot.loc[b, m]
+    e = (se(a) ** 2 + se(b) ** 2) ** .5
+    return d, d - 1.96 * e, d + 1.96 * e
+
+
+def fdiff(kind, d, lo, hi):
+    if kind == "pct":
+        return f"{sg(d * 100, 1)} 個百分點（{sg(lo * 100, 1)} 至 {sg(hi * 100, 1)}）"
+    return f"{sg(d)}（{sg(lo)} 至 {sg(hi)}）"
+
+
+def verdict(lo, hi):
+    return '<b class="yes">差異明顯</b>' if lo > 0 or hi < 0 else '<span class="nd">看不出差別</span>'
+
+
+def qa_section(t, r):
+    tot = t[t.league == TOTAL].set_index("period")
+    rg = r[r.league == TOTAL].set_index("outcome")
+    out = []
+    for key, (label, q, ms) in QUESTIONS.items():
+        head = "<tr><th>五大聯賽合計</th>" + "".join(f'<th class="r">{PZH[p]}<br><small>n = {int(tot.n[p]):,}</small></th>' for p in PER) + "</tr>"
+        rows, dif = [], []
+        for m in ms:
+            name, _, kind = METRICS[m]
+            rows.append(f"<tr><td>{name}</td>" + "".join(
+                f'<td class="r"><b class="num">{fmt(kind, tot.loc[p, m])}</b><br><small>{ci(kind, tot.loc[p, m + "_lo"], tot.loc[p, m + "_hi"])}</small></td>' for p in PER) + "</tr>")
+            for a in ("empty", "return"):
+                d, lo, hi = diff_ci(t, m, a)
+                dif.append(f"<tr><td>{name}</td><td>{PZH[a]} − 疫情前</td><td class=\"r num\">{fdiff(kind, d, lo, hi)}</td><td>{verdict(lo, hi)}</td></tr>")
+        e = {m: diff_ci(t, m, "empty") for m in ms}
+        rr = {m: diff_ci(t, m, "return") for m in ms}
+        sig_e = all(lo > 0 or hi < 0 for _, lo, hi in e.values())
+        sig_r = any(lo > 0 or hi < 0 for _, lo, hi in rr.values())
+        if key == "main":
+            g = rg.loc["goal_diff"]
+            ans = ("有。空場期明顯下降" if sig_e else "部分有") + ("，觀眾回來後恢復到跟疫情前看不出差別。" if not sig_r else "，觀眾回來後仍有差別。")
+            note = (f"控制每支球隊每一季的實力後，空場期每場進球差仍是 {sg(g.empty_coef)}（{sg(g.empty_lo)} 至 {sg(g.empty_hi)}），"
+                    f"觀眾回歸期是 {sg(g.return_coef)}（{sg(g.return_lo)} 至 {sg(g.return_hi)}）。")
+        else:
+            y = rg.loc["yellow_diff"]
+            nlg = int((r[(r.outcome == "yellow_diff") & (r.league != TOTAL)].empty_lo > 0).sum())
+            ans = ("有，而且是最一致的變化。主隊原本比較少被判罰，空場時這個優勢消失" if sig_e else "部分有") + ("，觀眾回來後又出現。" if not sig_r else "。")
+            note = (f"控制球隊實力後，空場期主隊每場多拿 {y.empty_coef:.2f} 張黃牌（{y.empty_lo:.2f} 至 {y.empty_hi:.2f}）；"
+                    f"五個聯賽分開看，有 {nlg} 個的信賴區間不含 0。這可能和裁判受觀眾影響有關，但這是推論：資料只能說明差距消失，不能證明原因。")
+        out.append(f"""<div class="qa"><p class="q"><span class="tag">{label}</span>{q}</p>
+<p class="a"><b>答：</b>{ans}</p>
+<div class="tw"><table class="qt">{head}{''.join(rows)}</table></div>
+<div class="tw"><table class="qt"><tr><th>指標</th><th>比較</th><th class="r">差（95% 信賴區間）</th><th>判讀</th></tr>{''.join(dif)}</table></div>
+<p class="sub">{note}</p></div>""")
+    return ('<section class="s"><h2>研究問題與答案</h2><p class="sub">每格是數值與 95% 信賴區間；差的信賴區間不含 0，才判讀為「差異明顯」。</p>'
+            + "".join(out) + "</section>")
+
+
 def p_index(t, r, v, y, cnt):
     tot = t[t.league == TOTAL].set_index("period")
     g = tot.goal_diff
@@ -441,6 +515,7 @@ def p_index(t, r, v, y, cnt):
     body = f"""
 <section class="s"><h2>一句話結論</h2>
 <p class="sub" style="font-size:18px;color:var(--ink)">沒有觀眾，主場優勢還在，但少了 {drop * 100:.0f}%（將近六成）；觀眾回來後幾乎恢復。少掉的那一塊，可能有一部分和裁判判罰有關，但這是推論，資料無法證明原因。</p></section>
+{qa_section(t, r)}
 <section class="s"><h2>三個發現</h2><div class="cards">
 <div class="card"><h3>主場優勢少了將近六成</h3><p>每場主客進球差從 <b class="num">{sg(g['pre'])}</b> 降到 <b class="num">{sg(g['empty'])}</b>；主場勝率從 {pc(tot.home_win['pre'])} 降到 {pc(tot.home_win['empty'])}，回歸後 {pc(tot.home_win['return'])}。</p><p class="more"><a href="results.html">看分期、分聯盟的圖表 →</a></p></div>
 <div class="card"><h3>各聯盟不一樣</h3><p>掉最多的是{most[0]}和{most[1]}，變化最小的是{least}。單一聯盟空場期只有 {int(t[(t.league != TOTAL) & (t.period == 'empty')].n.min())}–{int(t[(t.league != TOTAL) & (t.period == 'empty')].n.max())} 場，信賴區間很寬。</p><p class="more"><a href="results.html#goal_diff">看各聯盟比較 →</a></p></div>

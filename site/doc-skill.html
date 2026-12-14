@@ -8,7 +8,7 @@
 <main class="w"><div class="doc"><aside class="side"><p class="sub" style="margin:0 0 6px"><a href="docs.html">專案文件</a></p>
 <nav class="dsw"><a href="doc-prd.html">PRD 需求規格書</a><a href="doc-claude.html">CLAUDE.md 工作規則</a><a href="doc-skill.html" aria-current=page>Skill：update-report</a></nav><p class="sub" style="margin:18px 0 6px">本頁目錄</p><ul class="toc"><li class="l2"><a href="#步驟">步驟</a></li><li class="l3"><a href="#1-判斷要從哪一步開始">1. 判斷要從哪一步開始</a></li><li class="l3"><a href="#2-下載">2. 下載</a></li><li class="l3"><a href="#3-分析-抽查-迴歸">3. 分析、抽查、迴歸</a></li><li class="l3"><a href="#4-數字變了的話-更新手寫的文字">4. 數字變了的話，更新手寫的文字</a></li><li class="l3"><a href="#5-重建網頁與-pdf">5. 重建網頁與 PDF</a></li><li class="l3"><a href="#6-一致性檢查">6. 一致性檢查</a></li><li class="l3"><a href="#7-線上簡報">7. 線上簡報</a></li><li class="l3"><a href="#8-推上-github">8. 推上 GitHub</a></li><li class="l2"><a href="#不能做的事">不能做的事</a></li><li class="l2"><a href="#回報格式">回報格式</a></li></ul></aside>
 <article class="md"><p class="kick" style="color:var(--ret)">第 3 步・怎麼重複做</p><h1>Skill：update-report</h1>
-<p class="meta">原始檔 <a href="https://github.com/a0982849453-del/home-advantage/blob/main/.claude/skills/update-report/SKILL.md"><code>.claude/skills/update-report/SKILL.md</code></a>・100 行・最後更新 2026-12-09・讀者：AI 代理（說「重跑並更新報告」時啟用）</p>
+<p class="meta">原始檔 <a href="https://github.com/a0982849453-del/home-advantage/blob/main/.claude/skills/update-report/SKILL.md"><code>.claude/skills/update-report/SKILL.md</code></a>・100 行・最後更新 2026-12-13・讀者：AI 代理（說「重跑並更新報告」時啟用）</p>
 <dl class="fm"><dt>name</dt><dd>update-report</dd><dt>description</dt><dd>重跑「沒有觀眾，主場優勢還在嗎？」專題並更新所有報告：重新下載或分析資料、重建專題網站、總結網頁與 PDF、橫式簡報 PDF，再檢查數字、用字與限制在網頁、一頁摘要、簡報、逐字稿四個版本是否一致，最後推上 GitHub。使用者說「重跑」「更新數字」「更新報告」「改了 periods.csv」「改了簡報或逐字稿」「檢查報告一不一致」「推上 GitHub」時使用，即使沒有明講 skill。</dd></dl><h1 id="更新主場優勢報告">更新主場優勢報告</h1>
 <p>這個 Skill 把「改了資料或文字之後，讓所有產出重新對齊」的流程固定下來。需求以 <code>PRD.md</code> 為準，工作規則見 <code>CLAUDE.md</code>。全程用繁體中文回報。</p>
 <h2 id="步驟">步驟</h2>
@@ -52,5 +52,5 @@ git -c credential.helper= -c &quot;credential.helper=!gh auth git-credential&quo
 <p>最後用一張表告訴使用者：改了哪些檔案、哪些數字變了（舊值 → 新值）、三個 PDF 的頁數、兩個檢查是否通過，以及還需要使用者親自做的事。</p><p class="pn"><a href="doc-claude.html">← CLAUDE.md 工作規則</a><a href="index.html">網站與報告 →</a></p></article></div></main>
 <footer><div class="w"><p>資料來源：<a href="https://www.football-data.co.uk/">football-data.co.uk</a> 歷年賽果（2017/18–2023/24 歐洲五大聯賽）。
 空場期日期出處見<a href="method.html">資料與定義</a>。</p>
-<p>本站所有數字由 <code>scripts/build_site.py</code> 從結果檔自動產生，最後產生日期 2026-12-13。
+<p>本站所有數字由 <code>scripts/build_site.py</code> 從結果檔自動產生，最後產生日期 2026-12-14。
 原始碼與資料：<a href="https://github.com/a0982849453-del/home-advantage">GitHub</a>。</p></div></footer></body></html>

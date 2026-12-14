@@ -74,6 +74,18 @@ def main():
         v = want[name].lstrip("+")
         if v not in text["專題講稿"]:
             problems.append(f"專題講稿找不到 {name} = {want[name]}")
+    # research questions answered in the talk: differences vs pre with their 95% CIs (same method as the website)
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from build_site import diff_ci
+    for m, a, kind in [("home_win", "empty", "pct"), ("goal_diff", "empty", "num"), ("yellow_diff", "empty", "num"), ("foul_diff", "empty", "num")]:
+        d, lo, hi = diff_ci(t, m, a)
+        k = 100 if kind == "pct" else 1
+        nums = [f"{abs(d * k):.{1 if kind == 'pct' else 2}f}"]
+        if m in ("home_win", "goal_diff"):
+            nums += [f"{lo * k:.{1 if kind == 'pct' else 2}f}", f"{hi * k:.{1 if kind == 'pct' else 2}f}"]
+        for v in nums:
+            if v not in text["專題講稿"]:
+                problems.append(f"專題講稿的研究問題答案找不到 {m} 差 = {v}")
     for doc, s in text.items():
         for w in BANNED:
             if w in s:
