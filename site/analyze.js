@@ -1,5 +1,7 @@
 // Interactive home-advantage analysis, runs entirely in the browser.
-// Built-in data: site/data/matches.json (written by src/build_site.py).
+// Built-in data: site/data/matches.js sets window.HA_DATA, so the page also works when opened
+// straight from disk (file://), where fetch() is blocked; site/data/matches.json is the same data.
+// Both are written by src/build_site.py.
 // Same methods as src/analyze.py: Wilson 95% CI for the home-win rate,
 // normal-approximation 95% CI (sd with ddof=1) for mean differences.
 "use strict";
@@ -21,7 +23,7 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;"
 
 // ---------- data ----------
 async function loadBuilt() {
-  const j = await (await fetch("data/matches.json")).json();
+  const j = window.HA_DATA || await (await fetch("data/matches.json")).json();
   PERIODS = j.periods;
   BUILT = j.rows.map(r => ({
     league: j.leagues[r[0]], date: String(r[1]).replace(/(\d{4})(\d{2})(\d{2})/, "$1-$2-$3"),

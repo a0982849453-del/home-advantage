@@ -404,6 +404,7 @@ def p_analyze(n_all):
 <li><b>差的信賴區間</b>不含 0 才說「差異明顯」；含 0 就不能確定有差別。</li>
 <li><b>比較基準</b>主場勝率要跟同聯賽的另一期比，不要跟 50% 比，因為約四分之一是和局。</li>
 <li><b>不代表因果</b>差異可能來自觀眾以外的改變，例如換人規則、賽程、VAR。</li></ul></section>
+<script src="data/matches.js" defer></script>
 <script src="analyze.js" defer></script>"""
     return page("analyze.html", "互動分析", body)
 
@@ -420,7 +421,10 @@ def export_data():
     data = {"source": "football-data.co.uk", "leagues": leagues, "teams": teams, "seasons": seasons, "pcodes": pcodes,
             "periods": per[["league", "period", "start", "end"]].to_dict(orient="records"), "rows": rows}
     (OUT / "data").mkdir(exist_ok=True)
-    (OUT / "data" / "matches.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    js = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
+    (OUT / "data" / "matches.json").write_text(js, encoding="utf-8")
+    # same data as a script, so the analysis page also works when opened from disk (file:// blocks fetch)
+    (OUT / "data" / "matches.js").write_text(f"window.HA_DATA = {js};\n", encoding="utf-8")
     shutil.copyfile(ROOT / "src" / "analyze_tool.js", OUT / "analyze.js")
     return len(rows)
 
