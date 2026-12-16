@@ -65,6 +65,9 @@ home-advantage/
 ├── .env.example         ← 本專案不用金鑰；只說明變數放法
 ├── PRD.md               ← 需求規格書（需求、驗收標準、規格變更紀錄）
 ├── CLAUDE.md            ← 給 AI 代理的工作規則
+├── SKILL.md             ← Skill「更新報告」的副本（實際生效的在 .claude/skills/update-report/）
+├── 情報報告簡報.pdf     ← 8 分鐘發表用的 12 頁簡報（outputs/ 內同一份）
+├── index.html           ← 網站入口：點開就跳到 site/index.html（直接開本機檔案也能用互動分析）
 ├── .claude/             ← Skill（update-report）與筆數檢查 Hook
 ├── config/              ← 空場期定義與出處（periods.csv）、人工核對清單（manual_check.csv）
 ├── src/                 ← 程式（run_all.py 一行重跑）
